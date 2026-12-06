@@ -1,0 +1,20 @@
+# Defense in depth only; review the full staged tree and history.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+private/
+local/
+secrets/
+*.zip

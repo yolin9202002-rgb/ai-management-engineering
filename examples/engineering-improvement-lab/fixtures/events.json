@@ -1,0 +1,18 @@
+{
+  "equipment_ids": [
+    "EQ-ORBIT",
+    "EQ-NOVA"
+  ],
+  "register": [
+    {
+      "event_id": "E-001",
+      "equipment_id": "EQ-ORBIT",
+      "completed_on": "2025-01-15"
+    }
+  ],
+  "new_event": {
+    "event_id": "E-002",
+    "equipment_id": "EQ-NOVA",
+    "completed_on": "2025-02-20"
+  }
+}

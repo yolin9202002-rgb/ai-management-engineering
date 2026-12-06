@@ -1,0 +1,11 @@
+# Requirements and decisions
+
+The register is a list of events. Each event is a dictionary containing exactly `event_id`, `equipment_id`, and `completed_on`: a non-blank string ID, a member of the fixed synthetic equipment registry (`EQ-ORBIT`, `EQ-NOVA`), and a real calendar date in ASCII `YYYY-MM-DD` form. IDs are compared exactly, including whitespace. Other fields and missing fields are invalid. No persistence or concurrent access is modeled.
+
+`events` and `register` must be lists. The initial register must contain valid events with unique IDs, including no identical duplicates. The new register preserves initial order and appends first occurrences in batch order. An identical existing or earlier batch event is a duplicate; a different event with the same ID is a conflict. The summary is `{"added": n, "duplicates": n}` and counts batch occurrences. An empty batch returns a separate copy and zero counts.
+
+Processing either returns a new list containing new event dictionaries, with no mutable objects shared with inputs, or raises without changing either input. All accepted fields are immutable strings. Validation and update happen in local state, so failure after processing part of a batch is atomic from the caller's perspective.
+
+The error codes are `invalid_register`, `invalid_batch`, `invalid_event`, and `event_conflict`, carried by `ValueError`. Initial register validation precedes batch validation; batch events are examined in order and the first invalid event or conflict determines the error. The known baseline defect adds `outside_schedule` before those checks for manual calls outside the window. `in_window` is a required Boolean supplied by the caller; the example assumes callers honor this interface. It is not an authorization or scheduling service.
+
+The fixed registry is deliberately small and fictional. The fixture includes one existing and one new event. Both versions use their own implementation and the same public contract, fixture and tests. Baseline's duplicated update flow represents separate responsibilities without deliberately adding unrelated faults. Improved shares the update flow. Neither architecture establishes maintainability or performance gains on its own.
