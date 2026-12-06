@@ -1,17 +1,34 @@
 ---
 name: system-understanding
-description: Ground an engineering change or review in the relevant requirements, actual behavior, responsibilities, and evidence. Use when understanding an unfamiliar or changing system is needed before a consequential decision.
+description: Locate actual system behavior, design rationale, or change impacts using source symbols, references and relevant evidence. Use when ownership, runtime flow, dependencies or change risks are unclear; skip when verified context is sufficient.
 ---
 
-# System Understanding
+# 系統理解與影響分析｜System Understanding & Impact Analysis
 
-Establish what the system must do and what it actually does, within the authorized task. Do not infer correctness from implementation or a prior report.
+> Method effectiveness has not been independently established.
 
-1. Identify the goal, authoritative requirements, boundaries, constraints, and available evidence. Resolve conflicts with the project owner when material; label assumptions and unknowns.
-2. Trace relevant inputs, entry points, transformations, state and side effects to observable outputs and errors. Inspect actual callers and code as appropriate; use targeted execution where useful and authorized.
-3. Compare observed behavior with the contract. Distinguish facts, inferences, and unverified claims; identify ownership, failure modes, and dependencies relevant to the task.
-4. Report the relevant flow, evidence locations, discrepancies, and open questions. Give the next decision enough context without documenting the entire system.
+依 [核心工作原則](../../principles/core-principles.md) 及專案契約。唯讀調查不授予修改或受保護操作權限。依問題選讀下列 How、Why 或變更影響，不要求全部執行。
 
-Accept the understanding when it supports the requested decision and material uncertainty is visible. Avoid modifying a system merely to understand it; use safe, authorized investigation. This method does not prove behavior for unexamined paths.
+## 1. How：定位實際運作
 
-Example: in the Engineering Improvement Lab, compare the manual entry and scheduling condition against the requirements before deciding whether rejection outside the window is a defect. The lab's specific rules are not general rules for other systems.
+先確認問題、有效版本／工作區、已知事實與必要未知；重用有效理解。已知入口可直接讀取；否則從現有架構索引、檔案搜尋、符號定義及引用定位，按需使用原生工具、文字搜尋或語法分析。先讀必要函式及直接相依，再沿正常觸發、控制／資料流追至結果、必要副作用及終止，辨識 owner、權威、讀寫及失敗邊界。遇到動態配置、間接呼叫、跨語言或具體疑點才擴展；符號搜尋無結果不等於不存在相依。不預建永久 Source 地圖或全面掃描。
+
+以實際 Source（含相關未追蹤檔）、設定、測試或 Runtime 證據支持說明，區分靜態推知與觀測行為。目錄、設計圖、註解、diff、HEAD 或測試宣告不足以替代實際路徑。
+
+## 2. Why：定位設計理由
+
+依有效正式規格、重大決策及既有裁決定位目的與限制；必要時查 Git 歷史、討論、變更說明或量測，辨識當時取捨及替代方案。區分原始理由與目前效力。Source 能證明行為，不自動證明意圖或改變正式契約。直接證據附定位，推論明示依據；矛盾保留各方證據，不補造歷史，不因未找到紀錄認定不存在。
+
+## 3. Impact：辨識變更影響與關鍵條件
+
+從目標行為、基準與實際／預定變更出發，確認輸入、輸出、錯誤、副作用、責任及必須保留的正式行為。重用 How 的路徑理解，追蹤受影響的呼叫者、消費端及必要間接相依；有線索才擴展共享狀態、保存格式、外部契約、事件時序、版本相容、設定及錯誤恢復。區分預估影響與修改後實際差異，不以檔案數衡量風險。
+
+找到真正決定風險的少數條件（例如副作用不重複、舊資料可讀、權威唯一）；以觸發、失敗路徑、後果及證據區分已確認、已排除、未核實疑點。優先重用適用版本的證據；確定的 Source／契約足夠時不重跑，需執行證據時用最小重現、既有測試或聚焦整合驗證，按 [TDD & Effective Validation](../effective-verification/SKILL.md) 選技術。不可取得的證據只限制相關結論與操作。
+
+## 4. 成果及接續
+
+依問題提供必要的路徑、理由或影響、關鍵保留行為、證據位置（檔案／符號、章節或實測）及材料性未知。直接併入當前工作或交付，不建立獨立報告。未決重大設計用 [Design Discovery](../design-discovery/SKILL.md)；已核准工作由 Task Planning／Implementation 承接，Review 裁決。掌握足以回答或支持當前決策的資訊即停止；必要獨立性依專案契約，只有確有資訊增益才分工。
+
+## Sources and status
+
+See [method sources](../../docs/method-sources.md#system-understanding) for attribution and limitations. This method has not been independently evaluated for effectiveness.

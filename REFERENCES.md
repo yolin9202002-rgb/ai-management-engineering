@@ -1,6 +1,6 @@
 # Research and source references
 
-The project prose and synthetic example were written for this project; the entries below are references for concepts or format, not bundled copies. They do not establish measured effectiveness of these skills. Links were checked for this candidate on 2026-12-07; web content can change.
+The v0.2.0 candidate integrates author-adapted methods and synthetic examples. The entries below are references for concepts or format, not bundled copies. The detailed [method sources and attribution](docs/method-sources.md) lists research influences, affected methods and incomplete retrieval. Third-party license notices are retained in [third-party notices](THIRD_PARTY_NOTICES.md). They do not establish measured effectiveness of these skills. Links were checked for this candidate on 2026-12-07; web content can change.
 
 | Source | Use in this project | Version or date | Rights and review |
 | --- | --- | --- | --- |

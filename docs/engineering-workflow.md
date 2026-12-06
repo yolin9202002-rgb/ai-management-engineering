@@ -1,42 +1,40 @@
-# Engineering workflow
+# Development workflow
 
-A task-sized workflow for understanding, changing, and verifying software. The project owner controls objectives, requirements, scope, authorization, and acceptance. Skills assist judgment; they do not override those decisions. Start where the task needs, revisit earlier activities when evidence changes, and skip work that adds no value.
+## 1. Purpose and selection
+Translate needs into design-faithful, verifiable and convergent work. Apply [core principles](../principles/core-principles.md) throughout. Enter only the activities needed; reuse valid outputs. No mandatory four-stage ceremony or extra gate.
+
+## 2. Roles and authority
+The owner decides material design, contract changes and protected operations. The planner/acceptance owner understands intent, forms actionable work, coordinates and judges outcomes. The implementer chooses technical details within authorization and supplies actual evidence. An independent reviewer supplies technical evidence when required or valuable. Roles can be combined without removing required independence or human control. A role is not bound to a model or tool.
+
+## 3. Four activities
+| Activity | When and method | Result |
+| --- | --- | --- |
+| Understand | Goal or consequential behavior unresolved: [Design Discovery](../skills/design-discovery/SKILL.md) | Sufficient approved design; only material open decisions go to the owner |
+| Plan | Goal and design established, work not actionable: [Task Planning](../skills/task-planning/SKILL.md) | Delta-based task and acceptance evidence, or justified decision not to dispatch |
+| Execute | Sufficient goal, design and authority: [Implementation](../skills/implementation/SKILL.md) | Actual result, necessary verification and explicit gaps |
+| Review | A deliverable needs a decision: [Review](../skills/review/SKILL.md) | Accept, targeted correction or stop |
 
 ```mermaid
 flowchart LR
-    G[Goal and boundaries] --> U[Understand]
-    U --> D[Design or refactor]
-    D --> I[Implement within scope]
-    I --> V[Verify outcomes]
-    V -->|Gap or failure| U
-    V -->|Evidence sufficient| A[Report and acceptance]
+    U[Understand] --> P[Plan] --> E[Execute] --> R[Review]
+    R -->|specific evidence gap| E
+    R -->|plan gap| P
+    R -->|material design gap| U
+    R -->|sufficient| C[Close]
 ```
 
-## Choose and combine skills
+## 4. Selection, handoff and sustained work
+Use approved requirements directly for repairs; do not reopen settled design merely to translate it into observable behavior. Planning turns important responsibilities, triggers, outcomes and prohibited side effects into acceptance criteria using Design Discovery. Small authorized changes can combine planning, implementation and review. Handoff supplies only missing context and actual deltas; use [Information Handoff](../skills/information-handoff/SKILL.md). Update authoritative documentation only when substantive durable information changes; use [Specification Maintenance](../skills/specification-maintenance/SKILL.md). Engineering skills fill specific understanding, design, diagnosis or evidence gaps; select from the [index](skills-index.md).
 
-| Task | Skill | Input and useful output |
-| --- | --- | --- |
-| Understand an unfamiliar behavior or requirement | [System Understanding](../skills/system-understanding/SKILL.md) | Requirements and relevant code → observed flow, evidence, discrepancies and unknowns |
-| Decide or make a structural change | [Architecture & Refactoring](../skills/architecture-refactoring/SKILL.md) | Grounded behavior and constraints → responsibility decision, behavior boundary and trade-offs |
-| Decide whether outcomes are supported | [Effective Verification](../skills/effective-verification/SKILL.md) | Contract, change and risks → checks, actual results and limitations |
+Use [Agent Delegation](../skills/agent-delegation-model-routing/SKILL.md) only when coordination, model configuration or independence brings material value. For sustained work, keep the goal, relevant context, scope, expected evidence and completion conditions accessible. Use native persistent goals only when the actual environment supports them and permissions are confirmed. Otherwise complete available work and hand off actual state; do not assume background execution. Preserve consequential decisions and evidence locations when context may be lost. Reconfirm authorization and actual state on resumption. Local blockers stop only dependent work. Do not bypass acceptance or independent review. No custom orchestrator is required.
 
-Use one skill when it suffices. For an unfamiliar change, understanding informs design; verification informs both design and implementation. For a review, understanding plus verification may suffice without changing code. A narrow known fix may need only the applicable parts. The human or authorized agent decides when the evidence warrants acceptance.
+Use [Skill Evaluation](../skills/skill-evaluation/SKILL.md) only for a material method problem or adoption decision, not as another acceptance stage.
 
-## Apply the workflow
+## 5. Correction and closure
+Return to the activity responsible for a material gap: unresolved design to the owner, invalid scope or evidence plan to planning, implementation defects to implementation, missing evidence to the work that can establish it. Reuse unaffected results. PASS means the authorized outcome and required evidence suffice; ADJUST identifies the smallest necessary change; STOP identifies blocked, low-value or repeatedly ineffective work and remaining gaps. Close when sufficient. Acceptance is not deployment or expanded authorization. Handle temporary resources under the project contract.
 
-1. Establish the requested outcome, authoritative requirements, scope and permissions. Identify what evidence would support acceptance.
-2. Trace only relevant behavior and its dependencies. Label assumptions and gaps; resolve material ambiguity before dependent work.
-3. When design is needed, compare a minimal change with alternatives. State which behavior changes and which must remain stable. Implement within scope.
-4. Check important contract outcomes and plausible failures with proportionate evidence. Investigate failures and repeat affected checks. Report the snapshot, commands, outcomes and limits needed for the decision.
-5. Accept when the outcome and evidence suffice; adjust a specific gap; or stop when blocked, unauthorized, or unnecessary. Do not treat a single example as evidence of general AI-method effectiveness.
+The [task brief](../templates/task-brief.md) and [review report](../templates/review-report.md) are optional aids. See [method sources](method-sources.md#development-workflow) and the [engineering lab](../examples/engineering-improvement-lab/README.md).
 
 ## Reproduce the lab walkthrough
 
-The [Engineering Improvement Lab](../examples/engineering-improvement-lab/README.md) contains a synthetic register, two implementations, a shared fixture and contract suite. It is a worked example of applying the skills, not a recorded evaluation of the skills themselves.
-
-1. **Understand:** read the [contract](../examples/engineering-improvement-lab/docs/requirements-and-decisions.md), then inspect `baseline/register.py`. Trace the manual entry with `in_window=False`; compare its early error to the contract. Trace valid updates, duplicates, conflicts and input ownership. Expected finding: manual catch-up is wrongly blocked outside the window.
-2. **Design:** compare `baseline/register.py` and `improved/register.py`. Identify the behavior correction (manual entry no longer rejects outside the window) separately from the structural change (both entry points share update processing). Compare the observable contract for the rest of the flow; do not infer measured maintainability or speed gains.
-3. **Verify:** follow the lab's PowerShell or POSIX commands. The same 15 tests run for each implementation: baseline should report one T02 error and improved should pass all 15. Read the [evaluation](../examples/engineering-improvement-lab/docs/evaluation.md) for recorded snapshot, environment and limitations. Compare the actual run; investigate discrepancies rather than copying the recorded outcome.
-4. **Conclude:** explain which requirements the evidence covers and what it does not, including persistence, concurrency and real maintenance operations. No step requires changing the example.
-
-The [evaluation protocol](evaluation-protocol.md) describes a separate future comparison of AI-assisted methods. Optional [task brief](../templates/task-brief.md) and [review report](../templates/review-report.md) templates can be adapted when useful.
+Use the [software engineering project](../projects/04-software-engineering/README.md) to trace the lab contract, compare the behavior correction and structural change, and run the shared tests. The lab is synthetic; its contract results do not measure skill or AI-method effectiveness.

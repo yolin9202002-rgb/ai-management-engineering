@@ -1,0 +1,51 @@
+# Professional knowledge engineering
+
+Professional experience is not automatically reusable knowledge. Work records often preserve outputs without the cues, rationale, conditions and trade-offs behind them. Human domain judgment and AI-assisted elicitation, evidence organization, modeling and presentation can make these aspects explicit. This toolkit describes a method; it is not evidence of an organizational deployment or verified knowledge transfer.
+
+## Six complementary activities
+
+| Activity | Inputs and method | Output and review |
+| --- | --- | --- |
+| Experience elicitation | Interview and event records; open recall, cues, choices, failure and reflection | Initial account and questions; avoid leading the expert |
+| Context reconstruction | Accounts and historical records; purpose, time, constraints, roles, alternatives and approvals | Event and responsibility model; separate what was known then from hindsight |
+| Evidence grounding | Documents, measurements and interviews; split claims, locate sources, versions and conflicting definitions | Evidence links, status and limitations; separate templates, implementation, outcomes and estimates |
+| Knowledge modeling | Confirmed context and facts; concepts, actions, principles, conditions and trade-offs | Knowledge units and relationships; label inferences and retrospective theory |
+| Information design | Knowledge model and audience purpose; classification, navigation, summary, comparison and meaningful diagrams | Detailed master plus selected views; do not delete provenance to shorten a view |
+| Human-led validation | Expert verifies facts, responsibility, technical reasonableness and intended use | Revisions, confirmation status and remaining questions; return to the relevant activity |
+
+```mermaid
+flowchart LR
+    E[Elicit] --> C[Reconstruct] --> G[Ground evidence] --> M[Model] --> V[Design views]
+    H[Human validation] --- E
+    H --- C
+    H --- G
+    H --- M
+    H --- V
+```
+
+These activities are iterative, not six mandatory approval gates. The expert confirms factual meaning, responsibility, decisions and final acceptance; AI can propose questions, find discrepancies, organize models and generate representations within authorized data access.
+
+## Interview design
+Start with free recall of a concrete event, then ask: What was noticed? What cues changed the interpretation? Which alternatives were considered and why rejected? Who proposed, performed and approved the action? What source supports the claim? What changes in another context? What remains transferable? Do not start by proposing a cause. Compare recall with records, and retain unresolved contradictions.
+
+## Knowledge types
+Know-what (facts/concepts); know-how (actions, sequence and tools); know-why (principles and rationale); know-when (conditions and limitations); judgment (cues and trade-offs); experience (collaboration, failures, reflection and transfer). These are overlapping research categories, not a standard taxonomy.
+
+## Evidence architecture
+Maintain stable identifiers and separate SOURCE (origin, version and access), CLAIM (atomic verifiable statement), LINK (supports, contradicts or limits), MODEL (knowledge and relationships), VIEW (audience-specific representation) and REVISION (reason, change and confirmation). Many sources may support one claim and vice versa. Updating a view must not silently change its claim. This is a conceptual model usable with simple files; no automated graph or PROV conformance is implied.
+
+```mermaid
+flowchart LR
+    S[SOURCE] --- L[LINK] --- C[CLAIM] --> M[MODEL] --> V[VIEW]
+    R[REVISION] -.-> C
+    R -.-> M
+    R -.-> V
+```
+
+## Quality and governance
+Assess accuracy, completeness, traceability, consistency, attribution, usability, maintainability and confidentiality. Verify original facts and roles; check evidence scope and gaps; review content and intended information hierarchy; check actual usability where relevant; preserve an independent usable deliverable, source index and open issues. Maintain the authoritative source and update only affected claims, models, views and indexes. Record conflicting accounts rather than inventing a reconciliation. Respect privacy, access rights and disclosure authority. Separate source-supported statements, human recollection and analytical inference; mark original-source availability and limitations.
+
+Knowledge transfer requires separate evaluation: recorded → accessible → understandable → applicable → transferable. Documentation alone proves none of the later outcomes. Evaluate claim accuracy, reader retrieval/comprehension, application under independent criteria and comparable collaboration costs where evidence exists.
+
+## Theoretical grounding
+The method draws on tacit knowledge, knowledge creation, cognitive task analysis, CommonKADS, knowledge management, information architecture, human-AI interaction, transfer and provenance. It uses these as analytical lenses, not claims of formal method compliance or historical use. See [research references](method-sources.md#knowledge-engineering). Use the [interview and evidence record](../templates/knowledge-record.md) and [synthetic walkthrough](../examples/knowledge-engineering-demo/README.md).

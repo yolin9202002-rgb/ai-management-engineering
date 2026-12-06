@@ -1,36 +1,46 @@
 # AI Management & Engineering
 
-*A human-led framework for AI-assisted professional work*
+A human-led framework for AI-assisted engineering, reusable skills, and evidence-based verification.
 
-[繁體中文](README.zh-TW.md)
+The purpose is to turn human judgment and engineering experience into reusable methods without replacing project authority, adding unnecessary process, or treating agent confidence as evidence. Select the smallest set of methods that achieves the intended outcome.
 
-This public candidate brings together three reusable engineering skills, an adaptable workflow and a synthetic, executable example. People retain authority over requirements, permissions and acceptance. Use the amount of process the task needs.
+[繁體中文](README.zh-TW.md) · [Core principles](principles/core-principles.md) · [Skill index](docs/skills-index.md)
 
-> **Status:** v0.1.0. The lab has recorded software contract results; the skills have not undergone independent behavioral evaluation and no general AI-method benefit is claimed. The project is available under the [MIT License](LICENSE).
+## Five connected areas
+
+| Research area | Independent entry | Shared resources |
+| --- | --- | --- |
+| Workflow Management｜工作流程與品質管理系統 | [Project 01](projects/01-workflow-management/README.md) | [Workflow](docs/engineering-workflow.md), [principles](principles/core-principles.md) |
+| Methods & Skills Library｜工作方法與技能圖書館 | [Project 02](projects/02-methods-skills-library/README.md) | [Library method](docs/skill-design.md), [14 skills](docs/skills-index.md) |
+| Agent Collaboration & Coordination｜AI 協作與任務管理 | [Project 03](projects/03-agent-collaboration/README.md) | [Coordination](docs/agent-collaboration.md), [synthetic example](examples/agent-collaboration-demo/README.md) |
+| Software Engineering Management｜軟體工程與技術管理 | [Project 04](projects/04-software-engineering/README.md) | [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) |
+| Professional Knowledge Engineering｜專業知識工程與經驗建模 | [Project 05](projects/05-knowledge-engineering/README.md) | [Knowledge method](docs/knowledge-engineering.md), [synthetic example](examples/knowledge-engineering-demo/README.md) |
 
 ## Start here
 
-1. Read the [engineering workflow](docs/engineering-workflow.md) to choose and combine the skills.
-2. Read a skill's `SKILL.md` and ask your agent to apply it to an authorized task: [System Understanding](skills/system-understanding/SKILL.md), [Architecture & Refactoring](skills/architecture-refactoring/SKILL.md), or [Effective Verification](skills/effective-verification/SKILL.md). For example: “Use the system-understanding skill in `skills/system-understanding/SKILL.md` to trace the manual entry against the lab requirements; report evidence and unknowns.” Provide the relevant project files and boundaries.
-3. Follow the [lab walkthrough](docs/engineering-workflow.md#reproduce-the-lab-walkthrough), then run the [shared contract](examples/engineering-improvement-lab/README.md#run-the-shared-contract). Expect one baseline error and all improved tests to pass; inspect your actual results.
-
-The skills use `SKILL.md` frontmatter in the documented Codex shape. The portable use above supplies the instructions explicitly; automatic discovery, installation, and invocation vary by environment and have not been verified here. Do not expose untrusted skill instructions to an agent without reviewing them.
+1. For a small authorized task, read the relevant project contract and [core principles](principles/core-principles.md). Select the applicable skill by its description from the [index](docs/skills-index.md). The skill instructions are in Traditional Chinese, with English selection metadata.
+2. Give your agent the selected file and any referenced methods actually needed. If native skills are supported, use the platform's documented installation method and verify loading; otherwise provide the files explicitly. Do not assume every agent automatically discovers this repository or its links.
+3. For full development work, choose the relevant activities: Understand → Plan → Execute → Review. Reuse the [task brief](templates/task-brief.md), [decision record](templates/decision-record.md) or [review report](templates/review-report.md) only when useful.
+4. Explore the existing runnable synthetic [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) and follow its documented test commands. The shared contract distinguishes the original defect from the improved implementation; the lab demonstrates engineering behavior, not a measured causal benefit of AI skills. The coordination and knowledge examples are written walkthroughs, not executed trials.
 
 ## How the pieces fit
 
 ```mermaid
 flowchart LR
-    R[Requirements and scope] --> U[System Understanding]
-    U --> A[Architecture & Refactoring]
-    A --> V[Effective Verification]
-    V --> O[Evidence and decision]
-    V -->|New questions| U
-    L[Engineering Improvement Lab] -. worked example .-> U
-    L -. shared contract .-> V
+  H[Human intent and authority] --> W[Workflow management]
+  W --> S[Reusable skills]
+  W --> A[Agent coordination]
+  S --> E[Engineering practice]
+  A --> E
+  S --> K[Knowledge engineering]
+  A --> K
+  E --> R[Evidence and review]
+  K --> R
+  R --> H
 ```
-
-Skills can be used separately or in another order. See the [framework](docs/framework.md), [principles](principles/core-principles.md), [skill design](docs/skill-design.md), and [evaluation protocol](docs/evaluation-protocol.md). Optional [templates](templates/) support task briefs, decisions and reviews.
 
 ## Evidence and publication
 
-The lab is an in-memory teaching example, not a maintenance product. Its [evaluation](examples/engineering-improvement-lab/docs/evaluation.md) identifies the tested files, results and limits. It does not measure AI-assisted work methods. The skills are original project instructions, informed by the linked [references](REFERENCES.md); see [third-party notices](THIRD_PARTY_NOTICES.md) and [changelog](CHANGELOG.md). Review the actual distribution, sources and rights before publication.
+The engineering lab and its evaluation record deterministic software behavior. The fourteen methods are candidates; automatic selection, adherence and effects on quality or cost have not been established. Consult the [evaluation protocol](docs/evaluation-protocol.md) to assess such claims separately.
+
+[Framework](docs/framework.md) · [Method sources](docs/method-sources.md) · [References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Change history](CHANGELOG.md) · [MIT License](LICENSE) · [v0.2.0 release notes](docs/release-v0.2.0.md)
