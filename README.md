@@ -1,6 +1,10 @@
-# AI Management & Engineering
+# Human-AI Engineering
+
+**AI Workflows · Agent Skills · Collaborative Intelligence**
 
 **Amplifying human capability without surrendering human agency.**
+
+An open research project and reusable Workflow Library for human-AI collaboration, AI-assisted software development, agent coordination and professional knowledge engineering. Explore 14 candidate agent skills, engineering workflows and practical examples. Previously published as AI Management & Engineering; the repository URL and release history are unchanged.
 
 This independent research project explores how AI can extend what people are able to understand, learn, judge, create and accomplish. It is grounded in a professional perspective shaped by scientific inquiry, engineering, quality management and the development of organizational capability: understand the principles, build methods, solve real problems, create value, and accumulate capabilities that can be transferred to new situations.
 
@@ -11,6 +15,22 @@ Human agency is the purpose; human capability augmentation is the value; meaning
 **Human-led · Engineering-driven · Evidence-based**
 
 [繁體中文](README.zh-TW.md) · [Core principles](principles/core-principles.md) · [Skill index](docs/skills-index.md)
+
+## Find a skill for your task
+
+| I want to… | Start with |
+| --- | --- |
+| Clarify requirements and acceptance scenarios | [design-discovery](skills/design-discovery/SKILL.md) |
+| Understand an unfamiliar codebase and change impact | [system-understanding](skills/system-understanding/SKILL.md) |
+| Plan and delegate work to an AI coding agent | [task-planning](skills/task-planning/SKILL.md) |
+| Coordinate multiple AI agents or choose models | [agent-delegation-model-routing](skills/agent-delegation-model-routing/SKILL.md) |
+| Fix a recurring defect or regression | [systematic-debugging](skills/systematic-debugging/SKILL.md) |
+| Design software architecture or refactor | [architecture-refactoring](skills/architecture-refactoring/SKILL.md) |
+| Design effective tests and behavioral verification | [effective-verification](skills/effective-verification/SKILL.md) |
+| Transfer context between agents and sessions | [information-handoff](skills/information-handoff/SKILL.md) |
+| Evaluate whether an AI skill or workflow improves work | [skill-evaluation](skills/skill-evaluation/SKILL.md) |
+
+[All 14 skills and their selection criteria](docs/skills-index.md) · [Professional knowledge engineering](docs/knowledge-engineering.md)
 
 ## Five connected research areas
 
@@ -30,6 +50,8 @@ One management system, two supporting capabilities and two fields of professiona
 2. Give your agent the selected file and any referenced methods actually needed. If native skills are supported, use the platform's documented installation method and verify loading; otherwise provide the files explicitly. Do not assume every agent automatically discovers this repository or its links.
 3. For full development work, choose the relevant activities: Understand → Plan → Execute → Review. Reuse the [task brief](templates/task-brief.md), [decision record](templates/decision-record.md) or [review report](templates/review-report.md) only when useful.
 4. Explore the existing runnable synthetic [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) and follow its documented test commands. The shared contract distinguishes the original defect from the improved implementation; the lab demonstrates engineering behavior, not a measured causal benefit of AI skills. The coordination and knowledge examples are written walkthroughs, not executed trials.
+
+**Using skills with AI agents:** keep the full repository accessible with its directory structure intact, or explicitly provide the required shared principles and linked methods. The `SKILL.md` files use the Agent Skills metadata format; their instructions are in Traditional Chinese. In an isolated test, Vercel Labs Skills CLI 1.10.1 listed all 14 skills and copied one skill and the full set into a project. A single copied skill had missing links to shared principles, other skills and documentation; copying all 14 still left links to shared principles and documentation unresolved. Listing or installation does not establish agent loading, selection, authorization or method effectiveness.
 
 ## How the pieces fit
 

@@ -1,6 +1,10 @@
-# AI Management & Engineering｜AI 管理與工程實踐
+# Human-AI Engineering｜人機協同工程
+
+**AI 工作流程 · Agent Skills · 人機協同智慧**
 
 **增強人類能力，而不讓渡人類主導權。**
+
+以人機協作、AI 輔助軟體開發、Agent 協調與專業知識工程為主題的公開研究專案，包含可重用的 Workflow Library、14 項候選技能、工程工作流程及應用示範。原以 AI Management & Engineering 名稱發布，Repository 網址及歷史版本維持不變。
 
 本專案是一項獨立研究，探索如何透過 AI 擴展人理解、學習、判斷、創造及實現構想的能力。研究源於科學研究、工程方法開發、品質管理及組織能力建置的專業觀點：理解原理 → 建立方法 → 解決問題 → 創造價值 → 累積可移轉的能力。
 
@@ -11,6 +15,24 @@
 **Human-led 人類主導 · Engineering-driven 工程方法 · Evidence-based 實證導向**
 
 [English](README.md) · [核心原則](principles/core-principles.md) · [技能索引](docs/skills-index.md)
+
+## 依工作需求選用技能
+
+| 我想要… | 建議先看 |
+| --- | --- |
+| 釐清需求與驗收情境 | [design-discovery](skills/design-discovery/SKILL.md) |
+| 理解陌生程式庫及變更影響 | [system-understanding](skills/system-understanding/SKILL.md) |
+| 規劃並派工給 AI Coding Agent | [task-planning](skills/task-planning/SKILL.md) |
+| 協調多個 AI Agent 或選擇模型 | [agent-delegation-model-routing](skills/agent-delegation-model-routing/SKILL.md) |
+| 排除反覆發生的故障或回歸問題 | [systematic-debugging](skills/systematic-debugging/SKILL.md) |
+| 設計軟體架構或重構 | [architecture-refactoring](skills/architecture-refactoring/SKILL.md) |
+| 設計有效測試及行為驗證 | [effective-verification](skills/effective-verification/SKILL.md) |
+| 跨 Agent 與對話交接上下文 | [information-handoff](skills/information-handoff/SKILL.md) |
+| 評估 AI 技能或流程是否改善工作 | [skill-evaluation](skills/skill-evaluation/SKILL.md) |
+
+[全部 14 項技能及選用條件](docs/skills-index.md) · [專業知識工程](docs/knowledge-engineering.md)
+
+## 五項研究
 
 五項研究維持一個管理體系、兩項支援能力、兩項專業應用的關係，詳見[研究架構](docs/framework.md)。
 
@@ -42,6 +64,8 @@ flowchart LR
 ## 開始使用
 
 依專案目標、有效規格及授權，選取需要的方法。已知適用方法直接讀取；未知才查索引。主文件以英文呈現，技能正文使用繁體中文，搭配英文觸發描述。支援原生 Skill 的環境依其正式接入方式使用，否則提供實際文件；必要引用須可取得，不假設自動載入。完整開發按需選用需求理解、任務規劃、實作與驗證、成果審查四個活動，簡單工作可合併。選擇合適的[任務範本](templates/task-brief.md)、[決策紀錄](templates/decision-record.md)或[審查範本](templates/review-report.md)，不強制填表。
+
+**AI Agent 使用方式：** 建議保持完整 Repository 及原有目錄結構可供讀取，或明確提供所需的共用原則及引用方法。`SKILL.md` 採 Agent Skills metadata 格式，正文為繁體中文。隔離測試中，Vercel Labs Skills CLI 1.10.1 可列出全部 14 項技能，並將單項及整套技能複製安裝至專案；單項安裝缺少共用原則、其他技能及文件的引用，整套安裝仍缺少共用原則及文件的引用。可列出或安裝不等於 Agent 已載入、選用、獲得授權或證實方法有效。
 
 ## 證據與公開
 
