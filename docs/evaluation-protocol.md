@@ -1,17 +1,32 @@
-# Evaluation protocol (draft)
+# Evaluation protocol (candidate)
 
-Define the question before measuring. Separate deterministic software acceptance from empirical evaluation of an AI-assisted method.
+Define the question and necessary criteria before measuring. Separate deterministic software acceptance, method effectiveness and human capability/control research; do not treat one as evidence of another.
 
 ## Software acceptance
 
-Use identical synthetic inputs and an explicit behavioral contract for baseline and improved implementations. Run a shared contract suite. Report failed as well as passed scenarios and preserve expected versus actual outcomes. Intended behavior changes must be identified separately from behavior-preserving refactoring.
+Use explicit behavioral contracts and comparable inputs where testing baseline and improved implementations. Report failed as well as passed scenarios and preserve expected versus actual outcomes. Identify intended behavior corrections separately from behavior-preserving refactoring. Verify positive results through the actual intended entry and path, as well as necessary negative scenarios. A correct rejection or a passing local test does not establish usable normal behavior. Preserve applicable project requirements, permissions, independence and safety.
 
-## Method comparison (future)
+## Method comparison
 
-For a controlled comparison, hold starting snapshot, task, acceptance criteria, allowed tools and resources constant where practical. Record model/configuration, context, attempts, human decisions and relevant costs. Compare quality and completion first, then resource use. Use repeated representative trials before generalizing; report confounders and uncertainty.
+Reuse actual artifacts, events, acceptance and human corrections when they answer the question. If a causal benefit requires comparison, hold starting snapshot, task, acceptance criteria, model/configuration, context, tools, permissions and resources constant where practical; isolate alternatives. Record confounders, uncertainty and actual costs. Do not require fixed trial counts, double runs, a recurring audit or a new evaluation service; repeat only where variation materially affects the conclusion. Different models and methods changing together establish at most a configuration comparison.
+
+Diagnose selection/loading, adherence, method content, goal/context, tool/model limitations and project-contract problems separately. Necessary correctness, design fidelity, authority and safety cannot be offset by cost savings. Distinguish valuable joint decisions and required human acceptance from corrections caused by omissions, deviations or repeated work.
+
+## Candidate value dimensions
+
+Select only dimensions relevant to the research question. These are not a fixed scorecard or certified measurement standard.
+
+| Dimension | Question | Possible evidence |
+| --- | --- | --- |
+| Performance | Is the intended work completed, including more complex goals? | Actual deliverable and goal attainment |
+| Quality | Is the result correct, reliable and design-faithful in normal use? | Contract, actual use, focused tests and necessary review |
+| Efficiency | Is total cost lower for the same necessary quality? | Time, token usage, rework, avoidable intervention, maintenance |
+| Control | Can people supervise, intervene, stop or recover when necessary? | Actual actions and isolated authorized tests of controls, not instructions alone |
+| Agency | Can people form goals, understand material choices, reject and redirect? | Observed decisions and their consequences, not approval count |
+| Capability | Can people retain and transfer understanding and judgment? | Explanation, error recognition and application in a new context with assistance conditions recorded |
 
 ## Evidence record
 
-Record the evaluated snapshot, environment, command, input fixture, expected output, observed output, result, reviewer and limitations. Source size and file counts are descriptive, not substitutes for correctness or runtime measurements. Any timing comparison requires a separate reproducible benchmark.
+Record evaluated snapshot, task, method/model, environment, actual inputs and actions, expected and observed outputs, reviewer, limitations and relevant costs with units. Source size and file counts are descriptive. Timing requires comparable conditions. Missing measurements remain missing. Distinguish static review, simulation, reported observation, direct execution and controlled comparison. Do not treat a single successful task as causal evidence or generalize it to unrelated contexts.
 
-No AI-method comparison results are reported. The lab’s software contract results are recorded separately.
+The existing engineering lab records software behavior; the collaboration and knowledge examples are written synthetic walkthroughs. Workflow Library V0.13 is a trial candidate; no public AI-method comparison or human capability study is reported. See [Skill Evaluation](../skills/skill-evaluation/SKILL.md) and [framework](framework.md).

@@ -5,7 +5,7 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 # 跨對話協作與資訊交付｜Information Handoff
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.4 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目標是讓接收者取得足以正確接續的資訊，降低不必要的人工搬運、重複讀取及上下文遺失；不新增交接 Gate，不產生額外操作授權。
 
@@ -37,8 +37,8 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 交付足以使接收者依目的繼續，且未隱藏材料性缺口，即完成本次交付；實際接收、執行或驗收是否成立另依證據判斷，不增加例行回執要求。無須交付則直接繼續工作。交付副本不是唯一正式成果或安全備份。建立時依專案契約確認用途、owner、接收者及結束條件；新版已可取代舊版、接收者取得必要內容、唯一成果及證據已可靠保存、無剩餘 consumer 且授權成立時，安全清理副本。附件不當作唯一長期備份；不另建回執 Gate、registry 或管理器。
 
-隨模型及工具能力提升，優先減少重複複製、上下文重建及不必要的角色間交接；保留權責者指定的人工確認與交付。方法不依賴特定介面或傳輸工具；能力改善及方法維護依 [圖書館管理原則](../../docs/skill-design.md)。
+隨模型及工具能力提升，優先減少重複複製、上下文重建及不必要的角色間交接；保留權責者指定的人工確認與交付。方法不依賴特定介面或傳輸工具；能力改善及藏書演進依 [圖書館管理原則](../../docs/skill-design.md)。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#information-handoff) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#information-handoff) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.4); this public candidate is not an independent effectiveness trial.

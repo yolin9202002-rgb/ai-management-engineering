@@ -5,7 +5,7 @@ description: Choose single-agent work, bounded delegation, independent compariso
 
 # Agent 委派、模型路由與工作編排｜Agent Delegation, Model Routing & Orchestration
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.4 (V0.13 snapshot) · effectiveness of this revision not established.
 
 ## 1. 先決定是否委派
 
@@ -20,7 +20,7 @@ description: Choose single-agent work, bounded delegation, independent compariso
 
 ## 3. 工作相依與接續（只在多項工作確有相依時）
 
-- 以原目標及必要成果切分工作；每項有唯一責任者、必要輸入與交付。先確定真正相依的成果及可使用條件，而非只排執行順序。若一個 Agent 可完整完成，沿用原任務，不拆成多階段。
+- 以原目標及必要成果切分工作；每項有唯一責任者、必要輸入與交付。先確定真正相依的成果及可使用條件，而非只排執行順序。若工作可在同一授權及成果邊界內完整完成，直接執行；成果分段依 Task Planning §3 判斷，與 Agent 數量無關。
 - 互不相依且無寫入衝突的工作可以並行；相依工作於前項必要成果實際取得且適用後接續。等待期間可完成其餘安全且已授權工作。必要的獨立審查須針對正確的實際產物及版本，不能與尚未完成的修改混為同一證據。
 - 重用原生 Agent 狀態、訊息與共享產物。回傳成功不等於成果成立；確認接收方實際取得必要結果及正確版本，才能開始相關下游。發現新證據或變更時只重新判斷受影響的相依工作；有效分支結果保留。失敗、取消、待授權與真正完成要區分，不將整體工作一律阻擋或無限重派。
 - 主 Agent 依實際結果安排下一步；若順序、條件已確定且工具本身能直接執行，優先採原生或既有確定性操作，不增加模型判斷。只有既有機制確實不足、反覆出現同類接續需求且有可證明收益時才評估程式化編排。模型委派不轉移正式權責。
@@ -39,4 +39,4 @@ description: Choose single-agent work, bounded delegation, independent compariso
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.4); this public candidate is not an independent effectiveness trial.

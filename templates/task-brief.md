@@ -2,10 +2,10 @@
 
 Use only the fields needed for the work.
 
-- Objective and intended outcome:
+- Objective and intended outcome (distinguish overall product goal from this independently deliverable result):
 - Formal requirements and intended use:
-- Scope / exclusions / authorization:
+- Scope / exclusions / authorization (including actual control or intervention when needed):
 - Relevant context, methods and tools:
-- Acceptance evidence:
+- Acceptance evidence (positive normal use, necessary risks and expected outcomes):
 - Decisions requiring owner confirmation:
 - Deliverable:

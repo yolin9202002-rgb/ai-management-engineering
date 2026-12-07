@@ -5,7 +5,7 @@ description: Maintain durable, authoritative project specifications and decision
 
 # 正式規格與文件維護｜Specification Maintenance
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.1 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目標是保存可供後續工作正確引用的有效知識，而非增加文件數量；不自行核准設計、實作或受保護操作。
 
@@ -37,4 +37,4 @@ description: Maintain durable, authoritative project specifications and decision
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#specification-maintenance) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#specification-maintenance) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.1); this public candidate is not an independent effectiveness trial.

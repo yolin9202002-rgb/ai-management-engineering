@@ -1,6 +1,8 @@
 # Professional Knowledge Engineering｜專業知識工程與經驗建模
 
-Make professional experience usable by identifying context, decisions, evidence and limits. The problem is that an output alone often omits the cues, alternatives and rationale needed to understand or transfer it.
+The research question is how experience, principles, decision rationale, conditions and evidence can become understandable knowledge and transferable professional capability. Adaptive expertise means applying understanding in new contexts, not only recording facts or reproducing familiar procedures.
+
+理解原理及適用條件，將經驗轉化為可移轉的判斷能力，而不只是文件或答案。
 
 ```mermaid
 flowchart LR

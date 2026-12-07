@@ -5,9 +5,9 @@ description: Investigate and improve measured software performance, resource con
 
 # 效能分析與優化｜Performance Analysis & Optimization
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.2 (V0.13 snapshot) · effectiveness of this revision not established.
 
-依 [核心工作原則](../../principles/core-principles.md) 及專案契約。提供效能診斷與量測方法；與 System Understanding & Impact Analysis、Systematic Debugging、Implementation、TDD & Effective Validation 按需組合。唯讀調查不授予修復、部署或正式環境操作權限，不新增 Gate。
+依 [核心工作原則](../../principles/core-principles.md) 及專案契約。提供效能診斷與量測方法；與 System Understanding & Impact Analysis、Systematic Debugging、Implementation、Effective Verification 按需組合。唯讀調查不授予修復、部署或正式環境操作權限，不新增 Gate。
 
 ## 1. 確認真正值得改善的工作
 
@@ -21,7 +21,7 @@ description: Investigate and improve measured software performance, resource con
 
 ## 3. 優先消除工作，再改善執行方式
 
-先比較取消無價值工作、重用有效結果、避免重複觸發、合併必要處理、縮小輸入／工作範圍，再考慮演算法、批次、I/O 或資料結構改善。只有瓶頸證據及必要契約支持時才採用快取、平行化、背景處理或新增機制；同時考慮失效策略、資料一致性、資源競爭、失敗處理及維護成本。不能為速度降低正確性、資料資格、精度、安全或正常使用能力。正式契約要求的處理與必要驗證不得被當成無效工作刪除。
+先比較取消無價值工作、重用有效結果、避免重複觸發、合併必要處理、縮小輸入／工作範圍，再考慮演算法、批次、I/O 或資料結構改善。只有瓶頸證據及必要契約支持時才採用快取、平行化、背景處理或新增機制；同時考慮失效策略、資料一致性、資源競爭、失敗處理及維護成本。不能為速度降低正確性、資料資格、精度、安全或正常使用能力。合理的歷史補缺與必要驗證不得被當成無效工作刪除。
 
 依授權及 Implementation 選最小一致修改；重要介面或正式責任變更交有權者決定。唯讀調查交付瓶頸、原因、證據及建議即可，不擅自實作。
 
@@ -37,4 +37,4 @@ description: Investigate and improve measured software performance, resource con
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#performance-analysis-optimization) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#performance-analysis-optimization) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.2); this public candidate is not an independent effectiveness trial.

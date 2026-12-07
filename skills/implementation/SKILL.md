@@ -5,13 +5,13 @@ description: Implement or repair approved software behavior by inspecting curren
 
 # 規格導向實作｜Implementation
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.3 (V0.13 snapshot) · effectiveness of this revision not established.
 
-**角色：** 執行者。完成已授權的實作或修復，交付可核對的成果。依 [核心工作原則](../../principles/core-principles.md) 判斷；單獨部署時由使用端提供可讀取的原則及專案必要規範。適用專案的正式契約、既有 Skill、安全與授權仍有效，不另設 Gate。
+**角色：** 執行者（例如 Codex）。完成已授權的實作或修復，交付可核對的成果。依 [核心工作原則](../../principles/core-principles.md) 判斷；單獨部署時由使用端提供可讀取的原則及專案必要規範。適用專案的正式契約、既有 Skill、安全與授權仍有效，不另設 Gate。
 
 ## 1. 先對照設計與現況
 
-確認任務目標、允許範圍、預期行為、驗證要求與停止條件。依任務提供的必要資料 及專案權威入口讀取必要章節，檢查直接受影響的實際 Source（含未追蹤新檔）、呼叫者、共用能力及必要消費端。辨識「觸發 → 處理 → 結果 → 終止」正常路徑與實際差異；已有效的閱讀與證據直接重用，不另寫閱讀報告。若規劃內容有未核實的技術假設，依 Source 核實，不照錯誤假設硬做。
+確認任務目標、允許範圍、預期行為、VALIDATION 與 STOP。依任務 PRE-READ 及專案權威入口讀取必要章節，檢查直接受影響的實際 Source（含未追蹤新檔）、呼叫者、共用能力及必要消費端。辨識「觸發 → 處理 → 結果 → 終止」正常路徑與實際差異；已有效的閱讀與證據直接重用，不另寫閱讀報告。若規劃內容有未核實的技術假設，依 Source 核實，不照錯誤假設硬做。
 
 已核准設計決定應有行為，Source 決定目前事實。實作尚未支援設計是正常工作，不是自行更改設計或停止的理由。若正式契約存在材料性矛盾、設計確有問題或必要授權缺失，提供證據、影響及最小替代方案給權責者；只暫停受影響操作，其餘已授權工作繼續。
 
@@ -25,7 +25,7 @@ description: Implement or repair approved software behavior by inspecting curren
 
 ## 3. 用最少充分證據驗證實際行為
 
-依規劃者指定的驗證要求 及適用正式驗證要求，在可安全使用的環境完成聚焦驗證。能重用現有測試或仍有效的證據就重用；需要時才新增能保護實際需求的測試。依任務選擇有效回饋方式：可用低成本、具意義的行為測試先行（TDD）、逐步驗證或完成後聚焦驗證；重用有效失敗證據，必要時參考 [TDD & Effective Validation](../effective-verification/SKILL.md)。正常路徑、直接受影響行為與材料性風險仍須有充分證據，不因測試先行而增加派工或反覆全量重跑。僅因具體發現、新材料性風險、證據失效或正式要求，補最小必要檢查並簡述理由；不自訂固定測試數量、全面掃描或額外審查。
+依規劃者指定的 VALIDATION 及適用正式驗證要求，在可安全使用的環境完成聚焦驗證。能重用現有測試或仍有效的證據就重用；需要時才新增能保護實際需求的測試。依任務選擇有效回饋方式：可用低成本、具意義的行為測試先行（TDD）、逐步驗證或完成後聚焦驗證；重用有效失敗證據，必要時參考 [Effective Verification](../effective-verification/SKILL.md)。正常路徑、直接受影響行為與材料性風險仍須有充分證據，不因測試先行而增加派工或反覆全量重跑。僅因具體發現、新材料性風險、證據失效或正式要求，補最小必要檢查並簡述理由；不自訂固定測試數量、全面掃描或額外審查。
 
 優先使用當下合法可得的資料、環境與工具。時間相關邏輯可按需使用已有可控時間／隔離測試；開發驗證不等於正式執行資格。未發布資料、不可用工具或授權不足只限制相關驗證，先完成其餘項目；不放寬正式契約，不以合成或舊資料冒充新的真實整合證據。必要證據確實缺失時列明尚未證明的行為與原因。
 
@@ -43,4 +43,4 @@ description: Implement or repair approved software behavior by inspecting curren
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#implementation) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#implementation) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.3); this public candidate is not an independent effectiveness trial.

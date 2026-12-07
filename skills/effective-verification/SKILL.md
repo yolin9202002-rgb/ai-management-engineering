@@ -3,9 +3,9 @@ name: effective-verification
 description: Select and design sufficient behavioral tests and direct verification for approved software changes. Use when choosing verification methods, testing important logic or regressions, reviewing test quality, or resolving evidence gaps; use test-first development only where a fast meaningful feedback loop is suitable.
 ---
 
-# 測試驅動開發與有效驗證｜TDD & Effective Validation
+# 測試驅動開發與有效驗證｜TDD & Effective Verification
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.3 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 與正式專案契約。此 Skill 提供驗證技術與測試設計方法，供 Task Planning、Implementation、Review 按需使用；不取代既有驗收、獨立審查或授權，不新增 Gate。Systematic Debugging 負責定位根因，System Understanding & Impact Analysis 負責辨識影響，本文負責選擇與建立有效證據。
 
@@ -25,7 +25,7 @@ description: Select and design sufficient behavioral tests and direct verificati
 
 已確認行為、有適當介面且回饋成本低時，可採一個可觀測行為 → RED（測試因預期的缺失／缺陷而失敗）→ GREEN（最小完整實作使其通過）→ 必要的結構改善。每一小段由上一段證據決定，避免先批量建立猜測性測試、提前設計未需功能或一個測試就重新派工。必要的重構在同輪適合時機處理，重用相關驗證。既有有效失敗證據可重用；若新功能尚無合理測試入口，直接選更有效的方法，不強迫為了 TDD 新建架構。慢速 UI／端到端測試可在行為完成後聚焦執行，不以反覆完整重跑取代快速回饋。
 
-測試邊界及必要情境依已核准設計與任務的驗證要求 決定，合理技術細節可自行處理；只有重大未決契約才請權責者決策，不要求逐項確認測試。失敗先釐清是實作、測試期待、測試環境還是觀測方法出錯，以證據修正；不得只追求變綠。
+測試邊界及必要情境依已核准設計與任務 VALIDATION 決定，合理技術細節可自行處理；只有重大未決契約才請權責者決策，不要求逐項確認測試。失敗先釐清是實作、測試期待、測試環境還是觀測方法出錯，以證據修正；不得只追求變綠。
 
 ## 4. 管理測試價值與驗證成本
 
@@ -35,8 +35,8 @@ description: Select and design sufficient behavioral tests and direct verificati
 
 沿既有交付確認：目標行為是否完整；實際 Source 是否遵守核准責任及契約；必要執行結果是否證明正常路徑與關鍵風險。區分直接觀測、有效既有證據、隔離測試、推論與未驗證項目。測試數量、編譯成功或 Agent 自述不代替上述判斷。遇到缺證先指出具體待證行為與裁決影響，當下可取得的合法證據先完成；不因尚未發生的外部事件而無故等待或擴張停止範圍。
 
-沿任務驗證要求與停止條件 交付最少充分證據；只有具體異常、新材料性風險、證據失效或正式要求才追加最小驗證。已達原始目標、符合正式設計、必要驗證充分且無材料性阻擋即停止。接受成果仍由既有 Review 與專案權責決定。不可為迎合停止條件弱化真實驗收。
+沿任務既有 VALIDATION／STOP 交付最少充分證據；只有具體異常、新材料性風險、證據失效或正式要求才追加最小驗證。已達原始目標、符合正式設計、必要驗證充分且無材料性阻擋即停止。接受成果仍由既有 Review 與專案權責決定。不可為迎合停止條件弱化真實驗收。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#effective-verification) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#effective-verification) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.3); this public candidate is not an independent effectiveness trial.

@@ -1,6 +1,8 @@
 # Workflow Management｜工作流程與品質管理系統
 
-Translate a goal into a completed outcome with enough planning, execution and evidence for the work. The problem is maintaining design fidelity and quality without imposing a fixed process on every task.
+The research question is how to turn human purposes and shared judgments into real, verifiable outcomes while preserving effective control. Timely feedback at meaningful outcome boundaries should support human decisions, not maximize independent agent execution or create extra approvals. Correct rejection and local test success are not substitutes for positive intended use.
+
+人類定義目的與品質，AI 在授權內執行；依實際成果回饋共同判斷，減少無效管理。
 
 ```mermaid
 flowchart LR

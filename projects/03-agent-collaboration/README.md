@@ -1,6 +1,8 @@
 # Agent Collaboration & Coordination｜AI 協作與任務管理
 
-Allocate work, context and evidence to suitable people, agents and tools while retaining human authority. The problem is achieving useful coordination without assuming extra agents, model capability or successful integration.
+The research question is how to allocate work and autonomy to achieve useful collaborative intelligence without surrendering human agency. Choose bounded work, appropriate tools and coordination from actual needs, risk, dependencies and effective oversight; higher autonomy is not inherently better.
+
+依真實能力、風險與成果配置自主協作，保留有價值的共同決策及有效介入。
 
 ```mermaid
 flowchart LR

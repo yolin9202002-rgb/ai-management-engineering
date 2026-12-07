@@ -1,6 +1,8 @@
 # Software Engineering Management｜軟體工程與技術管理
 
-Understand actual behavior, design appropriate responsibilities and verify outcomes against requirements. The problem is improving software without confusing an intended behavior correction, a structural change and evidence of performance or maintainability.
+The research question is how AI can extend a person’s ability to realize complex engineering ideas while preserving system understanding, professional judgment and design fidelity. Assess actual intended use, architecture, root causes and evidence; distinguish behavior correction from structural improvement and measured performance.
+
+透過 AI 實現構想，仍能理解關鍵設計、辨識錯誤並依證據管理工程成果。
 
 ```mermaid
 flowchart LR

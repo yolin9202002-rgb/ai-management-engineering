@@ -5,7 +5,7 @@ description: Locate actual system behavior, design rationale, or change impacts 
 
 # 系統理解與影響分析｜System Understanding & Impact Analysis
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.2 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 及專案契約。唯讀調查不授予修改或受保護操作權限。依問題選讀下列 How、Why 或變更影響，不要求全部執行。
 
@@ -23,7 +23,7 @@ description: Locate actual system behavior, design rationale, or change impacts 
 
 從目標行為、基準與實際／預定變更出發，確認輸入、輸出、錯誤、副作用、責任及必須保留的正式行為。重用 How 的路徑理解，追蹤受影響的呼叫者、消費端及必要間接相依；有線索才擴展共享狀態、保存格式、外部契約、事件時序、版本相容、設定及錯誤恢復。區分預估影響與修改後實際差異，不以檔案數衡量風險。
 
-找到真正決定風險的少數條件（例如副作用不重複、舊資料可讀、權威唯一）；以觸發、失敗路徑、後果及證據區分已確認、已排除、未核實疑點。優先重用適用版本的證據；確定的 Source／契約足夠時不重跑，需執行證據時用最小重現、既有測試或聚焦整合驗證，按 [TDD & Effective Validation](../effective-verification/SKILL.md) 選技術。不可取得的證據只限制相關結論與操作。
+找到真正決定風險的少數條件（例如副作用不重複、舊資料可讀、權威唯一）；以觸發、失敗路徑、後果及證據區分已確認、已排除、未核實疑點。優先重用適用版本的證據；確定的 Source／契約足夠時不重跑，需執行證據時用最小重現、既有測試或聚焦整合驗證，按 [Effective Verification](../effective-verification/SKILL.md) 選技術。不可取得的證據只限制相關結論與操作。
 
 ## 4. 成果及接續
 
@@ -31,4 +31,4 @@ description: Locate actual system behavior, design rationale, or change impacts 
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#system-understanding) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#system-understanding) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.2); this public candidate is not an independent effectiveness trial.

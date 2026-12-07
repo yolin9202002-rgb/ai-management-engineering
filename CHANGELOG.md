@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3.0 — Human Agency & Collaborative Intelligence
+
+- Reframed the bilingual research entry and five areas around human agency, human capability augmentation and meaningful human control.
+- Synchronized the 14 public candidate skills and core methods with Workflow Library V0.13; retained existing public paths, four activities and five research areas.
+- Emphasized bounded dispatch, positive intended use, meaningful outcome feedback, proportionate controls and valuable human participation.
+- Extended evaluation and knowledge engineering to distinguish assisted performance from retained judgment and transfer.
+- Preserved historical release notes, all examples, lab code, fixtures and recorded results; no new effectiveness claims. See [release notes](docs/release-v0.3.0.md).
+
 ## v0.2.0
 
 - Added five independent research entry points that link to shared project resources.

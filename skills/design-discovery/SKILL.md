@@ -5,7 +5,7 @@ description: Clarify uncertain goals or material design decisions, or translate 
 
 # 需求理解與行為設計｜Design Discovery & Behavior Design
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.3 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 及專案契約。目的為取得足以支持下一步的共同理解。未決需求用 §1；已核准但行為未明用 §2–3；已有充分規格直接重用，不重開設計，不因此取得實作或文件變更授權。
 
@@ -13,7 +13,7 @@ description: Clarify uncertain goals or material design decisions, or translate 
 
 從實際使用成果、正常情境及限制出發，按需查證正式設計、現行產物與證據，區分事實、已定案、偏好、假設及真正未決事項。可取得的事實自行查；不能取得則說明對決策的影響。先釐清會影響其他決策的前提，針對材料性取捨提供可行方案、建議及對成果、契約、風險、成本與維護的影響；必要才用圖示、唯讀調查或授權內最小原型。不窮舉分支或預先實作。
 
-只把重大目標、設計、偏好及授權交權責者決策，問題附必要背景與建議；相依問題依順序，獨立問題可合併。技術細節留給執行者。新證據只調整相關共識，不將建議當核准；已有足夠共識即停止追問。
+只把重大目標、設計、偏好及授權交權責者決策，提供足以讓權責者理解、比較及否決的必要背景、方案理由、影響與不確定性；相依問題依順序，獨立問題可合併。技術細節留給執行者。新證據只調整相關共識，不將建議當核准；已有足夠共識即停止追問。重大且可重用的領域原理、決策理由與適用條件，按需納入既有規格或知識成果，支持人類日後獨立判斷，不將每次工作變成教學。
 
 ## 2. 從有效共識形成可觀測行為
 
@@ -23,14 +23,14 @@ description: Clarify uncertain goals or material design decisions, or translate 
 
 ## 3. 代表性情境
 
-必要時使用 GIVEN（前提／狀態）、WHEN（實際觸發）、THEN（預期結果與必要不變量）；自然語言、表格或既有測試格式皆可。先涵蓋正常路徑，再選真正影響結果的邊界、失敗、恢復與相依；重用有效算例、測試及情境，不窮舉。
+必要時使用 GIVEN（前提／狀態）、WHEN（實際觸發）、THEN（預期結果與必要不變量）；自然語言、表格或既有測試格式皆可。先確定使用者在合法正常前提下實際能取得的正向結果，再選真正影響結果的邊界、失敗、恢復與相依；正確拒絕不等於正常能力成立。重用有效算例、測試及情境，不窮舉。
 
 示例（非正式契約）：GIVEN 已有有效資料且不需更新；WHEN 開啟讀取畫面；THEN 顯示既有結果，不觸發重複取得。合法缺口或失效資料仍按正式契約處理，不由單一情境推導禁止更新。
 
 ## 4. 共識與接續
 
-將必要共識、規格位置、行為差異及預期結果直接用於 Task Planning、Implementation 或 Review；情境不是驗證證據，測試技術按 TDD & Effective Validation 選用。需要長期保存的核准內容依 [Specification Maintenance](../specification-maintenance/SKILL.md) 更新原權威，不另建平行規格或追溯台帳。足以支持當前決策或驗收即停止；討論已達目的不強制產生任務卡、規格或實作。
+將必要共識、規格位置、行為差異及預期結果直接用於 Task Planning、Implementation 或 Review；情境不是驗證證據，測試技術按 Effective Verification 選用。需要長期保存的核准內容依 [Specification Maintenance](../specification-maintenance/SKILL.md) 更新原權威，不另建平行規格或追溯台帳。足以支持當前決策或驗收即停止；討論已達目的不強制產生任務卡、規格或實作。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#design-discovery) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#design-discovery) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.3); this public candidate is not an independent effectiveness trial.

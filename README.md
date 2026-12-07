@@ -1,12 +1,20 @@
 # AI Management & Engineering
 
-A human-led framework for AI-assisted engineering, reusable skills, and evidence-based verification.
+**Amplifying human capability without surrendering human agency.**
 
-The purpose is to turn human judgment and engineering experience into reusable methods without replacing project authority, adding unnecessary process, or treating agent confidence as evidence. Select the smallest set of methods that achieves the intended outcome.
+This independent research project explores how AI can extend what people are able to understand, learn, judge, create and accomplish. It is grounded in a professional perspective shaped by scientific inquiry, engineering, quality management and the development of organizational capability: understand the principles, build methods, solve real problems, create value, and accumulate capabilities that can be transferred to new situations.
+
+As access to knowledge and the cost of producing answers change, professional value may shift toward defining the right problems, making sound judgments, working across disciplines and translating technical capability into real outcomes. This is a research hypothesis, not a claim that particular human skills will remain irreplaceable.
+
+Human agency is the purpose; human capability augmentation is the value; meaningful human control is a necessary condition. People retain the ability to form goals, make consequential choices and change direction. AI works autonomously within appropriate authorization, expanding the space of what people can do. The goal is neither maximum automation nor maximum human approval, but better collaborative intelligence. I see AI as a partner in exploration, research and realizing ideas—not a substitute for the responsibility to understand, judge and learn. The aim is to become more capable through the work, not merely to finish more work.
+
+**Human-led · Engineering-driven · Evidence-based**
 
 [繁體中文](README.zh-TW.md) · [Core principles](principles/core-principles.md) · [Skill index](docs/skills-index.md)
 
-## Five connected areas
+## Five connected research areas
+
+One management system, two supporting capabilities and two fields of professional application. See the [research framework](docs/framework.md) for their relationship.
 
 | Research area | Independent entry | Shared resources |
 | --- | --- | --- |
@@ -18,7 +26,7 @@ The purpose is to turn human judgment and engineering experience into reusable m
 
 ## Start here
 
-1. For a small authorized task, read the relevant project contract and [core principles](principles/core-principles.md). Select the applicable skill by its description from the [index](docs/skills-index.md). The skill instructions are in Traditional Chinese, with English selection metadata.
+1. For an authorized task, use the relevant project contract and [core principles](principles/core-principles.md). Open a known applicable method directly; consult the [index](docs/skills-index.md) only when selection is uncertain. The skill instructions are in Traditional Chinese, with English selection metadata.
 2. Give your agent the selected file and any referenced methods actually needed. If native skills are supported, use the platform's documented installation method and verify loading; otherwise provide the files explicitly. Do not assume every agent automatically discovers this repository or its links.
 3. For full development work, choose the relevant activities: Understand → Plan → Execute → Review. Reuse the [task brief](templates/task-brief.md), [decision record](templates/decision-record.md) or [review report](templates/review-report.md) only when useful.
 4. Explore the existing runnable synthetic [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) and follow its documented test commands. The shared contract distinguishes the original defect from the improved implementation; the lab demonstrates engineering behavior, not a measured causal benefit of AI skills. The coordination and knowledge examples are written walkthroughs, not executed trials.
@@ -36,11 +44,12 @@ flowchart LR
   A --> K
   E --> R[Evidence and review]
   K --> R
-  R --> H
+  R --> L[Human judgment and learning]
+  L --> H
 ```
 
 ## Evidence and publication
 
-The engineering lab and its evaluation record deterministic software behavior. The fourteen methods are candidates; automatic selection, adherence and effects on quality or cost have not been established. Consult the [evaluation protocol](docs/evaluation-protocol.md) to assess such claims separately.
+The engineering lab and its evaluation record deterministic software behavior. The fourteen methods reflect the Workflow Library V0.13 candidate. Prior private work informed their design, but no public comparison establishes the new revision’s adherence, quality, cost, control or human learning benefits. AI-assisted output is not evidence of retained human capability. Consult the [evaluation protocol](docs/evaluation-protocol.md) to assess such claims separately.
 
-[Framework](docs/framework.md) · [Method sources](docs/method-sources.md) · [References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Change history](CHANGELOG.md) · [MIT License](LICENSE) · [v0.2.0 release notes](docs/release-v0.2.0.md)
+[Framework](docs/framework.md) · [Method sources](docs/method-sources.md) · [References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Change history](CHANGELOG.md) · [MIT License](LICENSE) · [v0.3.0 release notes](docs/release-v0.3.0.md)

@@ -2,6 +2,10 @@
 
 Professional experience is not automatically reusable knowledge. Work records often preserve outputs without the cues, rationale, conditions and trade-offs behind them. Human domain judgment and AI-assisted elicitation, evidence organization, modeling and presentation can make these aspects explicit. This toolkit describes a method; it is not evidence of an organizational deployment or verified knowledge transfer.
 
+## From knowledge to professional capability
+
+The research goal extends beyond recording experience: can a person understand the principles and conditions behind a method, exercise sound judgment and transfer that understanding to a new problem? This is adaptive expertise, not just routine proficiency. AI can help elicit, challenge and organize knowledge and explore alternatives; the person retains the ability to assess claims, choose methods and direct learning. Retain explanatory reasoning, counterexamples and limits where useful, not compulsory teaching or exhaustive documentation. See [framework](framework.md).
+
 ## Six complementary activities
 
 | Activity | Inputs and method | Output and review |
@@ -45,7 +49,7 @@ flowchart LR
 ## Quality and governance
 Assess accuracy, completeness, traceability, consistency, attribution, usability, maintainability and confidentiality. Verify original facts and roles; check evidence scope and gaps; review content and intended information hierarchy; check actual usability where relevant; preserve an independent usable deliverable, source index and open issues. Maintain the authoritative source and update only affected claims, models, views and indexes. Record conflicting accounts rather than inventing a reconciliation. Respect privacy, access rights and disclosure authority. Separate source-supported statements, human recollection and analytical inference; mark original-source availability and limitations.
 
-Knowledge transfer requires separate evaluation: recorded → accessible → understandable → applicable → transferable. Documentation alone proves none of the later outcomes. Evaluate claim accuracy, reader retrieval/comprehension, application under independent criteria and comparable collaboration costs where evidence exists.
+Knowledge transfer requires separate evaluation: recorded → accessible → understandable → applicable → transferable. Documentation alone proves none of the later outcomes. AI-assisted performance is not evidence of retained human ability. Where meaningful, ask a person to explain the rationale, identify a plausible error, or apply principles in a different context with reduced or changed assistance; evaluate against independent criteria. Distinguish assisted and unassisted conditions, prior expertise and task difficulty. These are research proposals, not demonstrated transfer. Evaluate claim accuracy, reader retrieval/comprehension, application under independent criteria and comparable collaboration costs where evidence exists.
 
 ## Theoretical grounding
 The method draws on tacit knowledge, knowledge creation, cognitive task analysis, CommonKADS, knowledge management, information architecture, human-AI interaction, transfer and provenance. It uses these as analytical lenses, not claims of formal method compliance or historical use. See [research references](method-sources.md#knowledge-engineering). Use the [interview and evidence record](../templates/knowledge-record.md) and [synthetic walkthrough](../examples/knowledge-engineering-demo/README.md).

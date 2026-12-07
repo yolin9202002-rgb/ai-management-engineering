@@ -5,7 +5,7 @@ description: Diagnose reproducible, intermittent, or unexplained software failur
 
 # 系統性除錯｜Systematic Debugging
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.2 (V0.13 snapshot) · effectiveness of this revision not established.
 
 **用途：** 將已知異常轉化為可查證的根因及必要修復證據。依 [核心工作原則](../../principles/core-principles.md) 判斷；與 System Understanding & Impact Analysis、Implementation、Review 按需組合。不增加 Gate 或擴張授權。
 
@@ -29,8 +29,8 @@ description: Diagnose reproducible, intermittent, or unexplained software failur
 
 ## 4. 收斂與交付
 
-臨時診斷只收集必要資訊，遮蔽憑證、敏感資料及不必要的輸出；結束時清理本輪新增的臨時工具、診斷日誌與資源（保留有明確價值且獲授權的正式觀測）。不為除錯新增常駐管理層。沿用既有任務交付，簡述原症狀、根因證據、修正位置、原始情境及回歸驗證結果；區分已證實與尚未證實事項。根因及必要驗證成立即停止；反覆無進展則重新評估假設或取得最小必要證據，不原樣重試。可重用的教訓依適當保存，不逐次新增報告。
+臨時診斷只收集必要資訊，遮蔽憑證、敏感資料及不必要的輸出；結束時清理本輪新增的臨時工具、診斷日誌與資源（保留有明確價值且獲授權的正式觀測）。不為除錯新增常駐管理層。沿用既有任務交付，簡述原症狀、根因證據、修正位置、原始情境及回歸驗證結果；區分已證實與尚未證實事項。根因及必要驗證成立即停止；反覆無進展則重新評估假設或取得最小必要證據，不原樣重試。可重用的教訓依既有經驗紀錄s 機制保存，不逐次新增報告。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#systematic-debugging) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#systematic-debugging) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.2); this public candidate is not an independent effectiveness trial.

@@ -5,13 +5,13 @@ description: Evaluate whether an AI skill, workflow, or model/tool configuration
 
 # 技能成效評估｜Skill Evaluation
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.3 (V0.13 snapshot) · effectiveness of this revision not established.
 
-依 [方法與技能圖書館](../../docs/skill-design.md) §2、4–5 與 [核心工作原則](../../principles/core-principles.md)。此 Skill 提供工作方法的成效判讀與比較技術；既有 Review 裁決單次工作成果，TDD & Effective Validation 建立功能證據，管理原則維護正式版本。本方法不增加例行評估、固定分數、強制雙跑或權責。
+依 [圖書館管理原則](../../docs/skill-design.md) §2、4–5 與 [核心工作原則](../../principles/core-principles.md)。此 Skill 提供工作方法的成效判讀與比較技術；既有 Review 裁決單次工作成果，Effective Verification 建立功能證據，管理原則維護正式版本。本方法不增加例行評估、固定分數、強制雙跑或權責。
 
 ## 1. 定義值得回答的問題
 
-先辨識實際需要裁決的差異：方法是否被選中、是否正確執行、是否讓成果更正確或更有效率、是否仍值得保留。以真實工作、既有 Lesson 及交付證據為起點。先確定應有行為、不可犧牲的正式要求、可觀測成果及有意義的成本，必要判準在比較前確立，不因結果改寫。缺乏具體問題或改善機會則不評估。
+先辨識實際需要裁決的差異：方法是否被選中、是否正確執行、是否讓成果更正確或更有效率、是否仍值得保留。以真實工作、既有經驗紀錄 及交付證據為起點。先確定應有行為、不可犧牲的正式要求、可觀測成果及有意義的成本，必要判準在比較前確立，不因結果改寫。缺乏具體問題或改善機會則不評估。
 
 ## 2. 先重用證據；必要才比較
 
@@ -21,7 +21,7 @@ description: Evaluate whether an AI skill, workflow, or model/tool configuration
 
 ## 3. 以實際價值判讀，而非綜合分數
 
-先核對必要正確性、設計、權限及實際遵循已確認方法的情況，重大偏離不能由成本改善抵銷；再比較實際完成程度、時間、Token、人工介入、返工與維護負擔中真正相關且可取得的指標。依核心工作原則的總成本判斷 區分權責者的必要確認、交付、授權與驗收，以及因錯誤、遺漏或反覆執行造成的額外介入；必要控制不列為管理失效，保留的控制方式不能被自動化效益抵銷。記錄量測來源、範圍及單位；缺資料填未取得，不估算或冒充節省率。若模型與方法同時改變，只能評估整體配置，不能將增益歸因於其中一項。
+先核對必要正確性、設計、權限及實際遵循已確認方法的情況，重大偏離不能由成本改善抵銷；再比較實際完成程度、時間、Token、人工介入、返工與維護負擔中真正相關且可取得的指標。依 Principles §5 區分權責者的必要確認、交付、授權與驗收，以及因錯誤、遺漏或反覆執行造成的額外介入；必要控制不列為管理失效，保留的控制方式不能被自動化效益抵銷。按研究問題選取相關的人類控制、主導權與能力證據：能否理解重要取捨、有效拒絕／介入／復原，及在新情境或更換工具時保有必要判斷。指令宣稱、正式批准權或 AI 輔助產出不等於實際控制或長期學習；必要時於授權隔離環境核實控制能力。與工作完成、品質及效率一起按需觀察，不設固定六維評分。記錄量測來源、範圍及單位；缺資料填未取得，不估算或冒充節省率。若模型與方法同時改變，只能評估整體配置，不能將增益歸因於其中一項。
 
 失效先辨識：目標／情境不適合、選書或載入失敗、已載入但未遵循、方法內容不充分、模型／工具能力或正式契約問題。以執行紀錄定位；證據不足保留假設，不由單次失敗直接增加規則。選用描述只在有實際漏觸發／誤觸發證據時評估與修改。保留有效方法、提出最小改善、合併替換或淘汰，由既有權責裁決；不自行生效。證據足夠或再測無材料性價值即停止。
 
@@ -29,8 +29,8 @@ description: Evaluate whether an AI skill, workflow, or model/tool configuration
 
 問題與判準｜方法及版本、模型與環境｜基準／候選的實際成果與證據位置｜必要行為結果｜相關成本及未取得項目｜可能根因、混雜因素與裁決。無基準時明示「使用觀察，非比較」。不另建永久評估資料庫或例行報告。
 
-接入時優先使用既有工具、支援的原生執行事件及可取得的使用量，必要才採輕量檢查腳本；不依賴未確認可用的託管評估平台，不自行建造評估管理系統。環境無獨立執行能力時，重用既有證據，不假造 A/B；沿用各專案既有待驗證紀錄，不另派逐項測試。
+接入時優先使用既有工具、Codex CLI 已支援版本的執行事件及可取得的使用量，必要才採輕量檢查腳本；不依賴未確認可用的託管評估平台，不自行建造評估管理系統。環境無獨立執行能力時，重用既有證據，不假造 A/B；沿用各專案既有待驗證紀錄，不另派逐項測試。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#skill-evaluation) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#skill-evaluation) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.3); this public candidate is not an independent effectiveness trial.

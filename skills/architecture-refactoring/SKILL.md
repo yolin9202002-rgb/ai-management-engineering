@@ -5,7 +5,7 @@ description: Design module responsibilities and interfaces, or identify and carr
 
 # 架構設計與重構｜Architecture Design & Refactoring
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.2 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約。以最少必要結構及呼叫端知識提供完整、可維護、可驗證的行為，降低理解、修改、執行及維護成本；不以檔案、模組或行數為成果。不授予實作或正式設計變更權限。
 
@@ -33,10 +33,10 @@ description: Design module responsibilities and interfaces, or identify and carr
 
 由 [Task Planning](../task-planning/SKILL.md) 或 [Implementation](../implementation/SKILL.md) 承接已授權工作。既有程式轉換先確認須保留的正式行為，按需使用 [System Understanding & Impact Analysis](../system-understanding/SKILL.md) 識別呼叫者、狀態、資料及外部契約。能安全於同一變更遷移呼叫者並移除舊路徑時一併完成，避免平行權威、永久轉接或重複工作；外部相容、資料遷移或安全要求確需分段時，保留必要過渡與明確退出條件。不擅自刪除有效資料、外部接口或其他人的工作。
 
-以呼叫者可觀測行為、必要契約及直接受影響路徑驗證；按需使用 [TDD & Effective Validation](../effective-verification/SKILL.md) 選擇回歸、獨立預期值及內部必要不變量證據。舊輸出只有符合正式規格才可作為等價基準，既有缺陷不應固化。效能收益依 [Performance Analysis & Optimization](../performance-analysis-optimization/SKILL.md) 使用可比量測，不以行數或測試數替代。
+以呼叫者可觀測行為、必要契約及直接受影響路徑驗證；按需使用 [Effective Verification](../effective-verification/SKILL.md) 選擇回歸、獨立預期值及內部必要不變量證據。舊輸出只有符合正式規格才可作為等價基準，既有缺陷不應固化。效能收益依 [Performance Analysis & Optimization](../performance-analysis-optimization/SKILL.md) 使用可比量測，不以行數或測試數替代。
 
 實作反饋若揭露責任外洩、繞路、平行狀態或大量同類特例，重新核對介面及責任，優先局部修正或減法；正式契約變更仍須先裁決。沿既有交付說明移除／重用責任、保留契約、相關路徑、驗證及必要過渡。[Review](../review/SKILL.md) 裁決成果；達必要改善即停止，無材料性進展時重新評估收益，不擴張成全面重構。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#architecture-refactoring) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#architecture-refactoring) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.2); this public candidate is not an independent effectiveness trial.

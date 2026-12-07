@@ -1,6 +1,8 @@
 # Methods & Skills Library｜工作方法與技能圖書館
 
-Collect, select and maintain reusable working methods while leaving project requirements and authority with the project. The problem is enabling reuse without duplicate instructions, compulsory loading or speculative additions.
+The research question is how to convert experience into reusable, composable capabilities that improve reliable human–AI work. Methods should be understandable, selectable, adaptable and removable. Growth means better outcomes and fewer unnecessary procedures, not more skills.
+
+收藏可重用的能力與經驗，而非不斷累積的限制；以實際成果、方法遵循及人類能力評估改善。
 
 ```mermaid
 flowchart LR

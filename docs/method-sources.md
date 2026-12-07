@@ -4,6 +4,10 @@ The library combines independently authored methods, conceptual references and a
 
 Source links below identify the affected methods and original influences. Referenced pages are mutable and were not pinned in the source notes; incomplete retrieval is noted where known. Available linked repository source files were checked on 2026-12-07; an English exact-text comparison found no matching source lines of 70 or more characters, which does not detect translation or establish originality. Method effectiveness and runtime compatibility are not established.
 
+## v0.3.0 source baseline
+
+Public working instructions are adapted from the author’s Workflow Library V0.13 snapshot (2026-12-07), with public paths and existing naming retained. The core principles reflect V0.4, library design V0.6, workflow V0.8, and each skill revision is listed in the [index](skills-index.md). The private source contains project-specific evidence and historical records that are not bundled here. A prior private V0.10 engineering trial informed subsequent revisions; this is not a trial of V0.13. No public causal comparison or claim of improved adherence, cost or human learning is made. The new philosophy is the author’s synthesis of Human Agency & Professional Evolution and professional-value research. See [research references](../REFERENCES.md#human-agency-and-professional-value). Existing historical source checks below relate to v0.2.0; no new full-text or license review was conducted for this candidate.
+
 ## Core principles
 
 Purpose, design fidelity, root cause, sufficiency, total cost and convergence. Original research drew on practical work and these public methods:

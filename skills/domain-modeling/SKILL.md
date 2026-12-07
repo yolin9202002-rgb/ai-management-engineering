@@ -5,7 +5,7 @@ description: Clarify and maintain shared domain terminology, concept boundaries,
 
 # 共用領域語言與概念建模｜Domain Modeling
 
-> Method effectiveness has not been independently established.
+> Public candidate · Workflow Library V0.1 (V0.13 snapshot) · effectiveness of this revision not established.
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目的為使使用者、AI、正式規格與實際產物共享準確的概念理解，不以新增術語或文件數量為成果。
 
@@ -35,4 +35,4 @@ description: Clarify and maintain shared domain terminology, concept boundaries,
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#domain-modeling) for attribution and limitations. This method has not been independently evaluated for effectiveness.
+See [method sources](../../docs/method-sources.md#domain-modeling) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.1); this public candidate is not an independent effectiveness trial.
