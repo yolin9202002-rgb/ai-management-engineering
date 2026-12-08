@@ -67,6 +67,10 @@ flowchart LR
 
 **AI Agent 使用方式：** 建議保持完整 Repository 及原有目錄結構可供讀取，或明確提供所需的共用原則及引用方法。`SKILL.md` 採 Agent Skills metadata 格式，正文為繁體中文。隔離測試中，Vercel Labs Skills CLI 1.10.1 可列出全部 14 項技能，並將單項及整套技能複製安裝至專案；單項安裝缺少共用原則、其他技能及文件的引用，整套安裝仍缺少共用原則及文件的引用。可列出或安裝不等於 Agent 已載入、選用、獲得授權或證實方法有效。
 
+## 相關研究
+
+[AI-assisted Professional Development（APD）](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) 探索如何透過 AI 適應式對話，將個人經歷轉化為有結構、可重用的專業知識。兩項獨立專案都以增強人類能力並保有人類主導權為目標，可各自使用。
+
 ## 證據與公開
 
 工程改善 Lab 記錄軟體合約結果；協作與知識工程案例是虛構的書面示範，並非模型實測或真實企業案例。14 項候選技能已依 Workflow Library V0.13 更新。先前私人實務提供改善經驗，但新版的遵循率、品質、成本、控制及人類學習效益尚無公開比較證據。AI 輔助產出不等於人類可保有的能力。方法成效應依[評估規格](docs/evaluation-protocol.md)另行評估。不得將測試成功等同於技能因果效益。

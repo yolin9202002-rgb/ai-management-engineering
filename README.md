@@ -70,6 +70,10 @@ flowchart LR
   L --> H
 ```
 
+## Related Research
+
+[AI-assisted Professional Development (APD)](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) explores how adaptive AI conversations can turn personal experience into structured, reusable professional knowledge. Both projects share the goal of human capability augmentation while preserving human agency, and can be used independently.
+
 ## Evidence and publication
 
 The engineering lab and its evaluation record deterministic software behavior. The fourteen methods reflect the Workflow Library V0.13 candidate. Prior private work informed their design, but no public comparison establishes the new revision’s adherence, quality, cost, control or human learning benefits. AI-assisted output is not evidence of retained human capability. Consult the [evaluation protocol](docs/evaluation-protocol.md) to assess such claims separately.
