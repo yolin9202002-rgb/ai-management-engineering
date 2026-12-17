@@ -1,42 +1,72 @@
 ---
 name: agent-delegation-model-routing
-description: Choose single-agent work, bounded delegation, independent comparison, or dependent work coordination when the current goal benefits from multiple agents or model configurations. Use for material coordination or model-selection decisions; skip routine direct work and reuse existing planning and handoff methods.
+description: Choose tools, model and reasoning effort for material cost-quality tradeoffs, adapt routing to model changes, or coordinate bounded delegation and independent work. Use for single-agent or multi-agent configuration decisions; skip routine work with an adequate existing configuration.
 ---
 
 # Agent 委派、模型路由與工作編排｜Agent Delegation, Model Routing & Orchestration
 
-> Public candidate · Workflow Library V0.4 (V0.13 snapshot) · effectiveness of this revision not established.
+> V0.7｜v0.4.0 公開候選｜待實際試行
 
 ## 1. 先決定是否委派
 
-依[核心工作原則](../../principles/core-principles.md)、現行專案契約及可用能力，先比較直接工具／單 Agent、必要獨立審查、可並行子任務及多方案比較。單一執行者足以完成時不分派；能以確定性工具核對的事項不另開模型。只有並行的資訊增益、隔離上下文、必要獨立性或降低高代價錯誤的價值足以抵銷額外成本時才委派。正式要求的獨立性不因省成本取消。
+依共用 PRINCIPLES、現行專案契約及可用能力，先比較直接工具／單 Agent、必要獨立審查、可並行子任務及多方案比較。單一執行者足以完成時不分派；能以確定性工具核對的事項不另開模型。只有並行的資訊增益、隔離上下文、必要獨立性或降低高代價錯誤的價值足以抵銷額外成本時才委派。正式要求的獨立性不因省成本取消。
 
 ## 2. 能力與責任配置
 
-- 核實環境中可實際使用的 Agent、模型、推理強度、工具、授權、資料可讀性與工作區；未確認的能力不當成既有接入。依任務及專案現行路由選最低足夠能力，環境阻擋不靠升級模型解決。
-- 主 Agent 保留目標、適用權威、必要裁決與整合責任。專業子 Agent 負責有界工作；只在工作確實需要接管時轉交完整責任，且不移轉使用者保留的決策權。
-- 依實際相依選擇順序或並行；唯讀調查較適合並行。寫入工作必須有明確且不衝突的責任／檔案或隔離工作區；不為簡單單路徑修改建立多份工作樹。
-- 重用 Task Planning 的目標、契約、授權、驗證及停止條件，Information Handoff 提供接收者缺少的資訊；不另建固定委派模板或重抄規則。
+### 2.1 依任務選用能力
+
+核實當前產品／工具中實際可用的模型版本、推理強度、上下文、工具、權限、工作區及使用限制；API、訂閱及本機配置不互相推定。以專案有效配置及已知成果作起點，按必要品質、問題不確定性、相依與錯誤代價選擇能力，而非依行數、時長或固定模型排名。
+
+| 任務特性 | 配置方向 |
+| --- | --- |
+| 可確定的比對、搜尋、計算或檢查 | 直接使用可靠工具；模型只處理必要判斷。 |
+| 設計明確、範圍有界、結果易核對 | 使用已有可靠證據支持的較輕配置。 |
+| 一般跨模組實作與驗證 | 採有效的日常配置，依實際難度調整。 |
+| 未知根因、重大語意／架構取捨、高代價錯誤 | 起始即選具足夠推理與工具能力的配置，必要時獨立審查；不強制先試低能力。 |
+
+同一模型也可調整推理投入；跨模型強度名稱不等價，高強度不保證正確。根因不明、證據矛盾、能力不足或反覆無實質進展時，先依 Task Planning §1 定位問題，補足必要上下文，再判斷是否需升級、換模型或工具；環境、授權及未決設計不靠提高強度解決。難題裁決後可降階，切換的重讀、交接及驗證成本大於收益則保留配置。分段依 Task Planning §3，不為切換另拆任務。由有權配置者執行，無切換能力只提出建議。
+
+### 2.2 Token、上下文與資源成本
+
+先消除不必要工作，再改善必要工作。使用既有有效資料、定位式讀取、精簡差異指令及適當工具輸出；未知方法先看索引／原生 description，只讀本輪必要 Skill 或章節，已有效理解直接重用。不重貼穩定契約、不為省 Token 省略必要權威、正常行為證據或使用者決策資訊。保留仍有價值的對話上下文；當歷史內容阻礙工作、接近實際限制或新工作邊界明確時，按 [Information Handoff](../information-handoff/SKILL.md) 接續必要目標、設計裁決、產物及未決事項。工具支援快取、壓縮或延續時依實際能力利用，不假定免費或無資訊損失。
+
+原生工具的精準取證技巧（按需選用，不另建工具）：
+
+- 先問本次查詢要支持什麼判斷；已知符號、檔案、章節直接讀取，不知位置先查索引、定義、引用，再讀必要上下文與直接相依。大型結構理解按 System Understanding；不可用孤立命中代替完整必要語意。
+- 在來源端縮小輸出至必要檔案、符號、欄位、行段或日誌時窗，保留定位、錯誤、安全及回溯資訊；若回傳截斷，只補真正影響判斷的缺段，而非重跑整批。例：先單獨定位指定 Skill 的章節，再讀所需段落，避免把多份搜尋、雜湊與全文混成超量回傳。
+- 相關唯讀操作可合併批次，獨立操作按需並行；保留各步結果、退出／錯誤語意，依賴前一步成功者須按相依停止。例：rg 的 0（命中）、1（無命中）、2（錯誤）分別保留；不能因最後一步回傳 0 就抹去前一錯誤。依實際 Shell／工具處理，不假定全部命令皆用同一語意；確認副作用及授權，不把唯讀意圖當成無副作用。
+- 取得充分資訊即停止查詢；缺口涉及重要設計或必要證據才擴展。避免為了壓縮而建立新工具、永久程式地圖或額外紀錄；不為日常工作固定收集 Token 或重做完整比較。
+
+比較取得可接受成果的完整成本：模型／工具使用、上下文重建、等待、人工糾正、重試、驗證與後續維護。按需要重用原生使用量及事件資料，區分輸入（含快取）、輸出（含推理，如平台如此計數）、快取寫入及其他可用計數；遵循實際欄位定義，不重複加總。Token、API 費用、訂閱額度／點數與工時不是同一量，不套用未確認的換算。缺資料明示，不由文字長度、強度或回合數推算節省率。先核對必要品質，成效比較按 [Skill Evaluation](../skill-evaluation/SKILL.md)；欲比較模型／強度時以該配置為比較變項，其餘條件盡量一致，使用既有證據或少量有價值的代表性工作，不強制雙跑。
+
+### 2.3 隨能力演進更新配置
+
+在各專案既有協作配置中維護必要的模型／工具版本、適用任務及強度、已知限制、證據及核對日期；不另建固定表格、路由資料庫或第二權威。已知模型發布、能力／價格／額度／工具重大變化或反覆實際問題影響選用時，依 [Library Principles §4](../../docs/skill-design.md) 核實當前官方資料及環境可用性，重用可比實證，必要時按 Skill Evaluation 試用受影響配置；有收益且品質符合才由權責者採用，否則保留或回退。不要求定期全面測試；官方建議是起點而非專案驗收。暫時性模型問題留在配置或使用觀察，不為其建立永久通用機制。
+
+### 2.4 責任配置
+
+- 主 Agent 保留目標、有效權威、必要裁決及整合責任；子 Agent 負責有界工作，確需接管時才轉交完整責任，不移轉使用者保留的決策權。
+- 重用 Task Planning 任務契約，由 Information Handoff 補必要資訊，不另建委派模板。
 
 ## 3. 工作相依與接續（只在多項工作確有相依時）
 
-- 以原目標及必要成果切分工作；每項有唯一責任者、必要輸入與交付。先確定真正相依的成果及可使用條件，而非只排執行順序。若工作可在同一授權及成果邊界內完整完成，直接執行；成果分段依 Task Planning §3 判斷，與 Agent 數量無關。
-- 互不相依且無寫入衝突的工作可以並行；相依工作於前項必要成果實際取得且適用後接續。等待期間可完成其餘安全且已授權工作。必要的獨立審查須針對正確的實際產物及版本，不能與尚未完成的修改混為同一證據。
-- 重用原生 Agent 狀態、訊息與共享產物。回傳成功不等於成果成立；確認接收方實際取得必要結果及正確版本，才能開始相關下游。發現新證據或變更時只重新判斷受影響的相依工作；有效分支結果保留。失敗、取消、待授權與真正完成要區分，不將整體工作一律阻擋或無限重派。
-- 主 Agent 依實際結果安排下一步；若順序、條件已確定且工具本身能直接執行，優先採原生或既有確定性操作，不增加模型判斷。只有既有機制確實不足、反覆出現同類接續需求且有可證明收益時才評估程式化編排。模型委派不轉移正式權責。
+- 成果分段依 Task Planning §3；確定相依成果及可使用條件，每項有唯一責任者、輸入與交付，不只排列順序；同一授權及成果邊界內可完整完成便直接執行。
+- 無相依且無寫入衝突才並行；唯讀調查較適合，寫入須有不衝突的責任／檔案或隔離工作區，不為簡單單路徑修改建多份工作樹。相依工作須等接收者實際取得可用的上游結果及正確版本；必要獨立審查針對精確實際產物，不混用未完成修改的證據。
+- 重用原生狀態、訊息及共享產物。區分失敗、取消、待授權與完成；回傳成功不等於成果成立。新證據只觸發受影響相依的重新判斷，保留有效分支；等待期間其餘已授權安全工作繼續，不無限重派。
+- 順序及條件已確定時優先使用原生或既有確定性操作；只有既有機制不足、同類接續需求反覆出現且有可證明收益時，才評估程式化編排。
 
 ## 4. 直接接續與整合
 
-優先使用環境原生委派、回傳與工作區能力；有材料性能力缺口才評估外部介面，不預建協調服務。只委派需要的工作，收回精簡成果、來源／產物位置、材料性問題與必要證據；不以多 Agent 同意取代驗證。主 Agent 對照正式契約整合，重用有效結果並完成原目標。若分支阻塞，僅停止相依工作；不得自行提升權限、反覆派發或宣稱尚未實際回傳的結果。
+優先使用原生委派、回傳與工作區；有材料性缺口才評估外部介面。按 Information Handoff 收回精簡成果、產物位置、材料性問題及證據。主 Agent 依正式契約整合並核對原目標，不以多 Agent 同意或未實際回傳的結果取代驗證，不自行提升權限。
 
 重大且存在真實替代方案的問題，可按同一目標、限制及驗收準則獨立探索，隔離產物，選一個一致的基礎方案，僅整合有價值且相容的部分，再用既有 Review／Validation 判斷。不要例行固定候選數、跨模型投票或強制多模型；方案明確時直接做。
 
 ## 5. 成果與停止
 
-以原始目標、實際交付、必要獨立性及總成本判斷。依需要觀察實際委派、返回、整合及人工介入；無比較證據不聲稱節省時間或 Token。達標即停止；未接入原生工具時沿用合法可行的直接或人工交付方式，不新增無必要中間系統。涉及正式規格變更與受保護操作仍依專案授權。
+以原目標、實際交付、必要獨立性及 §2.2 總成本判斷；按需觀察委派、返回、整合及人工介入。達標即停止。無原生能力則沿合法直接或人工交付；正式規格變更及受保護操作依專案授權。
 
-原生 Subagents 按上述責任與相依使用；長任務見 [Development Workflow §4](../../docs/engineering-workflow.md)。不預建 DAG、佇列、輪詢或協調服務。
+原生 Subagents 按本 Skill 使用；長任務見 [Development Workflow §4](../../docs/engineering-workflow.md)。不預建 DAG、佇列、輪詢或協調服務。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.4); this public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

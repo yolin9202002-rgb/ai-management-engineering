@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.4.0
+
+- Reliable Engineering & Adaptive Resource Optimization: ten updated and two added candidate skills, four unchanged working methods; stable public IDs and four workflow activities.
+- Seven connected research entry points; test suite engineering and artifact lifecycle management become explicit public applications.
+- Design intent and feedback, impact-based review, resource selection, evidence validity and delivery consistency.
+- Retain the previous synthetic examples and historical release records. Add a small, isolated Git evidence demonstration in the existing lab documentation.
+- Candidate packaging and static checks do not establish agent selection, adoption, productivity, cost savings or actual human learning.
+
 ## v0.3.0 — Human Agency & Collaborative Intelligence
 
 - Reframed the bilingual research entry and five areas around human agency, human capability augmentation and meaningful human control.

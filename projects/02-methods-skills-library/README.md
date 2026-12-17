@@ -12,7 +12,9 @@ flowchart LR
 
 ## Method and deliverables
 
-The [library method](../../docs/skill-design.md) describes selection, lifecycle and single-source maintenance. The [skill index](../../docs/skills-index.md) links fourteen active candidate methods, each maintained at its own `SKILL.md` path. The [evaluation protocol](../../docs/evaluation-protocol.md) separates software acceptance from method comparisons.
+The [library method](../../docs/skill-design.md) describes selection, lifecycle and single-source maintenance. The [skill index](../../docs/skills-index.md) links sixteen active candidate methods, each maintained at its own `SKILL.md` path. The [evaluation protocol](../../docs/evaluation-protocol.md) separates software acceptance from method comparisons.
+
+Method engineering refines reusable techniques, not merely restrictions. The public v0.4.0 candidate adds two independently useful asset-maintenance methods and updates ten existing methods. Preserve reproducible techniques and stable public IDs; select methods progressively. A grouped delivery copy is not a second maintenance source or proof of token savings.
 
 ## Use
 

@@ -30,3 +30,7 @@ The baseline separately implements update processing in each entry point while s
 ## Apply the skills
 
 Use the [engineering workflow walkthrough](../../docs/engineering-workflow.md#reproduce-the-lab-walkthrough) to connect system understanding, architecture decisions and effective verification to this example. The walkthrough is a way to apply the skills; the recorded contract results do not evaluate skill effectiveness.
+
+## Evidence validity supplement
+
+The [synthetic Git demonstration](docs/evidence-validity.md) reproduces commit/tree/worktree distinctions in a disposable repository. It does not modify the register implementation or measure AI-method efficacy.

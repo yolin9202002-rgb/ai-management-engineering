@@ -1,6 +1,6 @@
 # Research framework | 研究架構
 
-> v0.3.0 — Human Agency & Collaborative Intelligence
+> v0.4.0 candidate — Reliable Engineering & Adaptive Resource Optimization
 
 ## Research purpose
 
@@ -39,7 +39,7 @@ flowchart TD
 
 This is a conceptual work-level feedback loop, not a proven control standard. Low-risk routine work may proceed independently within scope. High-impact or irreversible work needs proportionate enforceable permissions, isolation and recovery. Do not maximize autonomous execution time or the number of approvals; preserve valuable joint deliberation while reducing avoidable corrections.
 
-## Five connected research areas (1 + 2 + 2)
+## Seven connected research areas (1 + 2 + 4)
 
 | Role | Area and research question | Resources |
 | --- | --- | --- |
@@ -48,11 +48,34 @@ This is a conceptual work-level feedback loop, not a proven control standard. Lo
 | Supporting capability | Agent Collaboration & Coordination: how should work, context, authority and evidence be allocated with minimum unnecessary management? | [Coordination](agent-collaboration.md) |
 | Professional application | Software Engineering Management: how can AI help people realize complex designs while preserving understanding and verifiable normal use? | [Engineering lab](../examples/engineering-improvement-lab/README.md) |
 | Professional application | Professional Knowledge Engineering: how can experience and principles become usable knowledge and transferable human judgment? | [Knowledge engineering](knowledge-engineering.md) |
+| Professional application | Test Suite Engineering & Maintenance: how can durable tests retain fault detection and avoid redundant verification? | [Project 06](../projects/06-test-suite-engineering/README.md) |
+| Professional application | Development Artifact Lifecycle Management: how can artifacts be isolated, retained, verified and retired without compromising delivery integrity? | [Project 07](../projects/07-artifact-lifecycle-management/README.md) |
 
-The five areas are connected, not a fixed sequence. Project owners retain authority over goals, formal requirements, permissions and consequential decisions. The methods do not replace domain governance, safety obligations or applicable standards.
+The seven areas are connected, not a fixed sequence. Project owners retain authority over goals, formal requirements, permissions and consequential decisions. The methods do not replace domain governance, safety obligations or applicable standards.
+
+## Method and harness engineering
+
+| Layer | Responsibility |
+| --- | --- |
+| Human agency and governance | Goals, approved design, permission, consequential decisions and meaningful control. |
+| Method engineering | Reusable principles, skills and workflows that support understanding, judgment, design, execution and verification. |
+| Harness engineering | Accessible context, enforceable permissions and isolation, tools, workspace, feedback and evidence delivery. |
+| Models and native capabilities | Actual reasoning, tool use, context and delegation capabilities; verify available versions and limits. |
+
+```mermaid
+flowchart TD
+  H[Human agency and governance] --> M[Method engineering]
+  H --> X[Harness engineering]
+  M <-->|context and evidence| X
+  X <-->|execution and feedback| N[Models and native capabilities]
+  X --> E[Actual outcome and evidence]
+  E --> H
+```
+
+Distinguish enforceable safety and authorization from approved design contracts, reusable methods and preferences. Instructions are not isolation. Improve method content, selection, execution environment or capability configuration according to the actual failure, not by accumulating rules. This is a conceptual relationship, not a new workflow stage, a deployed orchestration platform or a validated general theory. A stronger model does not automatically change authority. See [library design](skill-design.md) and [coordination](agent-collaboration.md).
 
 ## Research and evidence
 
 Select relevant evidence for performance, quality, efficiency, control, agency and capability; see the [evaluation protocol](evaluation-protocol.md). An improved artifact is not automatically evidence of a better method, meaningful control or retained learning. Future work should investigate whether people can explain key choices, identify errors, change direction and transfer knowledge, and whether the system reduces rework without sacrificing intended quality. No fixed autonomy ladder, aggregate score or additional approval gate is proposed.
 
-This is the author’s synthesis of professional experience and research, adapted from the Human Agency & Professional Evolution research record (2026-12-07) and Workflow Library V0.13. It is not an external institution’s official framework or a validated general theory. See [references](../REFERENCES.md#human-agency-and-professional-value) and [method sources](method-sources.md).
+This is the author’s synthesis of professional experience and research, adapted from the author’s human agency research and Workflow Library V0.14 R3 Rev2 candidate. It is not an external institution’s official framework or a validated general theory. See [references](../REFERENCES.md#human-agency-and-professional-value) and [method sources](method-sources.md).

@@ -53,3 +53,7 @@ Knowledge transfer requires separate evaluation: recorded → accessible → und
 
 ## Theoretical grounding
 The method draws on tacit knowledge, knowledge creation, cognitive task analysis, CommonKADS, knowledge management, information architecture, human-AI interaction, transfer and provenance. It uses these as analytical lenses, not claims of formal method compliance or historical use. See [research references](method-sources.md#knowledge-engineering). Use the [interview and evidence record](../templates/knowledge-record.md) and [synthetic walkthrough](../examples/knowledge-engineering-demo/README.md).
+
+## From engineering experience to reusable methods
+
+Separate actual observations, context and evidence from proposed general lessons. Identify whether a failure concerns method design, selection/loading, execution, environment or project authority before changing the library. Preserve transferable technique and counterexamples without exposing private source records. Use existing authorized knowledge storage; do not duplicate operational state or treat a lesson as an approved instruction. See [library design](skill-design.md) and [Skill Evaluation](../skills/skill-evaluation/SKILL.md).

@@ -18,6 +18,8 @@ flowchart LR
 
 The [knowledge engineering method](../../docs/knowledge-engineering.md) describes six iterative activities, knowledge types and an evidence model. The [knowledge record](../../templates/knowledge-record.md) is an optional template. The [synthetic walkthrough](../../examples/knowledge-engineering-demo/README.md) demonstrates claims and source links using fictional records; it is not a real interview, deployment or transfer evaluation.
 
+Distill reusable engineering lessons with applicability, counterexamples and evidence boundaries. Keep project-specific evidence in its authorized source and avoid duplicate authorities. The public method does not include a private knowledge-management configuration.
+
 ## Use
 
 Start with an authorized knowledge question and sources. Elicit an account, distinguish observations from inference, link claims to evidence, model relevant knowledge and ask a domain expert to validate it. Use [Domain Modeling](../../skills/domain-modeling/SKILL.md), [Information Handoff](../../skills/information-handoff/SKILL.md) and [Effective Verification](../../skills/effective-verification/SKILL.md) only where applicable. Review [research references](../../docs/method-sources.md#knowledge-engineering) and the [evaluation protocol](../../docs/evaluation-protocol.md) before drawing conclusions about knowledge transfer.

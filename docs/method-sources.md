@@ -4,6 +4,10 @@ The library combines independently authored methods, conceptual references and a
 
 Source links below identify the affected methods and original influences. Referenced pages are mutable and were not pinned in the source notes; incomplete retrieval is noted where known. Available linked repository source files were checked on 2026-12-07; an English exact-text comparison found no matching source lines of 70 or more characters, which does not detect translation or establish originality. Method effectiveness and runtime compatibility are not established.
 
+## v0.4.0 candidate source baseline
+
+Public working instructions adapt the author’s Workflow Library V0.14 R3 Rev2 candidate, preserving stable public IDs and full working techniques while excluding private records, settings, source histories and operational evidence. Ten existing methods are updated and two added; four retain their previous working instructions. Core principles reflect V0.5, library design V0.6, workflow V0.11. See the [skill index](skills-index.md). The earlier v0.3.0 source and installer checks below are historical, not repeated checks of this candidate. The additional public references in this file are retained from the author’s source notes; they are conceptual references, not copied source code or a new full-text/license audit. Some research was based on abstracts or overviews. No public causal improvement, cost saving or general effectiveness is established.
+
 ## v0.3.0 source baseline
 
 Public working instructions are adapted from the author’s Workflow Library V0.13 snapshot (2026-12-07), with public paths and existing naming retained. The core principles reflect V0.4, library design V0.6, workflow V0.8, and each skill revision is listed in the [index](skills-index.md). The private source contains project-specific evidence and historical records that are not bundled here. A prior private V0.10 engineering trial informed subsequent revisions; this is not a trial of V0.13. No public causal comparison or claim of improved adherence, cost or human learning is made. The new philosophy is the author’s synthesis of Human Agency & Professional Evolution and professional-value research. See [research references](../REFERENCES.md#human-agency-and-professional-value). Existing historical source checks below relate to v0.2.0; no new full-text or license review was conducted for this candidate.
@@ -16,6 +20,10 @@ Purpose, design fidelity, root cause, sufficiency, total cost and convergence. O
 - <https://github.com/cursor/plugins/blob/main/pstack/skills/principle-guard-the-context-window/SKILL.md>
 - <https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md>
 - <https://github.com/Fission-AI/OpenSpec/blob/main/docs/concepts.md>
+
+Additional v0.4.0 conceptual references (carried forward from source notes):
+- [Design Council Framework for Innovation](https://www.designcouncil.org.uk/resources/framework-for-innovation)
+- [Google SRE Eliminating Toil](https://sre.google/workbook/eliminating-toil/)
 
 ## Library management
 
@@ -35,7 +43,8 @@ Author integration of four activities and native capability selection; retained 
 - <https://github.com/Fission-AI/OpenSpec/blob/main/docs/concepts.md>
 - <https://github.com/Fission-AI/OpenSpec/blob/main/docs/reviewing-changes.md>
 
-
+Additional v0.4.0 conceptual references (carried forward from source notes):
+- [Design Council Framework for Innovation](https://www.designcouncil.org.uk/resources/framework-for-innovation)
 
 ## task-planning
 
@@ -98,6 +107,12 @@ How, why and impact are consolidated; repository map and precise navigation are 
 
 Some architect supporting files, the refactoring playbook and caller migration source were not obtained in full. No fixed multi-agent or scaffold procedure is adopted.
 
+Additional v0.4.0 conceptual references (carried forward from source notes):
+- [Parnas, modular decomposition](https://doi.org/10.1145/361598.361623)
+- [Building Evolutionary Architectures overview](https://evolutionaryarchitecture.com/precis.html)
+- [Alpern and Schneider, Defining Liveness](https://doi.org/10.1016/0020-0190(85)90056-0)
+- [AWS, Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+
 ## systematic-debugging
 
 [Method](../skills/systematic-debugging/SKILL.md). Conceptual references:
@@ -117,6 +132,10 @@ Some architect supporting files, the refactoring playbook and caller migration s
 
 The separate test-behavior-not-implementation source was not retrieved in full. No mandatory TDD or blanket test requirement.
 
+Additional v0.4.0 conceptual references (carried forward from source notes):
+- [ISTQB CTFL overview](https://www.istqb.org/certifications/certified-tester-foundation-level)
+- [Google Testing Blog, Test Behavior Not Implementation](https://testing.googleblog.com/2013/08/testing-on-toilet-test-behavior-not.html)
+
 ## performance-analysis-optimization
 
 [Method](../skills/performance-analysis-optimization/SKILL.md). Conceptual references:
@@ -124,6 +143,9 @@ The separate test-behavior-not-implementation source was not retrieved in full. 
 - <https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/poteto-mode/playbooks/runtime-forensics.md>
 
 Benchmark checklist was not retrieved in full. Comparable workload and completion checks are author design choices.
+
+Additional v0.4.0 conceptual references (carried forward from source notes):
+- [Google SRE Eliminating Toil](https://sre.google/workbook/eliminating-toil/)
 
 ## agent-delegation-model-routing
 
@@ -135,6 +157,14 @@ Benchmark checklist was not retrieved in full. Comparable workload and completio
 
 The orchestration playbook was available only as a search summary in the original study and returned HTTP 404 when checked on 2026-12-07; it is not a direct extraction source. No actual subagent or SDK trial.
 
+Additional v0.4.0 conceptual references (carried forward from source notes):
+- [OpenAI model selection](https://developers.openai.com/api/docs/guides/model-selection)
+- [Reasoning models](https://developers.openai.com/api/docs/guides/reasoning)
+- [Prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching)
+- [API deployment checklist](https://developers.openai.com/api/docs/guides/deployment-checklist)
+- [FrugalGPT](https://arxiv.org/abs/2305.05176)
+- [RouteLLM](https://arxiv.org/abs/2406.18665)
+
 ## skill-evaluation
 
 [Method](../skills/skill-evaluation/SKILL.md). Conceptual references:
@@ -144,6 +174,32 @@ The orchestration playbook was available only as a search summary in the origina
 - <https://committee.iso.org/standard/17025>
 
 ISO/IEC 17025 overview is inspiration only, not certification or interpretation of the full standard. No independent A/B trial.
+
+## test-suite-engineering-maintenance
+
+[Method](../skills/test-suite-engineering-maintenance/SKILL.md). Organization, parametrization, fixtures and test isolation; distinction between regression selection, suite reduction and fault-detection loss. Papers were consulted through public abstracts, not reproduced experiments. Gerard Meszaros, xUnit Test Patterns, was consulted via public chapters and a book description, not the full book.
+
+- <https://pytest.org/en/stable/explanation/goodpractices.html>
+- <https://docs.pytest.org/en/stable/how-to/parametrize.html>
+- <https://docs.pytest.org/en/stable/how-to/fixtures.html>
+- <https://testing.googleblog.com/2021/06/how-much-testing-is-enough.html>
+- <https://doi.org/10.1002/stvr.430>
+- <https://doi.org/10.1145/2786805.2786878>
+
+## development-artifact-lifecycle-management
+
+[Method](../skills/development-artifact-lifecycle-management/SKILL.md). Output isolation, temporary directory scope, Git worktree and retention responsibility. No fixed retention period, cleanup procedure or deletion authority is imported.
+
+- <https://cmake.org/cmake/help/book/mastering-cmake/chapter/Getting%20Started.html>
+- <https://docs.pytest.org/en/stable/how-to/tmp_path.html>
+- <https://git-scm.com/docs/git-worktree>
+- <https://git-scm.com/docs/git-clean>
+- <https://git-scm.com/docs/gitignore>
+- <https://docs.github.com/en/actions/how-tos/manage-workflow-runs/remove-workflow-artifacts>
+
+## Evidence validity and delivery
+
+The candidate refinements connect actual deliverables, applicable contracts, scope, conditions and required approvals. The [Git documentation](https://git-scm.com/docs/git) and the [local synthetic demonstration](../examples/engineering-improvement-lab/docs/evidence-validity.md) illustrate commit and worktree identity; [GitHub protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) is a conceptual reference for formal approval applicability. No branch protection or merge queue is required by this method; no repository configuration or private release evidence is published.
 
 ## Knowledge engineering
 

@@ -5,7 +5,7 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 # 跨對話協作與資訊交付｜Information Handoff
 
-> Public candidate · Workflow Library V0.4 (V0.13 snapshot) · effectiveness of this revision not established.
+> V0.7｜v0.4.0 公開候選｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目標是讓接收者取得足以正確接續的資訊，降低不必要的人工搬運、重複讀取及上下文遺失；不新增交接 Gate，不產生額外操作授權。
 
@@ -13,11 +13,11 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 先確認交付對象、目的及接收者實際可取得的上下文。已有且仍有效的資訊直接重用；不能假設其他對話、Agent 或專案能讀到本地檔案、歷史訊息、記憶或工作區。
 
-按用途提供原始目標、本輪差異、有效決策及規格定位、必要證據（實際檔案／符號／產物位置）、授權範圍、未決問題或下一步；沿用執行者現有成果回報，不要求接收者重新探索已有資訊；不機械式填滿欄位。可取得的權威來源以精確引用代替重抄；無法取得的必要內容直接補足，或明示缺口與影響。保持交付內容完整且可用，不因縮短文字而遺漏必要前提。
+按用途提供原始目標與設計意圖、本輪差異、有效決策及規格定位、必要證據（實際檔案／符號／產物位置）、授權範圍、未決問題或下一步；日常成果回饋沿 Implementation §4 的實作方式及結構資訊，使接收者掌握實際狀態，而非只傳 PASS。沿用執行者現有成果回報，不要求接收者重新探索已有資訊；不機械式填滿欄位。可取得的權威來源以精確引用代替重抄；無法取得的必要內容直接補足，或明示缺口與影響。保持交付內容完整且可用，不因縮短文字而遺漏必要前提。
 
 ## 2. 選擇最低足夠的交付方式
 
-依當前工具、權限、風險及專案指定的控制方式，優先重用接收者已可讀取的共用成果、有效文件或工作區；需要傳遞時只補必要差異。必要 Source 或證據無法直接取得時，才建立範圍足夠的交付副本（例如 ZIP）；集中於專案指定交付位置，重用仍有效的版本，不逐次重建。若權責者指定人工確認與轉交作為任務或進度控制點，保留該方式，不以直接派發或自動接續替代。未實際傳送或核實可讀性，不宣稱接收方已取得。只分享授權範圍內的資訊，不因跨環境協作而擴張權限。
+依當前工具、權限、風險及專案指定的控制方式，優先重用接收者已可讀取的共用成果、有效文件或工作區；需要傳遞時只補必要差異。日常派工或成果回饋以精簡對話即可時不另建檔案；局部疑點先提供必要 Source、diff 或證據。可讀資料夾的 Work／Agent 等環境在需要審查的節點直接定位有權存取的實際工作區及版本；不能讀取 Source 的 Chat 等環境，僅在裁決需要而對話回饋不足時，提供足夠檔案或交付副本（例如 ZIP）。正式發布、保存或必要獨立審查依原契約，不以精簡交接取消。交付副本依 [Development Artifact Lifecycle Management](../development-artifact-lifecycle-management/SKILL.md) 使用既有位置與有效版本。同一工作範圍持續進行時，更新既有有效交付產物，讓基準版本、累積差異、最新成果與未完成事項一致，不因每輪回報另建副本。接收者可取得基準才採累積差異；不足以支持審查時補必要 Source 快照及契約。替換前確認仍需保存的歷史證據、唯一成果與復原資源已另有可靠來源，並避免接收者將舊副本當成當前版本。若權責者指定人工確認與轉交作為任務或進度控制點，保留該方式，不以直接派發或自動接續替代。未實際傳送或核實可讀性，不宣稱接收方已取得。只分享授權範圍內的資訊，不因跨環境協作而擴張權限。
 
 由使用者人工轉交時，依使用者偏好及介面能力提供方便且完整的單一交付單位；可操作的一鍵複製介面優先僅顯示用途及必要摘要，複製完整轉交內容，不在畫面重複展開。不能實際提供複製按鈕時，使用單一完整可複製區塊或適用檔案；不提供假按鈕，不強制任務卡或固定格式。使用者另有交付偏好時依其要求。
 
@@ -27,7 +27,7 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 交接正在執行的工作時，交代已知進度、尚待取得的結果、適用授權與接續條件，不預填結果或直接重派同一工作。接收者利用已有效的上下文，只補核實會影響當前決策的差異。若發現材料性衝突，按專案權威及最新有效裁決處理。
 
-長期規格、短期進度及單次交付資訊依各自有效來源保存；不將每次交接變成新的正式規格或平行狀態來源。只有接續工作確有需要時才建立或更新交接紀錄。
+長期規格、短期進度及單次交付資訊依各自有效來源保存；不將每次交接變成新的正式規格或平行狀態來源。只有接續工作確有需要時才建立或更新交接紀錄；日常對話不必每次產生 ZIP、STATE 或 HANDOFF。
 
 需要跨對話或跨工作階段保存進度時，優先更新既有的有效工作狀態來源；無可用來源且確有接續需求時，才建立精簡交接。保留目前目標與進度、已完成且仍有效的成果、已定案事項、尚在執行或待回報的工作、阻擋、必要版本與授權、下一步及容易被遺漏的重要獨立工作線（按需）。優先在取得當輪成果並完成必要裁決後交接；必須提前交接時，保留實際待回報狀態，不假定工作已完成。
 
@@ -35,10 +35,10 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 ## 4. 完成及能力適應
 
-交付足以使接收者依目的繼續，且未隱藏材料性缺口，即完成本次交付；實際接收、執行或驗收是否成立另依證據判斷，不增加例行回執要求。無須交付則直接繼續工作。交付副本不是唯一正式成果或安全備份。建立時依專案契約確認用途、owner、接收者及結束條件；新版已可取代舊版、接收者取得必要內容、唯一成果及證據已可靠保存、無剩餘 consumer 且授權成立時，安全清理副本。附件不當作唯一長期備份；不另建回執 Gate、registry 或管理器。
+交付足以使接收者依目的繼續，且未隱藏材料性缺口，即完成本次交付；實際接收、執行或驗收是否成立另依證據判斷，不增加例行回執要求。無須交付則直接繼續工作。接收者仍需使用交付副本時保留；已完成傳遞或有有效替代時，依 [Development Artifact Lifecycle Management](../development-artifact-lifecycle-management/SKILL.md) 確認保存及授權條件後退役，不將交付附件當作唯一長期備份。
 
 隨模型及工具能力提升，優先減少重複複製、上下文重建及不必要的角色間交接；保留權責者指定的人工確認與交付。方法不依賴特定介面或傳輸工具；能力改善及藏書演進依 [圖書館管理原則](../../docs/skill-design.md)。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#information-handoff) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.4); this public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#information-handoff) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

@@ -5,9 +5,9 @@ description: Investigate and improve measured software performance, resource con
 
 # 效能分析與優化｜Performance Analysis & Optimization
 
-> Public candidate · Workflow Library V0.2 (V0.13 snapshot) · effectiveness of this revision not established.
+> V0.3｜v0.4.0 公開候選｜待實際試行
 
-依 [核心工作原則](../../principles/core-principles.md) 及專案契約。提供效能診斷與量測方法；與 System Understanding & Impact Analysis、Systematic Debugging、Implementation、Effective Verification 按需組合。唯讀調查不授予修復、部署或正式環境操作權限，不新增 Gate。
+依 [核心工作原則](../../principles/core-principles.md) 及專案契約。提供效能診斷與量測方法；與 System Understanding & Impact Analysis、Systematic Debugging、Implementation、TDD & Effective Verification 按需組合。唯讀調查不授予修復、部署或正式環境操作權限，不新增 Gate。
 
 ## 1. 確認真正值得改善的工作
 
@@ -15,7 +15,7 @@ description: Investigate and improve measured software performance, resource con
 
 ## 2. 找到實際瓶頸與無效工作
 
-沿正常觸發、處理、結果與終止位置，確認讀取、下載、驗證、運算、寫入、掃描及背景工作的次數、必要性、可重用性。對需要證明的效能問題，在代表性情境取得基準；按需使用既有計時、工作計數、CPU profile、trace、記憶體快照或聚焦觀測。先用最便宜而充分的證據定位，不預設使用完整 profiler 或建立觀測平台。明顯重複工作可由 Source 與直接行為證據定位；未量測的速度改善不得寫成實測成果。
+沿正常觸發、處理、結果與終止位置，確認讀取、下載、驗證、運算、寫入、掃描及背景工作的次數、必要性、可重用性。依有效契約區分已有合格結果的普通讀取、必要輸入變化、合法缺口或失效，以及稽核／重播等不同目的；對各相關情境定位應做與不應做的工作，不將其中一條路徑的必要查驗強加給其他路徑。對需要證明的效能問題，在代表性情境取得基準；按需使用既有計時、工作計數、CPU profile、trace、記憶體快照或聚焦觀測。先用最便宜而充分的證據定位，不預設使用完整 profiler 或建立觀測平台。明顯重複工作可由 Source 與直接行為證據定位；計數器只支持其覆蓋的事件，無新增下載或寫入不能證明無重算，單一入口耗時不能代表其他路徑。先核實量測入口是否會觸發受保護操作；未授權則重用已有證據、採適當隔離或交付具體缺口及待授權量測，不以無關指標替代。未量測的速度改善不得寫成實測成果。
 
 確認熱點是否真的支配目標指標，區分 CPU、I/O、外部等待、排程、資料量、重複運算及資源未釋放；分析實際執行證據，再對應 Source 責任與觸發原因。必要時以控制單一關鍵變因的對照驗證假設。診斷資訊須有界，不能為觀測而改變工作本身或洩漏敏感資料。
 
@@ -37,4 +37,4 @@ description: Investigate and improve measured software performance, resource con
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#performance-analysis-optimization) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.2); this public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#performance-analysis-optimization) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.3); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

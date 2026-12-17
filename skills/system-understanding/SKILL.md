@@ -1,13 +1,13 @@
 ---
 name: system-understanding
-description: Locate actual system behavior, design rationale, or change impacts using source symbols, references and relevant evidence. Use when ownership, runtime flow, dependencies or change risks are unclear; skip when verified context is sufficient.
+description: Interpret approved design plans and diagrams, locate actual system behavior, design rationale, or change impacts using source symbols, references and relevant evidence. Use when ownership, runtime flow, dependencies or change risks are unclear; skip when verified context is sufficient.
 ---
 
 # 系統理解與影響分析｜System Understanding & Impact Analysis
 
-> Public candidate · Workflow Library V0.2 (V0.13 snapshot) · effectiveness of this revision not established.
+> V0.3｜v0.4.0 公開候選｜待實際試行
 
-依 [核心工作原則](../../principles/core-principles.md) 及專案契約。唯讀調查不授予修改或受保護操作權限。依問題選讀下列 How、Why 或變更影響，不要求全部執行。
+依 [核心工作原則](../../principles/core-principles.md) 及專案契約。唯讀調查不授予修改或受保護操作權限。依問題選讀下列 How、Why 或變更影響，不要求全部執行。已有設計圖或計畫時，先掌握本輪相關設計意圖，再核對現況。
 
 ## 1. How：定位實際運作
 
@@ -15,15 +15,15 @@ description: Locate actual system behavior, design rationale, or change impacts 
 
 以實際 Source（含相關未追蹤檔）、設定、測試或 Runtime 證據支持說明，區分靜態推知與觀測行為。目錄、設計圖、註解、diff、HEAD 或測試宣告不足以替代實際路徑。
 
-## 2. Why：定位設計理由
+## 2. Why：理解設計圖、計畫與設計理由
 
-依有效正式規格、重大決策及既有裁決定位目的與限制；必要時查 Git 歷史、討論、變更說明或量測，辨識當時取捨及替代方案。區分原始理由與目前效力。Source 能證明行為，不自動證明意圖或改變正式契約。直接證據附定位，推論明示依據；矛盾保留各方證據，不補造歷史，不因未找到紀錄認定不存在。
+從有效設計計畫、架構圖及正式規格找出要達成的使用結果、設計理由與本輪所在位置。讀圖時先辨識圖例、範圍與版本，沿相關節點及箭頭理解模組責任、資料權威、控制／資料流、狀態與邊界；不把示意箭頭當成已核實的呼叫或方向。把涉及的設計責任對應到 §1 的實際入口、owner、介面與消費端，辨識符合、尚未實作、實際偏離及未知之處。例如設計圖指定共用資料介面供多個策略使用，就查正常入口是否經該介面、是否另建平行資料權威；不是只找同名檔案。只查會影響任務的部分，不重畫全圖；圖文有歧義時查有效規格與裁決，不自行猜測。依有效正式規格、重大決策及既有裁決定位目的與限制；必要時查 Git 歷史、討論、變更說明或量測，辨識當時取捨及替代方案。區分原始理由與目前效力。Source 能證明行為，不自動證明意圖或改變正式契約。直接證據附定位，推論明示依據；矛盾保留各方證據，不補造歷史，不因未找到紀錄認定不存在。
 
 ## 3. Impact：辨識變更影響與關鍵條件
 
 從目標行為、基準與實際／預定變更出發，確認輸入、輸出、錯誤、副作用、責任及必須保留的正式行為。重用 How 的路徑理解，追蹤受影響的呼叫者、消費端及必要間接相依；有線索才擴展共享狀態、保存格式、外部契約、事件時序、版本相容、設定及錯誤恢復。區分預估影響與修改後實際差異，不以檔案數衡量風險。
 
-找到真正決定風險的少數條件（例如副作用不重複、舊資料可讀、權威唯一）；以觸發、失敗路徑、後果及證據區分已確認、已排除、未核實疑點。優先重用適用版本的證據；確定的 Source／契約足夠時不重跑，需執行證據時用最小重現、既有測試或聚焦整合驗證，按 [Effective Verification](../effective-verification/SKILL.md) 選技術。不可取得的證據只限制相關結論與操作。
+找到真正決定風險的少數條件（例如副作用不重複、舊資料可讀、權威唯一）；以觸發、失敗路徑、後果及證據區分已確認、已排除、未核實疑點。優先重用適用版本的證據；確定的 Source／契約足夠時不重跑，需執行證據時用最小重現、既有測試或聚焦整合驗證，按 [TDD & Effective Verification](../effective-verification/SKILL.md) 選技術。不可取得的證據只限制相關結論與操作。
 
 ## 4. 成果及接續
 
@@ -31,4 +31,4 @@ description: Locate actual system behavior, design rationale, or change impacts 
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#system-understanding) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.2); this public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#system-understanding) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.3); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
