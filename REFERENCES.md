@@ -40,3 +40,7 @@ Selected sources from the author’s 2026-12-07 research synthesis. These are co
 ## Reliable engineering and adaptive resource optimization
 
 The v0.4.0 candidate retains public references for architectural responsibility, representative verification, test suite maintenance, native resource selection and artifact isolation. See the expanded [method sources](docs/method-sources.md#v040-candidate-source-baseline) for specific references and retrieval limitations, and [evidence validity and delivery](docs/method-sources.md#evidence-validity-and-delivery) for the synthetic mechanism demonstration. No new external full-text or license audit is claimed.
+
+## Adaptive engineering capability
+
+See [v0.5.0 method sources](docs/method-sources.md#v050-candidate-source-baseline) for context engineering, incremental validation and tool-selection references, their provenance and limitations.

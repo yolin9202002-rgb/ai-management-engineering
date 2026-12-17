@@ -5,7 +5,7 @@ description: Maintain durable, authoritative project specifications and decision
 
 # 正式規格與文件維護｜Specification Maintenance
 
-> Public candidate · Workflow Library V0.1 (V0.13 snapshot) · effectiveness of this revision not established.
+> V0.2｜v0.5.0 公開候選｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目標是保存可供後續工作正確引用的有效知識，而非增加文件數量；不自行核准設計、實作或受保護操作。
 
@@ -25,6 +25,8 @@ description: Maintain durable, authoritative project specifications and decision
 
 優先更新真正擁有該內容的現有文件。必要時才建立新的正式規格；說明其用途與責任，避免同一語意由多份文件獨立維護。索引、摘要及決策紀錄可引用權威來源，僅在自身內容受影響時同步。
 
+降低日常讀取成本時先分辨資訊責任，而非縮寫所有文件：專案指示／既有配置留目的、權責、有效入口與工作方式；正式設計與圖保留行為、責任、資料權威、相依、必要限制與例外；計畫留目標、相依、階段成果、進度與有效裁決，引用正式設計而非重抄；Source／實測支持現況；歷史理由與證據沿既有版本／知識來源保存。用穩定章節、圖節點、符號、可讀路徑及適用版本定位，保留圖例與必要全局契約，不要求重畫或新增索引層。只有實質重複且權威、語意、引用、讀取條件均核實才依授權合併；已取代內容保留可追溯原件或版本，不因低頻閱讀而刪除仍需用的契約、例外、設計理由或證據。不可取得的引用補必要內容，不以短摘要取代正式原文。新對話按任務讀取必要範圍，既有有效理解不重讀。此為既有文件的設計與維護方法，不增加必讀文件或平行權威。
+
 依已核准設計記錄足以支持後續工作與驗收的目標、預期行為、責任、必要限制及成功條件（按適用範圍）；重大取捨需要回溯時保存決策理由、影響及適用範圍。內容變更採差異式更新，保留仍有效的文字及必要歷史，不順便改寫無關章節或將技術細節升格為新規範。
 
 依專案既有授權及交付方式，選擇在當輪工作一併完成必要更新或獨立處理；未獲授權時提出必要差異，不直接修改。已取代內容依適用版本及歷史保留方式處理，不留互相競爭的有效契約。
@@ -37,4 +39,4 @@ description: Maintain durable, authoritative project specifications and decision
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#specification-maintenance) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.1); this public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#specification-maintenance) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.2); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

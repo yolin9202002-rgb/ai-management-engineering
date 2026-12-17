@@ -21,6 +21,10 @@ The [coordination method](../../docs/agent-collaboration.md) compares direct, se
 
 Bidirectional design information connects planner intent to executor implementation feedback. Resource selection includes context precision, native tools, model effort, rework and necessary evidence, not merely token count. See [bidirectional design information](../../docs/agent-collaboration.md#bidirectional-design-information).
 
+## Cognitive work allocation
+
+Complete knowledge is preserved, but only the information needed for a decision is retrieved. Distinguish deterministic context preparation from engineering reasoning when that distinction saves total work; directly read necessary originals where judgment depends on them. Reuse applicable evidence across roles without reusing another role’s judgment. See [the adaptive method](../../docs/agent-collaboration.md#context-preparation-and-engineering-reasoning).
+
 ## Use
 
 Start with the goal and actual permissions; choose coordination only when useful. Use [Agent Delegation](../../skills/agent-delegation-model-routing/SKILL.md), [Task Planning](../../skills/task-planning/SKILL.md) and [Information Handoff](../../skills/information-handoff/SKILL.md) when relevant. The optional [task brief](../../templates/task-brief.md) and [review report](../../templates/review-report.md) help communicate scope and evidence. See [source references](../../docs/method-sources.md#agent-delegation-model-routing) for the method's influences and limits.

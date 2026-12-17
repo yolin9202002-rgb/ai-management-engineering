@@ -4,6 +4,20 @@ The library combines independently authored methods, conceptual references and a
 
 Source links below identify the affected methods and original influences. Referenced pages are mutable and were not pinned in the source notes; incomplete retrieval is noted where known. Available linked repository source files were checked on 2026-12-07; an English exact-text comparison found no matching source lines of 70 or more characters, which does not detect translation or establish originality. Method effectiveness and runtime compatibility are not established.
 
+## v0.5.0 candidate source baseline
+
+Public working methods adapt the author’s Workflow Library V0.14 R3 Rev4 candidate. Five methods changed: System Understanding V0.4, Agent Delegation V0.8, Information Handoff V0.8, Specification Maintenance V0.2, Effective Verification V0.7; workflow V0.12. Other eleven skills retain their existing public working text and historical provenance. Public IDs and source attribution are retained. This is not a new independent effectiveness trial.
+
+Additional conceptual and practical references from the author’s 2026-12-17–18 research notes (not a new retrieval or license audit during this public packaging):
+
+- [Anthropic, Effective Context Engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents), [Advanced Tool Use](https://www.anthropic.com/research/advanced-tool-use), [Recursive Language Models](https://arxiv.org/abs/2512.24601): context retrieval and preparation concepts, not a transplanted framework.
+- pytest official [usage](https://docs.pytest.org/en/stable/how-to/usage.html), [output](https://docs.pytest.org/en/stable/how-to/output.html), [cache](https://docs.pytest.org/en/stable/how-to/cache.html): existing runner techniques; the failure-cache options can select all or zero tests depending on state. Confirm actual execution.
+- [Google Engineering Practices](https://google.github.io/eng-practices/): meaningful, reviewable change scope and review responsibilities.
+- [pytest-testmon](https://github.com/tarpas/pytest-testmon), [PyAEDT contributor guide](https://aedt.docs.pyansys.com/version/stable/Getting_started/Contributing.html): dependency-based selection and baseline trust. Detailed Testmon dependency documentation was not fully retrieved in the source study; no tool experiment is claimed.
+- [RTK](https://github.com/rtk-ai/rtk) and [issue #3032](https://github.com/rtk-ai/rtk/issues/3032): output reduction and a historical error-summary report, not a reproduced current defect. Output-size estimates are not platform quota measurements; latest fix status was not verified in that study.
+
+No external code, tool binary, private records or operational evidence is included. Existing licenses and historical notices remain. New links are carried forward from the research notes; mutable documentation and tool behavior must be checked for the actual version in use. The design selects native capability first; no Testmon or RTK dependency or new gate is introduced.
+
 ## v0.4.0 candidate source baseline
 
 Public working instructions adapt the author’s Workflow Library V0.14 R3 Rev2 candidate, preserving stable public IDs and full working techniques while excluding private records, settings, source histories and operational evidence. Ten existing methods are updated and two added; four retain their previous working instructions. Core principles reflect V0.5, library design V0.6, workflow V0.11. See the [skill index](skills-index.md). The earlier v0.3.0 source and installer checks below are historical, not repeated checks of this candidate. The additional public references in this file are retained from the author’s source notes; they are conceptual references, not copied source code or a new full-text/license audit. Some research was based on abstracts or overviews. No public causal improvement, cost saving or general effectiveness is established.

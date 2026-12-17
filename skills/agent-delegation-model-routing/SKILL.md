@@ -5,7 +5,7 @@ description: Choose tools, model and reasoning effort for material cost-quality 
 
 # Agent 委派、模型路由與工作編排｜Agent Delegation, Model Routing & Orchestration
 
-> V0.7｜v0.4.0 公開候選｜待實際試行
+> V0.8｜v0.5.0 公開候選｜待實際試行
 
 ## 1. 先決定是否委派
 
@@ -24,11 +24,18 @@ description: Choose tools, model and reasoning effort for material cost-quality 
 | 一般跨模組實作與驗證 | 採有效的日常配置，依實際難度調整。 |
 | 未知根因、重大語意／架構取捨、高代價錯誤 | 起始即選具足夠推理與工具能力的配置，必要時獨立審查；不強制先試低能力。 |
 
-同一模型也可調整推理投入；跨模型強度名稱不等價，高強度不保證正確。根因不明、證據矛盾、能力不足或反覆無實質進展時，先依 Task Planning §1 定位問題，補足必要上下文，再判斷是否需升級、換模型或工具；環境、授權及未決設計不靠提高強度解決。難題裁決後可降階，切換的重讀、交接及驗證成本大於收益則保留配置。分段依 Task Planning §3，不為切換另拆任務。由有權配置者執行，無切換能力只提出建議。
+同一模型也可調整推理投入；跨模型強度名稱不等價，高強度不保證正確。根因不明、證據矛盾、能力不足或反覆無實質進展時，先依 Task Planning §1 定位問題，補足必要上下文，再判斷是否需升級、換模型或工具；環境、授權及未決設計不靠提高強度解決。難題裁決後可降階，切換的重讀、交接及驗證成本大於收益則保留配置。分段依 Task Planning §3，不為切換另拆任務。由有權配置者執行，無切換能力只提出建議。升階依材料性未知、相依、反證及錯誤代價，不只依模型自述信心。資源不足以作必要判斷時，保存有效成果並明示受阻裁決，其餘已授權工作繼續；不得以低成本配置冒充充分審查。跨工具是否共用資源及實際成本按當前環境核實。
 
 ### 2.2 Token、上下文與資源成本
 
 先消除不必要工作，再改善必要工作。使用既有有效資料、定位式讀取、精簡差異指令及適當工具輸出；未知方法先看索引／原生 description，只讀本輪必要 Skill 或章節，已有效理解直接重用。不重貼穩定契約、不為省 Token 省略必要權威、正常行為證據或使用者決策資訊。保留仍有價值的對話上下文；當歷史內容阻礙工作、接近實際限制或新工作邊界明確時，按 [Information Handoff](../information-handoff/SKILL.md) 接續必要目標、設計裁決、產物及未決事項。工具支援快取、壓縮或延續時依實際能力利用，不假定免費或無資訊損失。
+
+上下文準備與工程推理按實際成本及認知相依選擇，不固定模型或順序：
+- 直接精準取證為預設。資料量小、判斷與取證高度相依或高風險時，由足夠能力直接取得必要原文與相依，不強制前置。
+- 資料可界定且同對話具備足夠工具時，可用低成本能力／確定性工具定位、比對與提取必要結果，再進行所需推理；不把全文及長摘要先塞入對話，不假定切換保留快取或降低額度。
+- 大量中間資料或無關歷史明顯妨礙後續時，才採隔離準備並按 Information Handoff 傳必要結果；比較重讀、切換、交接及核實成本。資料留在實際有權讀取的來源，不能假定本機存取免費或以其他工具繞過權限／額度。
+
+準備結果保留問題、實際候選／工作區、精確來源定位、關鍵原文、正常路徑與可能反證、錯誤及截斷、材料性未知；事實與推論分開。推理者可按需直接補讀原文、必要相依及全局契約，不能只憑前置摘要裁決。例：共用責任修改，先取得圖節點與正式契約、變更基準、實際入口／owner／消費端、必要差異與未核實動態路徑，而非全庫檔案或整段 log。前置準備不代替重大設計裁決、Review 或必要獨立審查。資訊足夠即停止，不固定產出準備報告。
 
 原生工具的精準取證技巧（按需選用，不另建工具）：
 
@@ -69,4 +76,4 @@ description: Choose tools, model and reasoning effort for material cost-quality 
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.8); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

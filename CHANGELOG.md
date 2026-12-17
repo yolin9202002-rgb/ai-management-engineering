@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.5.0 — release | Adaptive Engineering Capability
+
+- Reframe bilingual entry points as research-first, with practical AI-assisted exploration and use.
+- Adapt five existing skills and workflow V0.12 from WL R3 Rev4; retain 16 public IDs, seven areas and four activities.
+- Compose base workflow, refine precise context retrieval, adaptive reasoning, documentation responsibility and native incremental verification.
+- Retain existing runnable examples and add a focused native-runner command to the existing lab documentation. No new tool dependencies or approval gates; no measured AI-method or cost improvement claimed.
+- See [release notes](docs/release-v0.5.0.md).
+
 ## v0.4.0
 
 - Reliable Engineering & Adaptive Resource Optimization: ten updated and two added candidate skills, four unchanged working methods; stable public IDs and four workflow activities.

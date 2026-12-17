@@ -5,7 +5,7 @@ description: Interpret approved design plans and diagrams, locate actual system 
 
 # 系統理解與影響分析｜System Understanding & Impact Analysis
 
-> V0.3｜v0.4.0 公開候選｜待實際試行
+> V0.4｜v0.5.0 公開候選｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 及專案契約。唯讀調查不授予修改或受保護操作權限。依問題選讀下列 How、Why 或變更影響，不要求全部執行。已有設計圖或計畫時，先掌握本輪相關設計意圖，再核對現況。
 
@@ -13,11 +13,13 @@ description: Interpret approved design plans and diagrams, locate actual system 
 
 先確認問題、有效版本／工作區、已知事實與必要未知；重用有效理解。已知入口可直接讀取；否則從現有架構索引、檔案搜尋、符號定義及引用定位，按需使用原生工具、文字搜尋或語法分析。先讀必要函式及直接相依，再沿正常觸發、控制／資料流追至結果、必要副作用及終止，辨識 owner、權威、讀寫及失敗邊界。遇到動態配置、間接呼叫、跨語言或具體疑點才擴展；符號搜尋無結果不等於不存在相依。不預建永久 Source 地圖或全面掃描。
 
+直接可讀工作區時，以當前目標、適用基準及執行者回饋定位；必要時先查 status／差異摘要，再讀指定差異、完整相關函式、呼叫者／消費端與設定。包含有關 staged、unstaged、未追蹤檔及外部實物，不以 HEAD 或單一 diff 代替候選。日常已知責任只補差異及必要證據；共用責任／介面變更擴至上下游與全局不變量；重大架構或累積偏離才深入受影響的整體正常路徑。這是 Review 依影響選擇深度的取證方法，非三個固定等級或 Gate。資料與判斷緊密相依時直接讀，不強制先分工；若由工具或低成本能力先定位，保留可追溯原文、可能反證及缺口，可補讀。停止範圍以當前判斷充分為準。
+
 以實際 Source（含相關未追蹤檔）、設定、測試或 Runtime 證據支持說明，區分靜態推知與觀測行為。目錄、設計圖、註解、diff、HEAD 或測試宣告不足以替代實際路徑。
 
 ## 2. Why：理解設計圖、計畫與設計理由
 
-從有效設計計畫、架構圖及正式規格找出要達成的使用結果、設計理由與本輪所在位置。讀圖時先辨識圖例、範圍與版本，沿相關節點及箭頭理解模組責任、資料權威、控制／資料流、狀態與邊界；不把示意箭頭當成已核實的呼叫或方向。把涉及的設計責任對應到 §1 的實際入口、owner、介面與消費端，辨識符合、尚未實作、實際偏離及未知之處。例如設計圖指定共用資料介面供多個策略使用，就查正常入口是否經該介面、是否另建平行資料權威；不是只找同名檔案。只查會影響任務的部分，不重畫全圖；圖文有歧義時查有效規格與裁決，不自行猜測。依有效正式規格、重大決策及既有裁決定位目的與限制；必要時查 Git 歷史、討論、變更說明或量測，辨識當時取捨及替代方案。區分原始理由與目前效力。Source 能證明行為，不自動證明意圖或改變正式契約。直接證據附定位，推論明示依據；矛盾保留各方證據，不補造歷史，不因未找到紀錄認定不存在。
+從有效設計計畫、架構圖及正式規格找出要達成的使用結果、設計理由與本輪所在位置。讀圖時先辨識圖例、範圍與版本，沿相關節點及箭頭理解模組責任、資料權威、控制／資料流、狀態與邊界；不把示意箭頭當成已核實的呼叫或方向。把涉及的設計責任對應到 §1 的實際入口、owner、介面與消費端，辨識符合、尚未實作、實際偏離及未知之處。例如設計圖指定共用資料介面供多個策略使用，就查正常入口是否經該介面、是否另建平行資料權威；不是只找同名檔案。只查會影響任務的部分，不重畫全圖；以既有圖節點、規格章節、計畫成果與 Source 符號定位，保留相關全局不變量、上游權威及下游責任。重用仍有效的整體理解；設計版本、契約、責任、介面或相依有材料性差異時才補讀受影響部分，基準不明或疑有累積偏離則擴展。文字圖源與圖片皆可按實際可讀性使用，不因轉錄摘要而省略圖例與方向；圖文有歧義時查有效規格與裁決，不自行猜測。依有效正式規格、重大決策及既有裁決定位目的與限制；必要時查 Git 歷史、討論、變更說明或量測，辨識當時取捨及替代方案。區分原始理由與目前效力。Source 能證明行為，不自動證明意圖或改變正式契約。直接證據附定位，推論明示依據；矛盾保留各方證據，不補造歷史，不因未找到紀錄認定不存在。
 
 ## 3. Impact：辨識變更影響與關鍵條件
 
@@ -31,4 +33,4 @@ description: Interpret approved design plans and diagrams, locate actual system 
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#system-understanding) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.3); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#system-understanding) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.4); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

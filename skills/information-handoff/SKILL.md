@@ -5,7 +5,7 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 # 跨對話協作與資訊交付｜Information Handoff
 
-> V0.7｜v0.4.0 公開候選｜待實際試行
+> V0.8｜v0.5.0 公開候選｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目標是讓接收者取得足以正確接續的資訊，降低不必要的人工搬運、重複讀取及上下文遺失；不新增交接 Gate，不產生額外操作授權。
 
@@ -19,6 +19,8 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 依當前工具、權限、風險及專案指定的控制方式，優先重用接收者已可讀取的共用成果、有效文件或工作區；需要傳遞時只補必要差異。日常派工或成果回饋以精簡對話即可時不另建檔案；局部疑點先提供必要 Source、diff 或證據。可讀資料夾的 Work／Agent 等環境在需要審查的節點直接定位有權存取的實際工作區及版本；不能讀取 Source 的 Chat 等環境，僅在裁決需要而對話回饋不足時，提供足夠檔案或交付副本（例如 ZIP）。正式發布、保存或必要獨立審查依原契約，不以精簡交接取消。交付副本依 [Development Artifact Lifecycle Management](../development-artifact-lifecycle-management/SKILL.md) 使用既有位置與有效版本。同一工作範圍持續進行時，更新既有有效交付產物，讓基準版本、累積差異、最新成果與未完成事項一致，不因每輪回報另建副本。接收者可取得基準才採累積差異；不足以支持審查時補必要 Source 快照及契約。替換前確認仍需保存的歷史證據、唯一成果與復原資源已另有可靠來源，並避免接收者將舊副本當成當前版本。若權責者指定人工確認與轉交作為任務或進度控制點，保留該方式，不以直接派發或自動接續替代。未實際傳送或核實可讀性，不宣稱接收方已取得。只分享授權範圍內的資訊，不因跨環境協作而擴張權限。
 
+跨推理強度或準備／推理角色交接時，已可共同取得的有效資訊不搬運；只傳當前判斷、有效版本／工作區及必要原文定位、事實／反證、未知與原文可取方式，按 Agent Delegation §2.2 選直接、同對話或隔離準備。直接審查時沿 Implementation §4 回饋定位實際修改與必要證據，不例行製作 Source ZIP；仍須保存正式發布、復原及適用獨立審查所需的實物。能讀同一目錄不代表看到相同候選，核對實際版本及相關未提交／未追蹤差異；需要原文而不可得時明示限制並補必要副本。不把摘要或交接者判斷當成接收者已核實結論。
+
 由使用者人工轉交時，依使用者偏好及介面能力提供方便且完整的單一交付單位；可操作的一鍵複製介面優先僅顯示用途及必要摘要，複製完整轉交內容，不在畫面重複展開。不能實際提供複製按鈕時，使用單一完整可複製區塊或適用檔案；不提供假按鈕，不強制任務卡或固定格式。使用者另有交付偏好時依其要求。
 
 ## 3. 保持資訊與工作狀態可信
@@ -31,6 +33,8 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 需要跨對話或跨工作階段保存進度時，優先更新既有的有效工作狀態來源；無可用來源且確有接續需求時，才建立精簡交接。保留目前目標與進度、已完成且仍有效的成果、已定案事項、尚在執行或待回報的工作、阻擋、必要版本與授權、下一步及容易被遺漏的重要獨立工作線（按需）。優先在取得當輪成果並完成必要裁決後交接；必須提前交接時，保留實際待回報狀態，不假定工作已完成。
 
+長期既有專案若只有近期差異而缺少初始目的、設計理由、重要契約與版本演進，新接續者可能知道下一步卻不了解原因。重用既有專案入口、正式文件、原始設計及歷史裁決，僅補影響接續的基礎脈絡與來源定位；不可用現況推造歷史。已有足夠基礎不重建；未具有效來源明示未知。採用持久知識管理時依其現有接入與恢復方法，讀取授權不等於寫入或批准權；不另建第二套狀態。
+
 接續時先取得最新有效工作狀態與使用者最新指示，再按需查閱相關正式契約及當前產物／環境事實，核對影響下一步的變化。已有充分資訊即可直接繼續，不重做已完成工作、不因切換對話重新審議已定案設計或重派尚在執行的任務；新材料性證據或有效新決策出現時才重新判斷相關事項。缺少必要狀態時只補足影響接續的缺口，不要求重述整個專案。
 
 ## 4. 完成及能力適應
@@ -41,4 +45,4 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#information-handoff) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#information-handoff) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.8); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

@@ -1,92 +1,94 @@
 # Human-AI Engineering｜人機協同工程
 
-**AI 工作流程 · Agent Skills · 人機協同智慧**
+**設計人與 AI 如何共同工作。**
 
-**增強人類能力，而不讓渡人類主導權。**
+*增強人類能力，而不讓渡人類主導權。*
 
-> v0.4.0｜可靠工程與適應性資源最佳化
+> v0.5.0 正式發布｜Adaptive Engineering Capability 適應性人機工程能力
 
-以人機協作、AI 輔助軟體開發、Agent 協調與專業知識工程為主題的公開研究專案，包含可重用的 Workflow Library、16 項候選技能、工程工作流程及應用示範。原以 AI Management & Engineering 名稱發布，Repository 網址及歷史版本維持不變。
-
-本專案是一項獨立研究，探索如何透過 AI 擴展人理解、學習、判斷、創造及實現構想的能力。研究源於科學研究、工程方法開發、品質管理及組織能力建置的專業觀點：理解原理 → 建立方法 → 解決問題 → 創造價值 → 累積可移轉的能力。
-
-當知識取得與產出成本改變，專業價值可能更取決於問題定義、專業判斷、跨領域協作及技術能否轉化為實際成果。這是待驗證的研究假說，而非認定某項人類能力永遠不會被取代。
-
-**人類主導權是目的，能力增強是價值，實質人類控制是必要條件。** 人保有形成目的、作出重大選擇及改變方向的能力；AI 在適當授權內自主工作，擴展人所能實現的構想。研究追求的是更好的人機協同智慧，而不是最高自動化程度或最多人工核准。我將 AI 視為探索、研究與實現構想的協作者，而不是理解、判斷及學習責任的替代者；希望透過工作本身累積能力，而不只是完成更多工作。
+獨立公開研究專案，以人機協作、工程管理與專業能力建構為主題，將實際問題及專業知識轉化為可重用的方法、專案工作流與可查證的工程成果。原以 AI Management & Engineering 名稱發布，Repository 網址及歷史版本不變。
 
 **Human-led 人類主導 · Engineering-driven 工程方法 · Evidence-based 實證導向**
 
-[English](README.md) · [核心原則](principles/core-principles.md) · [技能索引](docs/skills-index.md)
+[English](README.md) · [研究架構](docs/framework.md) · [16 項可重用技能](docs/skills-index.md)
 
-## 依工作需求選用技能
+## 研究目的
 
-| 我想要… | 建議先看 |
+AI 的價值不只是產出更多，而是協助人理解、學習、判斷、創造及實現原本難以完成的構想。本研究以科學探究、工程開發、品質管理及組織能力建置的觀點出發：理解原理、建立方法、解決問題、創造價值，累積可移轉的專業能力。當知識與產出成本改變，問題定義、專業判斷、跨領域協作及價值實現可能成為不同的工作瓶頸；這是研究假說，不代表特定人類能力永遠不會被取代。
+
+人類主導權是目的，能力增強是價值，實質人類控制是必要條件。人保有設定目標、重大決策及改變方向的能力，AI 在適當授權內自主工作。研究追求更好的人機協同智慧，而非最高自動化程度或最多人工核准，並希望透過工作本身累積能力。
+
+## 研究所建構的工程能力
+
+| 能力 | 研究內容 |
 | --- | --- |
-| 釐清需求與驗收情境 | [design-discovery](skills/design-discovery/SKILL.md) |
-| 理解陌生程式庫及變更影響 | [system-understanding](skills/system-understanding/SKILL.md) |
-| 規劃並派工給 AI Coding Agent | [task-planning](skills/task-planning/SKILL.md) |
-| 協調多個 AI Agent 或選擇模型 | [agent-delegation-model-routing](skills/agent-delegation-model-routing/SKILL.md) |
-| 排除反覆發生的故障或回歸問題 | [systematic-debugging](skills/systematic-debugging/SKILL.md) |
-| 設計軟體架構或重構 | [architecture-refactoring](skills/architecture-refactoring/SKILL.md) |
-| 設計有效測試及行為驗證 | [effective-verification](skills/effective-verification/SKILL.md) |
-| 跨 Agent 與對話交接上下文 | [information-handoff](skills/information-handoff/SKILL.md) |
-| 評估 AI 技能或流程是否改善工作 | [skill-evaluation](skills/skill-evaluation/SKILL.md) |
-| 維護、合併或安全退役測試 | [test-suite-engineering-maintenance](skills/test-suite-engineering-maintenance/SKILL.md) |
-| 隔離、保存與退役開發產物 | [development-artifact-lifecycle-management](skills/development-artifact-lifecycle-management/SKILL.md) |
+| Workflow Composition 工作流組合 | 從通用方法建立基本工作流，依專案目的、權責及環境配置。 |
+| Context Engineering 上下文工程 | 保留完整知識，精準取得當前判斷所需的原始資訊。 |
+| Adaptive Reasoning 適應性推理 | 依不確定性、相依及錯誤代價配置資料準備、工具及推理能力。 |
+| Architectural Fidelity 設計忠實度 | 對照正式責任、實際 Source 與正常行為，及早辨識重大偏離。 |
+| Incremental Validation 增量驗證 | 重用有效證據及既有 Runner，保留缺陷偵測及必要獨立性。 |
+| Method Evolution 方法演進 | 從真實問題、成熟技術與實際證據改善方法，減少無必要工作。 |
 
-[全部 16 項技能及選用條件](docs/skills-index.md) · [專業知識工程](docs/knowledge-engineering.md)
+## 系統架構
+
+```mermaid
+flowchart TD
+  H[人類目的與權責] --> P[專案工作流配置]
+  L[可重用原則與方法] --> B[基本工作流]
+  B --> P
+  P --> W[理解 / 規劃 / 實作 / 審查]
+  W --> E[實際成果與適用證據]
+  E --> H
+  E -->|重要經驗| L
+```
+
+**4 核心＋4 高頻＋8 按需能力。** 16 項方法形成軟體開發的基本能力組合，不是每輪必讀清單或新增階段。保留各專案必要契約。詳見[基本工作流](docs/engineering-workflow.md)、[圖書館設計](docs/skill-design.md)、[認知工作配置](docs/agent-collaboration.md#context-preparation-and-engineering-reasoning)。
 
 ## 七項研究
 
-七項研究維持一個管理體系、兩項支援能力、四項專業應用的關係，詳見[研究架構](docs/framework.md)。
+一個管理體系、兩項支援能力、四項專業應用，各研究入口連結實際方法及示範。
 
-| 研究方向 | 獨立入口 | 共用資源 |
-| --- | --- | --- |
-| 工作流程與品質管理系統 | [專案 01](projects/01-workflow-management/README.md) | [開發流程](docs/engineering-workflow.md)、[核心原則](principles/core-principles.md) |
-| 工作方法與技能圖書館 | [專案 02](projects/02-methods-skills-library/README.md) | [圖書館管理](docs/skill-design.md)、[16 項技能](docs/skills-index.md) |
-| AI 協作與任務管理 | [專案 03](projects/03-agent-collaboration/README.md) | [協作配置](docs/agent-collaboration.md)、[合成示範](examples/agent-collaboration-demo/README.md) |
-| 軟體工程與技術管理 | [專案 04](projects/04-software-engineering/README.md) | [工程改善 Lab](examples/engineering-improvement-lab/README.md) |
-| 專業知識工程與經驗建模 | [專案 05](projects/05-knowledge-engineering/README.md) | [知識方法](docs/knowledge-engineering.md)、[合成示範](examples/knowledge-engineering-demo/README.md) |
-| 測試套件工程與維護 | [專案 06](projects/06-test-suite-engineering/README.md) | [測試套件方法](skills/test-suite-engineering-maintenance/SKILL.md) |
-| 開發產物生命週期管理 | [專案 07](projects/07-artifact-lifecycle-management/README.md) | [產物管理方法](skills/development-artifact-lifecycle-management/SKILL.md)、[證據有效性示範](examples/engineering-improvement-lab/docs/evidence-validity.md) |
+| 研究方向 | 主要問題 |
+| --- | --- |
+| [01 工作流程與品質管理](projects/01-workflow-management/README.md) | 專案工作方式與人類主導 |
+| [02 工作方法與技能圖書館](projects/02-methods-skills-library/README.md) | 可重用與可組合的工作能力 |
+| [03 AI 協作與任務管理](projects/03-agent-collaboration/README.md) | 認知工作與資源配置 |
+| [04 軟體工程與技術管理](projects/04-software-engineering/README.md) | 設計忠實度與工程證據 |
+| [05 專業知識工程與經驗建模](projects/05-knowledge-engineering/README.md) | 可移轉的知識與判斷能力 |
+| [06 測試套件工程與維護](projects/06-test-suite-engineering/README.md) | 長期行為保護與增量驗證 |
+| [07 開發產物生命週期管理](projects/07-artifact-lifecycle-management/README.md) | 證據有效性與交付一致性 |
 
-## 可靠工程與適應性資源最佳化
+## 研究實作與成果
 
-本版強化設計理解與意圖傳達、架構忠實度與最低充分設計、自主解題與協作、證據有效性與重用、資源最佳化及交付一致性。維持四個工作階段。[方法工程與 Harness Engineering](docs/framework.md#method-and-harness-engineering) 說明人類權責、方法、執行條件及原生能力的關係，不代表已建立獨立 Harness 平台或證實效率提升。
+| 成果 | 可以深入了解的內容 |
+| --- | --- |
+| [工程改善 Lab](examples/engineering-improvement-lab/README.md) | 可執行的虛構維護登錄系統：用同一組測試比較行為修正與責任收斂。 |
+| [證據有效性示範](examples/engineering-improvement-lab/docs/evidence-validity.md) | 相同 Commit 不一定代表相同工作樹；不同 Commit 也可能有相同 Tree。 |
+| [Agent 協作示範](examples/agent-collaboration-demo/README.md) | 透過書面合成情境理解協作、成果及有界裁決。 |
+| [知識工程示範](examples/knowledge-engineering-demo/README.md) | 透過書面合成情境理解經驗如何形成可移轉知識。 |
+| [增量驗證與技術取捨](projects/06-test-suite-engineering/README.md#incremental-validation-and-technology-selection) | 為何優先運用原生選測及輸出控制，何時才值得評估額外工具。 |
 
-## 各部分如何連結
+Lab 只需要 Python 標準函式庫。基準版15項測試中有1項已知錯誤，改善版同一契約15項均通過；另提供指定案例的精準執行示例。書面案例不是已執行的 Agent 實驗，技術取捨研究也不是實際效能比較。
 
-```mermaid
-flowchart LR
-  H[人類目標與授權] --> W[工作流程管理]
-  W --> S[工作方法與技能]
-  W --> A[AI 協作與任務管理]
-  S --> E[軟體工程]
-  A --> E
-  S --> K[專業知識工程]
-  A --> K
-  E --> T[測試套件維護]
-  E --> D[開發產物管理]
-  T --> R[證據與審查]
-  D --> R
-  E --> R
-  K --> R
-  R --> L[人類判斷與學習]
-  L --> H
-```
+## 讓 AI 協助深入研究與應用
 
-## 開始使用
+可以讓具備 Repository 存取能力的 AI 研讀此研究、解釋方法與理由，並依自身工作需要提出改善。例如：
 
-依專案目標、有效規格及授權，選取需要的方法。已知適用方法直接讀取；未知才查索引。主文件以英文呈現，技能正文使用繁體中文，搭配英文觸發描述。支援原生 Skill 的環境依其正式接入方式使用，否則提供實際文件；必要引用須可取得，不假設自動載入。完整開發按需選用需求理解、任務規劃、實作與驗證、成果審查四個活動，簡單工作可合併。選擇合適的[任務範本](templates/task-brief.md)、[決策紀錄](templates/decision-record.md)或[審查範本](templates/review-report.md)，不強制填表。
+> 請閱讀本 Repository 的 README 與研究架構，再依我的任務選擇相關方法及一個代表性案例。說明其設計理由、適用條件、必要前提、證據與限制，與我現有的工作方式比較。區分已示範及待驗證的成果，提供實際檔案與章節定位。不要將本 Repository 當作修改我的專案或安裝工具的授權。
 
-**AI Agent 使用方式：** 建議保持完整 Repository 及原有目錄結構可供讀取，或明確提供所需的共用原則及引用方法。`SKILL.md` 採 Agent Skills metadata 格式，正文為繁體中文。前一版 v0.3.0 的隔離測試中，Vercel Labs Skills CLI 1.10.1 可列出全部 14 項技能，並將單項及整套技能複製安裝至專案；單項安裝缺少共用原則、其他技能及文件的引用，整套安裝仍缺少共用原則及文件的引用。本次16項候選技能尚未重做該安裝試驗。可列出或安裝不等於 Agent 已載入、選用、獲得授權或證實方法有效。
+實際應用仍由自己的專案目的、核准設計及授權出發，讀取[核心原則](principles/core-principles.md)及[適用技能](docs/skills-index.md)，保持原始目錄可讀取，或提供適用 `SKILL.md` 及必要引用。技能正文為繁體中文，搭配英文選用 metadata。原生 Skill 安裝依實際平台能力核實。按需使用[任務](templates/task-brief.md)、[決策](templates/decision-record.md)、[審查](templates/review-report.md)或[知識紀錄](templates/knowledge-record.md)範本。不強制安裝工具、模型配置或新管理器。
 
-## 相關研究
+<details>
+<summary>原生技能相容性與歷史安裝觀察</summary>
 
-[AI-assisted Professional Development（APD）](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) 探索如何透過 AI 適應式對話，將個人經歷轉化為有結構、可重用的專業知識。兩項獨立專案都以增強人類能力並保有人類主導權為目標，可各自使用。
+v0.3.0 隔離測試曾用 Vercel Labs Skills CLI 1.10.1 列出14項技能並複製單項及整套。單項缺少共用原則、其他技能與文件的引用；整套仍缺共用原則及文件。v0.4.0、v0.5.0 的16項技能均未重做該安裝試驗。可列出或安裝不等於 Agent 已載入、選用、獲授權或證實方法有效。應保持完整目錄或明確提供引用原件。
 
-## 證據與公開
+</details>
 
-工程改善 Lab 記錄軟體合約結果；協作與知識工程案例是虛構的書面示範，並非模型實測或真實企業案例。16 項候選技能依 Workflow Library V0.14 R3 Rev2 適配公開版。先前私人實務提供改善經驗，但新版的遵循率、品質、成本、控制及人類學習效益尚無公開比較證據。AI 輔助產出不等於人類可保有的能力。方法成效應依[評估規格](docs/evaluation-protocol.md)另行評估。不得將測試成功等同於技能因果效益。
+## 成果界線與研究演進
 
-[整體框架](docs/framework.md) · [方法來源與歸屬](docs/method-sources.md) · [來源索引](REFERENCES.md) · [第三方聲明](THIRD_PARTY_NOTICES.md) · [版本紀錄](CHANGELOG.md) · [MIT 授權](LICENSE) · [v0.4.0 版本說明](docs/release-v0.4.0.md)
+公開 v0.4.0 已建立七項研究及16項方法。本次 v0.5.0 正式版依 Workflow Library V0.14 R3 Rev4 適配五項新版方法與基本工作流，其他11項工作方法不變。沒有新增工具依賴或審查 Gate。私有實務提供研究經驗，但不公開專案設定及原始工程證據。合成 Lab 證明特定軟體契約行為，書面示範說明應用方式，均不證明新版方法的因果效益、Token 節省、人類控制或學習成效。詳見[評估規格](docs/evaluation-protocol.md)、[方法來源](docs/method-sources.md)、[版本說明](docs/release-v0.5.0.md)、[變更紀錄](CHANGELOG.md)。
+
+相關研究：[AI-assisted Professional Development（APD）](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) 研究如何透過適應式 AI 對話將經驗轉化為可重用專業知識。兩項專案可獨立使用。
+
+[研究來源](REFERENCES.md) · [第三方聲明](THIRD_PARTY_NOTICES.md) · [MIT 授權](LICENSE)

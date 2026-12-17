@@ -1,6 +1,6 @@
 # Research framework | 研究架構
 
-> v0.4.0 candidate — Reliable Engineering & Adaptive Resource Optimization
+> v0.5.0 release — Adaptive Engineering Capability
 
 ## Research purpose
 
@@ -74,8 +74,24 @@ flowchart TD
 
 Distinguish enforceable safety and authorization from approved design contracts, reusable methods and preferences. Instructions are not isolation. Improve method content, selection, execution environment or capability configuration according to the actual failure, not by accumulating rules. This is a conceptual relationship, not a new workflow stage, a deployed orchestration platform or a validated general theory. A stronger model does not automatically change authority. See [library design](skill-design.md) and [coordination](agent-collaboration.md).
 
+## Adaptive engineering capability
+
+The research extends method engineering into project configuration, context engineering and adaptive reasoning while keeping human authority and the existing four activities. A reusable method is an actual technique, not just a restriction or a prompt. The configuration is selected for each project rather than requiring every skill on every task.
+
+```mermaid
+flowchart TD
+  L[Reusable principles and methods] --> B[Base workflow composition]
+  B --> P[Project-specific configuration]
+  H[Human goals and authority] --> P
+  P --> A[Authorized work and evidence]
+  A --> H
+  A -->|material feedback| L
+```
+
+Complete knowledge need not be loaded into each reasoning session. Use direct precise retrieval by default; separate deterministic preparation from consequential reasoning when beneficial, retaining original evidence, counterexamples and access for further reading. Prefer native tools before new dependencies; select tests by changed behavior and reuse applicable evidence without weakening formal independence or acceptance. Evaluate total cost including rework, verification, human correction and maintenance. See [workflow composition](engineering-workflow.md), [coordination](agent-collaboration.md#context-preparation-and-engineering-reasoning) and [incremental validation](../projects/06-test-suite-engineering/README.md#incremental-validation-and-technology-selection). This is a candidate design, not a deployed orchestration platform or a measured efficiency gain.
+
 ## Research and evidence
 
 Select relevant evidence for performance, quality, efficiency, control, agency and capability; see the [evaluation protocol](evaluation-protocol.md). An improved artifact is not automatically evidence of a better method, meaningful control or retained learning. Future work should investigate whether people can explain key choices, identify errors, change direction and transfer knowledge, and whether the system reduces rework without sacrificing intended quality. No fixed autonomy ladder, aggregate score or additional approval gate is proposed.
 
-This is the author’s synthesis of professional experience and research, adapted from the author’s human agency research and Workflow Library V0.14 R3 Rev2 candidate. It is not an external institution’s official framework or a validated general theory. See [references](../REFERENCES.md#human-agency-and-professional-value) and [method sources](method-sources.md).
+This is the author’s synthesis of professional experience and research, adapted from the author’s human agency research and Workflow Library V0.14 R3 Rev4 candidate. It is not an external institution’s official framework or a validated general theory. See [references](../REFERENCES.md#human-agency-and-professional-value) and [method sources](method-sources.md).

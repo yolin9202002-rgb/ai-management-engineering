@@ -14,7 +14,7 @@ flowchart LR
 
 The [library method](../../docs/skill-design.md) describes selection, lifecycle and single-source maintenance. The [skill index](../../docs/skills-index.md) links sixteen active candidate methods, each maintained at its own `SKILL.md` path. The [evaluation protocol](../../docs/evaluation-protocol.md) separates software acceptance from method comparisons.
 
-Method engineering refines reusable techniques, not merely restrictions. The public v0.4.0 candidate adds two independently useful asset-maintenance methods and updates ten existing methods. Preserve reproducible techniques and stable public IDs; select methods progressively. A grouped delivery copy is not a second maintenance source or proof of token savings.
+Method engineering refines reusable techniques, not merely restrictions. The v0.4.0 release added two independently useful asset-maintenance methods and updated ten existing methods. The v0.5.0 release refines five existing methods without increasing the collection. The software-development base composes four core, four frequent and eight conditional capabilities; see the [workflow](../../docs/engineering-workflow.md). Preserve reproducible techniques and stable public IDs; select methods progressively. A grouped delivery copy is not a second maintenance source or proof of token savings.
 
 ## Use
 

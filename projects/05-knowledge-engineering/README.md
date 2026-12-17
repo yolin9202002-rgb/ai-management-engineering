@@ -20,6 +20,10 @@ The [knowledge engineering method](../../docs/knowledge-engineering.md) describe
 
 Distill reusable engineering lessons with applicability, counterexamples and evidence boundaries. Keep project-specific evidence in its authorized source and avoid duplicate authorities. The public method does not include a private knowledge-management configuration.
 
+## Complete knowledge, selective retrieval
+
+Separate original design rationale and enduring contracts, consequential evolution and evidence, and current continuity information. Reuse existing authoritative sources instead of inventing historical context or duplicating a knowledge archive. Preserve full meaning; retrieve only what supports the current judgment, with original evidence accessible. See [Specification Maintenance](../../skills/specification-maintenance/SKILL.md) and [Information Handoff](../../skills/information-handoff/SKILL.md).
+
 ## Use
 
 Start with an authorized knowledge question and sources. Elicit an account, distinguish observations from inference, link claims to evidence, model relevant knowledge and ask a domain expert to validate it. Use [Domain Modeling](../../skills/domain-modeling/SKILL.md), [Information Handoff](../../skills/information-handoff/SKILL.md) and [Effective Verification](../../skills/effective-verification/SKILL.md) only where applicable. Review [research references](../../docs/method-sources.md#knowledge-engineering) and the [evaluation protocol](../../docs/evaluation-protocol.md) before drawing conclusions about knowledge transfer.

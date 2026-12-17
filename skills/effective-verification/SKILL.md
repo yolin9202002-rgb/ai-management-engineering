@@ -5,7 +5,7 @@ description: Select and design sufficient behavioral tests and direct verificati
 
 # 測試驅動開發與有效驗證｜TDD & Effective Verification
 
-> V0.6｜v0.4.0 公開候選｜待實際試行
+> V0.7｜v0.5.0 公開候選｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與正式專案契約。此 Skill 提供驗證技術與測試設計方法，供 Task Planning、Implementation、Review 按需使用；不取代既有驗收、獨立審查或授權，不新增 Gate。Systematic Debugging 負責定位根因，System Understanding & Impact Analysis 負責辨識影響，本文負責選擇與建立有效證據。
 
@@ -14,6 +14,8 @@ description: Select and design sufficient behavioral tests and direct verificati
 由核准需求、正常路徑及材料性風險確定可觀測行為、獨立預期與充分證據。重用適用證據前核對實際執行對象、版本、環境、資料、契約及受影響相依；差異不改變所證行為且符合正式要求才可沿用。只補受影響、失效、具體新風險或正式要求的部分；不以數量、覆蓋率或全綠代替品質。
 
 依風險選最低充分方式：清楚的公式或業務邏輯用快速行為測試；未知錯誤先重現；資料、保存或跨模組契約用必要整合驗證；UI 用實際畫面與操作；純文件用直接內容核對；效能用可比條件測量。必要時組合 Source 查核與實際行為證據，不能以一種證據冒充另一種。正式高風險、資料安全、版本、必要人工與獨立驗證要求照常適用。
+
+選用現有測試時，從本輪待證行為與實際變更責任定位既有案例及已可用的 Runner；重用已核實的 interpreter、工作目錄、設定、測試入口與隔離環境，不為每輪重建腳本或初始化環境。以原生指定案例／名稱／既有標記選測，必要時才收集候選清單；例如已確認可用 pytest 時，`python -m pytest -q path/to/test_file.py::test_case --tb=short` 是指定案例與精簡輸出的示例（依專案實際入口替換，不是固定命令）。按直接影響及必要相依擴展；已有適用證據則不重跑。大型 fixture 由程式使用，模型只取相關資料條件、案例及必要 helper；正常輸出取結果摘要，失敗保留預期／實際值、錯誤類型及必要定位，摘要不足時直接回取原文。不因縮短輸出遺失反例、收集錯誤或重要警告。既有方法不足才新增驗證；確需改變測試資產才用 Test Suite Engineering。
 
 ## 2. 讓測試保護需求，而非綁定實作
 
@@ -35,8 +37,10 @@ description: Select and design sufficient behavioral tests and direct verificati
 
 依 VALIDATION 交付可核對的實際行為與必要 Source 證據，區分直接觀測、既有證據、隔離測試、推論與未驗證項目，說明適用範圍及缺證對裁決的影響。核對目標行為、責任與契約；測試數量、編譯成功或 Agent 自述不代替證據，局部或隔離結果不得冒充正常使用。當下合法可得的證據先完成，不因未來事件無故等待。
 
+核對實際執行身分、範圍、執行／通過／失敗／跳過及必要失敗定位，沿既有成果回饋傳遞，不另製報告。選測、快取命中或退出碼本身不是待證行為已執行的證據；例如 pytest `--lf` 只重跑已知失敗，無失敗紀錄時預設可能全跑，`--lf --last-failed-no-failures none` 則可能零執行且成功退出。只在符合本輪目標及快取條件時用失敗重跑；零執行、skip、xfail、收集／環境錯誤或截斷結果，均依實際含義及缺證影響判斷，不把未執行或未證明的行為當 PASS。既有有效證據及正式要求可支持不重跑，但須明確區分。
+
 必要證據充分即停止驗證；未達標僅補真缺口，遵守任務 STOP 與正式驗收契約，不為迎合停止條件弱化真實驗收。執行者交付證據，成果接受依 Review 及專案權責，不以測試 PASS 代替產品驗收。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#effective-verification) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.6); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#effective-verification) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.

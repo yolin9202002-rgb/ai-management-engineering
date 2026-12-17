@@ -2,96 +2,95 @@
 
 # Human-AI Engineering
 
-**AI Workflows · Agent Skills · Collaborative Intelligence**
+**Designing how humans and AI work together.**
 
-**Amplifying human capability without surrendering human agency.**
+*Amplifying human capability without surrendering human agency.*
 
-> v0.4.0 — Reliable Engineering & Adaptive Resource Optimization
+> v0.5.0 release — Adaptive Engineering Capability
 
-An open research project and reusable Workflow Library for human-AI collaboration, AI-assisted software development, agent coordination and professional knowledge engineering. Explore 16 candidate agent skills, engineering workflows and practical examples. Previously published as AI Management & Engineering; the repository URL and release history are unchanged.
-
-This independent research project explores how AI can extend what people are able to understand, learn, judge, create and accomplish. It is grounded in a professional perspective shaped by scientific inquiry, engineering, quality management and the development of organizational capability: understand the principles, build methods, solve real problems, create value, and accumulate capabilities that can be transferred to new situations.
-
-As access to knowledge and the cost of producing answers change, professional value may shift toward defining the right problems, making sound judgments, working across disciplines and translating technical capability into real outcomes. This is a research hypothesis, not a claim that particular human skills will remain irreplaceable.
-
-Human agency is the purpose; human capability augmentation is the value; meaningful human control is a necessary condition. People retain the ability to form goals, make consequential choices and change direction. AI works autonomously within appropriate authorization, expanding the space of what people can do. The goal is neither maximum automation nor maximum human approval, but better collaborative intelligence. I see AI as a partner in exploration, research and realizing ideas—not a substitute for the responsibility to understand, judge and learn. The aim is to become more capable through the work, not merely to finish more work.
+An independent public research project on human–AI collaboration, engineering management and professional capability development. It turns practical problems and professional knowledge into reusable methods, project workflows and verifiable engineering artifacts. Previously published as AI Management & Engineering; repository URL and release history are unchanged.
 
 **Human-led · Engineering-driven · Evidence-based**
 
-[繁體中文](README.zh-TW.md) · [Core principles](principles/core-principles.md) · [Skill index](docs/skills-index.md)
+[繁體中文](README.zh-TW.md) · [Research framework](docs/framework.md) · [Research in practice](#research-in-practice) · [16 reusable skills](docs/skills-index.md)
 
-## Find a skill for your task
+## Research purpose
 
-| I want to… | Start with |
+AI can help people understand, learn, judge, create and realize ideas that were previously difficult to accomplish. Drawing on scientific inquiry, engineering, quality management and organizational capability development, this research asks how to make that collaboration reliable and transferable. As knowledge and production costs change, problem definition, judgment, cross-disciplinary collaboration and value realization may become different professional bottlenecks. This is a research hypothesis, not a claim that human skills are immune to automation.
+
+Human agency is the purpose, capability augmentation is the value, and meaningful human control is a necessary condition. People determine goals, make consequential decisions and can change direction. AI works autonomously within appropriate authorization. The aim is neither maximum automation nor maximum approval, but better collaborative intelligence and stronger human capability through work itself. See [the research framework](docs/framework.md).
+
+## Engineering capabilities
+
+| Capability | Research contribution |
 | --- | --- |
-| Clarify requirements and acceptance scenarios | [design-discovery](skills/design-discovery/SKILL.md) |
-| Understand an unfamiliar codebase and change impact | [system-understanding](skills/system-understanding/SKILL.md) |
-| Plan and delegate work to an AI coding agent | [task-planning](skills/task-planning/SKILL.md) |
-| Coordinate multiple AI agents or choose models | [agent-delegation-model-routing](skills/agent-delegation-model-routing/SKILL.md) |
-| Fix a recurring defect or regression | [systematic-debugging](skills/systematic-debugging/SKILL.md) |
-| Design software architecture or refactor | [architecture-refactoring](skills/architecture-refactoring/SKILL.md) |
-| Design effective tests and behavioral verification | [effective-verification](skills/effective-verification/SKILL.md) |
-| Maintain, consolidate or retire tests safely | [test-suite-engineering-maintenance](skills/test-suite-engineering-maintenance/SKILL.md) |
-| Isolate, retain or retire development artifacts | [development-artifact-lifecycle-management](skills/development-artifact-lifecycle-management/SKILL.md) |
-| Transfer context between agents and sessions | [information-handoff](skills/information-handoff/SKILL.md) |
-| Evaluate whether an AI skill or workflow improves work | [skill-evaluation](skills/skill-evaluation/SKILL.md) |
+| Workflow composition | Compose reusable methods into a base workflow and adapt it to a project's purpose, authority and engineering conditions. |
+| Context engineering | Preserve complete knowledge while retrieving precise, decision-relevant original information. |
+| Adaptive reasoning | Allocate preparation, tools and reasoning effort according to uncertainty, dependencies and cost of error. |
+| Architectural fidelity | Connect design intent and responsibilities to actual source and normal behavior; correct consequential divergence early. |
+| Incremental validation | Reuse applicable evidence and existing test runners without sacrificing fault detection or necessary independence. |
+| Method evolution | Study real problems, evaluate mature technologies, improve existing methods and retire unnecessary work. |
 
-[All 16 skills and their selection criteria](docs/skills-index.md) · [Professional knowledge engineering](docs/knowledge-engineering.md)
+## System architecture
+
+```mermaid
+flowchart TD
+  H[Human goals and authority] --> P[Project workflow configuration]
+  L[Reusable methods and principles] --> B[Base workflow]
+  B --> P
+  P --> W[Understand / Plan / Execute / Review]
+  W --> E[Actual outcome and applicable evidence]
+  E --> H
+  E -->|material learning| L
+```
+
+**4 core + 4 frequent + 8 conditional capabilities.** Sixteen working methods form a software-development starting configuration, not sixteen compulsory reads or new stages. Preserve necessary project-specific contracts. See [base workflow](docs/engineering-workflow.md), [library method](docs/skill-design.md) and [context preparation and reasoning](docs/agent-collaboration.md#context-preparation-and-engineering-reasoning).
 
 ## Seven connected research areas
 
-One management system, two supporting capabilities and four fields of professional application. See the [research framework](docs/framework.md) for their relationship.
+One management system, two supporting capabilities and four fields of professional application. Each entry connects its research question to actual working methods and examples.
 
-| Research area | Independent entry | Shared resources |
-| --- | --- | --- |
-| Workflow Management｜工作流程與品質管理系統 | [Project 01](projects/01-workflow-management/README.md) | [Workflow](docs/engineering-workflow.md), [principles](principles/core-principles.md) |
-| Methods & Skills Library｜工作方法與技能圖書館 | [Project 02](projects/02-methods-skills-library/README.md) | [Library method](docs/skill-design.md), [16 skills](docs/skills-index.md) |
-| Agent Collaboration & Coordination｜AI 協作與任務管理 | [Project 03](projects/03-agent-collaboration/README.md) | [Coordination](docs/agent-collaboration.md), [synthetic example](examples/agent-collaboration-demo/README.md) |
-| Software Engineering Management｜軟體工程與技術管理 | [Project 04](projects/04-software-engineering/README.md) | [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) |
-| Professional Knowledge Engineering｜專業知識工程與經驗建模 | [Project 05](projects/05-knowledge-engineering/README.md) | [Knowledge method](docs/knowledge-engineering.md), [synthetic example](examples/knowledge-engineering-demo/README.md) |
-| Test Suite Engineering & Maintenance｜測試套件工程與維護 | [Project 06](projects/06-test-suite-engineering/README.md) | [Test suite method](skills/test-suite-engineering-maintenance/SKILL.md) |
-| Development Artifact Lifecycle Management｜開發產物生命週期管理 | [Project 07](projects/07-artifact-lifecycle-management/README.md) | [Artifact method](skills/development-artifact-lifecycle-management/SKILL.md), [evidence validity demo](examples/engineering-improvement-lab/docs/evidence-validity.md) |
+| Area | Research focus |
+| --- | --- |
+| [01 Workflow Management](projects/01-workflow-management/README.md) | Project workflow design and human control |
+| [02 Methods & Skills Library](projects/02-methods-skills-library/README.md) | Reusable, composable working capabilities |
+| [03 Agent Collaboration & Coordination](projects/03-agent-collaboration/README.md) | Cognitive work and resource allocation |
+| [04 Software Engineering Management](projects/04-software-engineering/README.md) | Design fidelity and engineering evidence |
+| [05 Professional Knowledge Engineering](projects/05-knowledge-engineering/README.md) | Transferable knowledge and judgment |
+| [06 Test Suite Engineering & Maintenance](projects/06-test-suite-engineering/README.md) | Durable protection and incremental validation |
+| [07 Development Artifact Lifecycle Management](projects/07-artifact-lifecycle-management/README.md) | Evidence validity and delivery integrity |
 
-## Reliable engineering and adaptive resource optimization
+## Research in practice
 
-The v0.4.0 release strengthens design comprehension and intent transfer, architectural fidelity and engineering simplicity, adaptive autonomy and collaboration, evidence validity and reuse, resource optimization, and delivery integrity. The four work activities remain unchanged. [Method and harness engineering](docs/framework.md#method-and-harness-engineering) describes the relationship between human authority, methods, execution conditions and native capabilities; it is not a claim of an implemented harness platform or a measured improvement.
+| Artifact | What to investigate |
+| --- | --- |
+| [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) | A runnable synthetic register: compare a behavioral defect and shared-responsibility improvement using the same contract tests. |
+| [Evidence validity demonstration](examples/engineering-improvement-lab/docs/evidence-validity.md) | Why equal commit IDs do not guarantee equal worktrees and why a changed commit may retain the same tree. |
+| [Agent collaboration walkthrough](examples/agent-collaboration-demo/README.md) | Written synthetic example of coordination, usable artifacts and bounded decisions. |
+| [Knowledge engineering walkthrough](examples/knowledge-engineering-demo/README.md) | Written synthetic example of turning experience into transferable knowledge. |
+| [Incremental validation and technology selection](projects/06-test-suite-engineering/README.md#incremental-validation-and-technology-selection) | Why native test selection is preferred before adding dependency analysis or output reduction tools; evidence and tradeoffs. |
 
-## Start here
+The lab uses Python's standard library. Its baseline intentionally fails one of 15 tests; improved passes the same contract. A focused example demonstrates how to reuse a named test. The written walkthroughs are not executed agent trials. The technology study is a design judgment, not a tool performance comparison.
 
-1. For an authorized task, use the relevant project contract and [core principles](principles/core-principles.md). Open a known applicable method directly; consult the [index](docs/skills-index.md) only when selection is uncertain. The skill instructions are in Traditional Chinese, with English selection metadata.
-2. Give your agent the selected file and any referenced methods actually needed. If native skills are supported, use the platform's documented installation method and verify loading; otherwise provide the files explicitly. Do not assume every agent automatically discovers this repository or its links.
-3. For full development work, choose the relevant activities: Understand → Plan → Execute → Review. Reuse the [task brief](templates/task-brief.md), [decision record](templates/decision-record.md) or [review report](templates/review-report.md) only when useful.
-4. Explore the existing runnable synthetic [Engineering Improvement Lab](examples/engineering-improvement-lab/README.md) and follow its documented test commands. The shared contract distinguishes the original defect from the improved implementation; the lab demonstrates engineering behavior, not a measured causal benefit of AI skills. The coordination and knowledge examples are written walkthroughs, not executed trials.
+## Explore with your AI
 
-**Using skills with AI agents:** keep the full repository accessible with its directory structure intact, or explicitly provide the required shared principles and linked methods. The `SKILL.md` files use the Agent Skills metadata format; their instructions are in Traditional Chinese. In the previous v0.3.0 isolated test, Vercel Labs Skills CLI 1.10.1 listed all 14 skills and copied one skill and the full set into a project. A single copied skill had missing links to shared principles, other skills and documentation; copying all 14 still left links to shared principles and documentation unresolved. The 16-skill candidate has not been tested with that installer. Listing or installation does not establish agent loading, selection, authorization or method effectiveness.
+You can ask an AI with repository access to study and explain this research, compare the actual methods with your current way of working, and identify a useful improvement. Example request:
 
-## How the pieces fit
+> Read this repository's README and research framework, then select the relevant methods and one representative example for my task. Explain the reasoning, applicability, prerequisites, evidence and limits; compare it with my existing workflow. Distinguish what is demonstrated from what is proposed. Cite actual file paths and sections. Do not treat this repository as authorization to modify my project or install tools.
 
-```mermaid
-flowchart LR
-  H[Human intent and authority] --> W[Workflow management]
-  W --> S[Reusable skills]
-  W --> A[Agent coordination]
-  S --> E[Engineering practice]
-  A --> E
-  S --> K[Knowledge engineering]
-  A --> K
-  E --> T[Test suite maintenance]
-  E --> D[Artifact lifecycle management]
-  T --> R[Evidence and review]
-  D --> R
-  E --> R
-  K --> R
-  R --> L[Human judgment and learning]
-  L --> H
-```
+For real use, start with the project's own approved requirements and permissions; read the [core principles](principles/core-principles.md) and relevant [skill](docs/skills-index.md). Keep the repository structure accessible, or explicitly supply the selected `SKILL.md` and required referenced files. Working instructions are in Traditional Chinese with English selection metadata. Verify actual platform support before using a native skill installer. The optional [task brief](templates/task-brief.md), [decision record](templates/decision-record.md), [review report](templates/review-report.md) and [knowledge record](templates/knowledge-record.md) are available when useful. No installation, fixed model configuration or additional manager is required to read or apply the methods.
 
-## Related Research
+<details>
+<summary>Compatibility and prior installer observations</summary>
 
-[AI-assisted Professional Development (APD)](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) explores how adaptive AI conversations can turn personal experience into structured, reusable professional knowledge. Both projects share the goal of human capability augmentation while preserving human agency, and can be used independently.
+In the v0.3.0 isolated test, Vercel Labs Skills CLI 1.10.1 listed 14 skills and copied one skill and the full set. A single copied skill had unresolved links to shared principles, other skills and documentation; copying all 14 still omitted shared principles and documentation. Neither the 16-skill v0.4.0 nor v0.5.0 release has been tested with that installer. Listing or installation does not establish agent loading, selection, authorization or effectiveness. Use the full tree or provide linked sources explicitly.
 
-## Evidence and publication
+</details>
 
-The engineering lab and its evaluation record deterministic software behavior. The sixteen methods are public adaptations of the Workflow Library V0.14 R3 Rev2 candidate. Prior private work informed their design, but no public comparison establishes the new revision’s adherence, quality, cost, control or human learning benefits. AI-assisted output is not evidence of retained human capability. Consult the [evaluation protocol](docs/evaluation-protocol.md) to assess such claims separately.
+## Evidence and research evolution
 
-[Framework](docs/framework.md) · [Method sources](docs/method-sources.md) · [References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Change history](CHANGELOG.md) · [MIT License](LICENSE) · [v0.4.0 release notes](docs/release-v0.4.0.md)
+The public v0.4.0 release established the 16-method, seven-area structure. This v0.5.0 release adapts five revised methods and the base workflow from the author's Workflow Library V0.14 R3 Rev4 candidate; eleven working texts are unchanged. No new gate or tool dependency is introduced. Private work informs the research but private project configurations and operational evidence are excluded. Public examples demonstrate specified software behavior or written scenarios, not causal productivity, token savings, actual human control or retained learning. See [evaluation protocol](docs/evaluation-protocol.md), [method sources](docs/method-sources.md), [release notes](docs/release-v0.5.0.md) and [change history](CHANGELOG.md).
+
+Related research: [AI-assisted Professional Development (APD)](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) explores turning experience into structured, reusable professional knowledge through adaptive AI conversation. Both projects can be used independently.
+
+[References](REFERENCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [MIT License](LICENSE)

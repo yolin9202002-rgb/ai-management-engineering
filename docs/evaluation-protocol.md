@@ -29,7 +29,7 @@ Select only dimensions relevant to the research question. These are not a fixed 
 
 Record evaluated snapshot, task, method/model, environment, actual inputs and actions, expected and observed outputs, reviewer, limitations and relevant costs with units. Source size and file counts are descriptive. Timing requires comparable conditions. Missing measurements remain missing. Distinguish static review, simulation, reported observation, direct execution and controlled comparison. Do not treat a single successful task as causal evidence or generalize it to unrelated contexts.
 
-The existing engineering lab records software behavior; the collaboration and knowledge examples are written synthetic walkthroughs. Workflow Library V0.14 R3 Rev2 is a trial candidate; no public AI-method comparison or human capability study is reported. See [Skill Evaluation](../skills/skill-evaluation/SKILL.md) and [framework](framework.md).
+The existing engineering lab records software behavior; the collaboration and knowledge examples are written synthetic walkthroughs. Workflow Library V0.14 R3 Rev4 is a trial candidate; no public AI-method comparison or human capability study is reported. See [Skill Evaluation](../skills/skill-evaluation/SKILL.md) and [framework](framework.md).
 
 ## Evidence validity at delivery
 
