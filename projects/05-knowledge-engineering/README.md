@@ -27,3 +27,5 @@ Separate original design rationale and enduring contracts, consequential evoluti
 ## Use
 
 Start with an authorized knowledge question and sources. Elicit an account, distinguish observations from inference, link claims to evidence, model relevant knowledge and ask a domain expert to validate it. Use [Domain Modeling](../../skills/domain-modeling/SKILL.md), [Information Handoff](../../skills/information-handoff/SKILL.md) and [Effective Verification](../../skills/effective-verification/SKILL.md) only where applicable. Review [research references](../../docs/method-sources.md#knowledge-engineering) and the [evaluation protocol](../../docs/evaluation-protocol.md) before drawing conclusions about knowledge transfer.
+
+The v0.6.0 release separates reusable judgment from operational artifact retention. See [knowledge engineering](../../docs/knowledge-engineering.md).

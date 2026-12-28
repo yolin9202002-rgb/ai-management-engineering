@@ -5,7 +5,7 @@ description: Choose tools, model and reasoning effort for material cost-quality 
 
 # Agent 委派、模型路由與工作編排｜Agent Delegation, Model Routing & Orchestration
 
-> V0.8｜v0.5.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.10｜待實際試行
 
 ## 1. 先決定是否委派
 
@@ -62,6 +62,8 @@ description: Choose tools, model and reasoning effort for material cost-quality 
 - 重用原生狀態、訊息及共享產物。區分失敗、取消、待授權與完成；回傳成功不等於成果成立。新證據只觸發受影響相依的重新判斷，保留有效分支；等待期間其餘已授權安全工作繼續，不無限重派。
 - 順序及條件已確定時優先使用原生或既有確定性操作；只有既有機制不足、同類接續需求反覆出現且有可證明收益時，才評估程式化編排。
 
+切換模型、Agent 或對話不等於切換工程位置。接管前核對實際 repository、worktree、HEAD、相關未提交／未追蹤修改、活動寫入者與環境基準。原責任已交回且無衝突才接續同一可寫位置；並行、隔離或獨立性有實際價值才建立最小隔離。獨立審查優先讀取精確候選，避免混用在途結果。工作完成後按 [Artifact Lifecycle](../development-artifact-lifecycle-management/SKILL.md) 收尾。
+
 ## 4. 直接接續與整合
 
 優先使用原生委派、回傳與工作區；有材料性缺口才評估外部介面。按 Information Handoff 收回精簡成果、產物位置、材料性問題及證據。主 Agent 依正式契約整合並核對原目標，不以多 Agent 同意或未實際回傳的結果取代驗證，不自行提升權限。
@@ -72,8 +74,12 @@ description: Choose tools, model and reasoning effort for material cost-quality 
 
 以原目標、實際交付、必要獨立性及 §2.2 總成本判斷；按需觀察委派、返回、整合及人工介入。達標即停止。無原生能力則沿合法直接或人工交付；正式規格變更及受保護操作依專案授權。
 
-原生 Subagents 按本 Skill 使用；長任務見 [Development Workflow §4](../../docs/engineering-workflow.md)。不預建 DAG、佇列、輪詢或協調服務。
+原生 Subagents 按本 Skill 使用；不預建 DAG、佇列、輪詢或協調服務。
+
+### 有界長任務（按需）
+
+一般有界任務為預設。原生持續任務只有在能降低無必要交接、實際支援與授權已核實、設計與終點清楚、證據及控制充分時選用；不因時長而採用，不假定背景執行。原任務及完成條件須可讀取。重大設計或授權改變交原權責者，局部阻擋僅停止相依工作。區分完成、部分完成、暫停、資源耗盡與受阻；僅待外部證據則停止無收益執行，無法判斷進展時用原生狀態或有界回報。中斷後核對實際成果、範圍、授權與證據，再接續必要工作，不重做有效成果。完成 Goal 不等於正式驗收或發布授權，保留必要獨立性。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.8); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#agent-delegation-model-routing) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.10; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

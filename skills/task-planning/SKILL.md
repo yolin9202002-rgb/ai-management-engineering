@@ -5,7 +5,7 @@ description: Plan and dispatch an actionable, evidence-based development task fr
 
 # 任務規劃與派發｜Task Planning
 
-> V0.9｜v0.4.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.14｜待實際試行
 
 **角色：** 規劃者／技術協調者（例如 GPT）。將已核准的需求轉化為執行者能直接完成、成果能核對的任務。依 [核心工作原則](../../principles/core-principles.md) 作判斷；若單獨部署此 Skill，由使用端提供可讀取的原則及專案必要規範。不是新的 Gate，也不授予任何額外權限。
 
@@ -18,6 +18,8 @@ description: Plan and dispatch an actionable, evidence-based development task fr
 直接讀本輪有效設計計畫、圖與規格，未知才查索引，重用有效閱讀；需要理解或對應實際結構時按需用 [System Understanding §1–2](../system-understanding/SKILL.md)。以必要 Source 核對正常入口、預期結果、owner、資料／控制流與共用機制，區分應有設計與現況。按需用 [Design Discovery §2–3](../design-discovery/SKILL.md)，將可辨識的責任、觸發、預期結果及必要不變量（含不應發生的工作）寫入 CHANGE／VALIDATION，不重開已定案設計。讓執行者理解本輪為何要做、如何服務總目標、位於哪個架構責任及與其他工作的關係；不只轉述要改的功能或限制。無法取得 Source 時明示待核對事項，由執行者查實；不虛構修改位置。重大責任或領域判準尚未可實作時，先補足必要裁決，不把設計衝突留給實作者猜。
 
 以重用、直接修正或減法完成根因及必要直接相依。新增機制或反覆例外依 [Design Discovery §1](../design-discovery/SKILL.md) 核對目的；涉及共用責任或累積摩擦，依 [Architecture Design & Refactoring](../architecture-refactoring/SKILL.md) 核對實際呼叫及責任，避免沿錯誤責任逐項修補。將判斷融入 CHANGE／VALIDATION，不只列 Skill 名稱。依正式契約與事實決定方案，不把局部限制擴張或假設當需求；技術細節由執行者選擇，不自行變更已定案設計，重大設計衝突以具體證據提請裁決，其餘已授權工作繼續。
+
+規劃者以整體可交付成果而非派工次數衡量工作。先核對現有有效成果、共同責任、活動中的執行者與工程位置；已達標不再派工，原執行者足以完成則接續。只在上游結果會實質改變設計、授權、後續工作或驗收，或有獨立交付價值時分段。任務卡引用專案已固定的工作方法與契約，只補充本輪差異；若接收者實際無法讀取，才提供必要原文。不可把未決設計交給實作者猜測。
 
 ## 3. 先決定如何證明完成
 
@@ -54,4 +56,4 @@ DELIVERY / STOP：必要成果與證據；完成條件、材料性阻擋與可�
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#task-planning) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.9); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#task-planning) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.14; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

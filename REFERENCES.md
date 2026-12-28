@@ -44,3 +44,12 @@ The v0.4.0 candidate retains public references for architectural responsibility,
 ## Adaptive engineering capability
 
 See [v0.5.0 method sources](docs/method-sources.md#v050-candidate-source-baseline) for context engineering, incremental validation and tool-selection references, their provenance and limitations.
+
+## Reliable and sustainable AI engineering
+
+- Lauren Tan, [All Code Is Slop (Except Mine)](https://www.youtube.com/watch?v=O_zcc6Xl12g) and [talk summary](https://poteto.fyi/en/interviews/all-code-is-slop-except-mine-lauren-tan-spacexsi/).
+- Addy Osmani, [Agent Skills](https://addyosmani.com/blog/agent-skills/) (2026-05-03).
+- [Agent Skills specification](https://agentskills.io/specification).
+- [Git worktree documentation](https://git-scm.com/docs/git-worktree).
+
+See [v0.6.0 selected adaptations](docs/method-sources.md#v060-selected-adaptations) for attribution, retrieval scope, design contributions and evidence limitations.

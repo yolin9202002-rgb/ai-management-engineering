@@ -19,3 +19,5 @@ Method engineering refines reusable techniques, not merely restrictions. The v0.
 ## Use
 
 Choose a method from the index by task and applicability; give the agent the file and any needed context, or follow the target environment's documented loading mechanism. For a material adoption or improvement decision use [Skill Evaluation](../../skills/skill-evaluation/SKILL.md); use [Information Handoff](../../skills/information-handoff/SKILL.md) when context must be transferred. The [review template](../../templates/review-report.md) is optional. The [lab walkthrough](../../examples/engineering-improvement-lab/README.md) illustrates engineering methods, not measured skill effectiveness. References are in [method sources](../../docs/method-sources.md).
+
+The v0.6.0 release uses on-demand, executable methods and removes duplicate responsibilities while retaining practical techniques. See [source contributions](../../docs/method-sources.md#v060-selected-adaptations).

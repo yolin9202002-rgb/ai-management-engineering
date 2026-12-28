@@ -17,3 +17,7 @@ If only a test summary is returned, the candidate is not yet established. If the
 
 ## Worked outcome
 Given a hypothetical return containing only “all tests passed,” select ADJUST: request the exact candidate and evidence that the read path does not recompute or write. Do not reassign the entire task or increase model effort. The example's decision follows the stated missing evidence; there is no executed implementation, observed agent result or measured cost saving. See [coordination method](../../docs/agent-collaboration.md).
+
+## Synthetic continuation scenario
+
+Suppose the worker stops after making an authorized change to a fictional library catalogue. The next worker has access to the same approved project method version and working tree. The coordinator provides the actual branch/working state, changed files, verified behavior, outstanding contract checks and confirms the previous writer has relinquished control. The new worker resumes the remaining work without another clone. If the previous writer remains active or the next task requires isolation, the coordinator selects a separate safe location instead. A read-only reviewer uses the completed candidate; a temporary diagnostic file with no consumer or retention obligation can be retired within existing authorization. This illustrates the decision logic only; no agent execution or cost result is reported.

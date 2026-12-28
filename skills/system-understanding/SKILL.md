@@ -5,7 +5,7 @@ description: Interpret approved design plans and diagrams, locate actual system 
 
 # 系統理解與影響分析｜System Understanding & Impact Analysis
 
-> V0.4｜v0.5.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.5｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 及專案契約。唯讀調查不授予修改或受保護操作權限。依問題選讀下列 How、Why 或變更影響，不要求全部執行。已有設計圖或計畫時，先掌握本輪相關設計意圖，再核對現況。
 
@@ -27,10 +27,12 @@ description: Interpret approved design plans and diagrams, locate actual system 
 
 找到真正決定風險的少數條件（例如副作用不重複、舊資料可讀、權威唯一）；以觸發、失敗路徑、後果及證據區分已確認、已排除、未核實疑點。優先重用適用版本的證據；確定的 Source／契約足夠時不重跑，需執行證據時用最小重現、既有測試或聚焦整合驗證，按 [TDD & Effective Verification](../effective-verification/SKILL.md) 選技術。不可取得的證據只限制相關結論與操作。
 
+區分核准設計、目前 Source／Runtime、適用證據及未核准的研究提案。當設計圖、計畫與實際程式不一致，定位正常入口、責任 owner、消費端、資料與控制流，說明可觀測差異及影響；不能以目前實作反過來改寫已核准目標。必要時用最小行為證據確認動態路徑，不因靜態引用存在就宣稱實際生效。
+
 ## 4. 成果及接續
 
 依問題提供必要的路徑、理由或影響、關鍵保留行為、證據位置（檔案／符號、章節或實測）及材料性未知。直接併入當前工作或交付，不建立獨立報告。未決重大設計用 [Design Discovery](../design-discovery/SKILL.md)；已核准工作由 Task Planning／Implementation 承接，Review 裁決。掌握足以回答或支持當前決策的資訊即停止；必要獨立性依專案契約，只有確有資訊增益才分工。
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#system-understanding) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.4); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#system-understanding) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.5; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

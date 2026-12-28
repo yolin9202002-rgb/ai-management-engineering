@@ -1,6 +1,6 @@
 # Research framework | 研究架構
 
-> v0.5.0 release — Adaptive Engineering Capability
+> v0.6.0 Release — Reliable & Sustainable AI Engineering
 
 ## Research purpose
 
@@ -90,8 +90,14 @@ flowchart TD
 
 Complete knowledge need not be loaded into each reasoning session. Use direct precise retrieval by default; separate deterministic preparation from consequential reasoning when beneficial, retaining original evidence, counterexamples and access for further reading. Prefer native tools before new dependencies; select tests by changed behavior and reuse applicable evidence without weakening formal independence or acceptance. Evaluate total cost including rework, verification, human correction and maintenance. See [workflow composition](engineering-workflow.md), [coordination](agent-collaboration.md#context-preparation-and-engineering-reasoning) and [incremental validation](../projects/06-test-suite-engineering/README.md#incremental-validation-and-technology-selection). This is a candidate design, not a deployed orchestration platform or a measured efficiency gain.
 
+## Knowledge organization and engineering reliability
+
+The two structures serve different purposes. The knowledge structure organizes principles, a project workflow, on-demand methods and supporting references. The reliability structure instead starts from the actual product architecture and usable interfaces, then uses existing tools, static checks and behavioral verification to prevent or reveal important defects. Natural-language guidance supports decisions that cannot reasonably be encoded; consequential human judgment remains necessary. This is a synthesis inspired in part by Lauren Tan’s engineering trust discussion, not a reproduction of her pyramid or a new theory of verification.
+
+Prefer fixing a root cause or simplifying a shared mechanism to adding prose, a gate or a service. Preserve requirements and necessary authorization. For example, a common validation boundary can remove repeated caller checks; an existing focused test can protect the contract without a new test runner. Do not force automated checks for every judgment, or use deterministic mechanisms as a substitute for human agency. See [method sources](method-sources.md#v060-selected-adaptations).
+
 ## Research and evidence
 
 Select relevant evidence for performance, quality, efficiency, control, agency and capability; see the [evaluation protocol](evaluation-protocol.md). An improved artifact is not automatically evidence of a better method, meaningful control or retained learning. Future work should investigate whether people can explain key choices, identify errors, change direction and transfer knowledge, and whether the system reduces rework without sacrificing intended quality. No fixed autonomy ladder, aggregate score or additional approval gate is proposed.
 
-This is the author’s synthesis of professional experience and research, adapted from the author’s human agency research and Workflow Library V0.14 R3 Rev4 candidate. It is not an external institution’s official framework or a validated general theory. See [references](../REFERENCES.md#human-agency-and-professional-value) and [method sources](method-sources.md).
+This is the author’s synthesis of professional experience and research, developed from the author’s human agency and working-method research, with identified external influences. It is not an external institution’s official framework or a validated general theory. See [references](../REFERENCES.md#human-agency-and-professional-value) and [method sources](method-sources.md).

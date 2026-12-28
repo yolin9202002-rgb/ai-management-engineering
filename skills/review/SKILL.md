@@ -5,7 +5,7 @@ description: Assess delivered work against the original goal, approved design, n
 
 # 成果審查與驗收｜Review
 
-> V0.8｜v0.4.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.11｜待實際試行
 
 **角色：** 規劃者／成果裁決者。依 [核心工作原則](../../principles/core-principles.md) 核對交付成果並決定下一步；單獨部署時由使用端提供可讀取的原則及專案必要規範。執行者與適用獨立技術審查提供證據，本 Skill 不取代它們，不新增 Gate，也不授權正式設計變更、部署或受保護操作。
 
@@ -18,6 +18,8 @@ description: Assess delivered work against the original goal, approved design, n
 日常依 Agent 的實作方式、實際結構與必要證據掌握成果及其影響；若普通局部修改的既有證據足以支持適用裁決，不要求完整 Source 包或額外審查。共用責任／核心介面變更、後續依賴即將擴張、累積架構偏離疑慮、回饋矛盾或正式要求時，主動深入審查，不等故障出現。需要 Source 裁決時，對照正式契約及直接受影響的實際 Source（含未追蹤檔）與必要相依，核對合法正常前提、入口→責任與處理→結果→終止；辨識共用能力重用、平行權威、新增／移除責任、限制、前置條件、重複工作及背景負擔是否必要且有依據。正確拒絕、隔離 evaluator 或局部 PASS 不代替正常結果。重大共用責任或後續工作依賴該架構時，在錯誤可能向下游擴張前，利用 Task Planning §3 安排的最早有效實物判斷方向；重要接入、累積修改或同型缺陷出現時重估整體責任。能由執行者以有效證據自行核對的事項不另設審查；涉及重大設計或必要獨立性依權責安排，不取代本輪正式成果裁決。執行者回報、檔名、孤立 diff 或獨立 PASS 不代替實際架構判斷。
 
 利用已有設計、差異及定位，核對有效工作區／版本的必要 Source、Runtime 與測試；依影響決定範圍，不例行全庫 Audit。能直接存取有權工作區就直接審查，否則依 [Information Handoff](../information-handoff/SKILL.md) 取得必要檔案、差異或實物（僅必要時 ZIP，含相關未提交／未追蹤內容）。區分日常回饋、轉交證據與自行核實；只有回報而缺少必要 Source 或獨立證據時，可記錄進度及已證範圍，不宣稱實際架構已審查或必要驗收完成；不足以裁決時明示限制；Source 不代替必要 Runtime 或正常入口證據。
+
+核對正常使用的候選、實際啟動入口、資料、配置與驗收環境；測試替代品不能冒充正式等價結果。比較受影響的正式品質判準與測試差異，確認沒有以跳過測試、弱化斷言、吞掉錯誤或任意改變預期取得 PASS。合理的測試更新仍可依核准契約及證據進行；不以禁止所有測試變更取代工程判斷。新建的重要檢查可用已知應通過與應失敗的案例確認其辨識能力。只補實質缺口，不重做有效證據或任意擴張審查。
 
 ## 3. 判斷證據是否足以支持結案
 
@@ -37,4 +39,4 @@ description: Assess delivered work against the original goal, approved design, n
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#review) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.8); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#review) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.11; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

@@ -24,3 +24,5 @@ See [research references](../../docs/method-sources.md#v050-candidate-source-bas
 ## Use
 
 Start from the approved behavior and changed dependencies. Reuse existing tests; extend or parameterize meaningful cases with independent expectations and clear failure location. Preserve distinct failure mechanisms, normal-use and integration evidence, and necessary independence. Select regressions by impact; not running a test now is not proof it can be removed. Verify collection and fault detection when changing the durable suite. See the [existing synthetic lab](../../examples/engineering-improvement-lab/README.md) and [source boundaries](../../docs/method-sources.md#test-suite-engineering-maintenance). The v0.5.0 release has not established test-suite reduction or cost savings in a public controlled trial.
+
+The v0.6.0 release protects independent expected behavior and evolves existing durable tests without lowering acceptance criteria. See [Effective Verification](../../skills/effective-verification/SKILL.md).

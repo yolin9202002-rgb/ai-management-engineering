@@ -5,7 +5,7 @@ description: Implement or repair approved software behavior by inspecting curren
 
 # 規格導向實作｜Implementation
 
-> V0.7｜v0.4.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.11｜待實際試行
 
 **角色：** 執行者（例如 Codex）。完成已授權的實作或修復，交付可核對的成果。依 [核心工作原則](../../principles/core-principles.md) 判斷；單獨部署時由使用端提供可讀取的原則及專案必要規範。適用專案的正式契約、既有 Skill、安全與授權仍有效，不另設 Gate。
 
@@ -22,6 +22,8 @@ description: Implement or repair approved software behavior by inspecting curren
 在正確責任位置實作完整行為，沿既有介面接入必要直接相依。必要的多檔修改是同一任務，不以修改行數限制完整性。保留無關有效功能、資料及其他人的工作。技術細節由執行者合理決定；重大設計、正式語意及受保護操作依專案權責，不自行變更。非必要的清理、重構或新功能延後。
 
 新增抽象、管理機制、快取、狀態、限制或背景工作前，確認現有機制為何不足、其對正常使用的具體價值及總維護成本。已有能力可達成目標便直接重用。維持正常觸發與工作終點，不讓讀取、結果回傳或錯誤處理反覆引發相同工作。依專案既有目錄及工具設定隔離開發產物與正式運作；建立、重用、保存與安全退役依 [Development Artifact Lifecycle Management](../development-artifact-lifecycle-management/SKILL.md)。正式回歸測試仍須版本管理及保留必要保護。
+
+在核准設計及授權內，執行者直接完成一般技術實作、除錯與修正，不逐項等待指示。發現重大責任、正式契約或授權衝突時才交原權責者裁決。優先修正既有共同機制，避免為了預防假設情境新增服務、介面或配置。程式註解保留不能由程式直接理解的原因、領域語意、不變條件、限制及陷阱；不重述顯而易見的程式行為，保留法律與工具所需註記。
 
 ## 3. 用最少充分證據驗證實際行為
 
@@ -45,4 +47,4 @@ description: Implement or repair approved software behavior by inspecting curren
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#implementation) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#implementation) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.11; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

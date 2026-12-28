@@ -5,7 +5,7 @@ description: Design module responsibilities and interfaces, or identify and carr
 
 # 架構設計與重構｜Architecture Design & Refactoring
 
-> V0.5｜v0.4.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.8｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約。以最少必要結構及呼叫端知識提供完整、可維護、可驗證的行為，降低理解、修改、執行及維護成本；不以檔案、模組或行數為成果。不授予實作或正式設計變更權限。
 
@@ -23,6 +23,10 @@ description: Design module responsibilities and interfaces, or identify and carr
 
 對封裝做移除反事實檢查：若移除後必要行為不變且複雜度消失，優先省略；若必要責任、隔離或共用邏輯會散落、失效或增加耦合，則可能有價值。轉接可能承擔外部相容或安全責任，按實際契約判斷。相依介面與替換點須有真實變動、外部整合、隔離測試或責任需求，不預建 adapter、factory、manager 或通用框架；避免平行核定、重複保存及無必要中間層。
 
+### 可驗證的架構與自然正確路徑
+
+讓呼叫端透過清楚、難以誤用的介面完成正常工作；將重要資料與狀態不變條件放在真正負責的模組，不在每個呼叫端重複規則。設計可觀測的責任與可控制的外部依賴，讓失敗能定位且不無故污染其他工作。先用現有型別、編譯器、測試或靜態檢查保護真正有價值的依賴邊界；只有既有機制不足才新增檢查。例：多個畫面共用同一資料資格判斷，優先修正共同介面而非逐畫面加入條件。架構檢查須對應正式設計，不把當前偶然結構凍結成永久政策。
+
 ## 3. 選擇最小可行方案
 
 對有實質取捨的問題比較現況、直接修改、重用、合併、移除及其他真正不同且可行的方案；依正式行為、呼叫端負擔、內聚、相依、執行效率、可測試性、轉換成本及長期收益取捨。明顯足夠時不強制多方案，只有重大不確定且獨立觀點具價值時才分工。
@@ -39,4 +43,4 @@ description: Design module responsibilities and interfaces, or identify and carr
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#architecture-refactoring) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.5); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#architecture-refactoring) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.8; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

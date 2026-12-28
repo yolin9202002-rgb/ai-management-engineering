@@ -23,3 +23,5 @@ Connect approved design responsibilities, stable sections or diagram nodes and t
 ## Use
 
 Read the contract, trace the two implementations and run the shared tests using the lab README. Baseline has one expected error; Improved should pass all 15 tests. Apply [System Understanding](../../skills/system-understanding/SKILL.md), [Architecture & Refactoring](../../skills/architecture-refactoring/SKILL.md) and [Effective Verification](../../skills/effective-verification/SKILL.md) as needed. Use the [workflow](../../docs/engineering-workflow.md) and optional [decision record](../../templates/decision-record.md) to connect decisions and evidence; select other engineering methods from the [index](../../docs/skills-index.md).
+
+The v0.6.0 release prioritizes existing interfaces, enforceable checks and usable normal behavior rather than accumulating prose. See [knowledge organization and engineering reliability](../../docs/framework.md#knowledge-organization-and-engineering-reliability).

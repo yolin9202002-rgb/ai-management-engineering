@@ -5,7 +5,7 @@ description: Select and design sufficient behavioral tests and direct verificati
 
 # 測試驅動開發與有效驗證｜TDD & Effective Verification
 
-> V0.7｜v0.5.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.9｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與正式專案契約。此 Skill 提供驗證技術與測試設計方法，供 Task Planning、Implementation、Review 按需使用；不取代既有驗收、獨立審查或授權，不新增 Gate。Systematic Debugging 負責定位根因，System Understanding & Impact Analysis 負責辨識影響，本文負責選擇與建立有效證據。
 
@@ -22,6 +22,10 @@ description: Select and design sufficient behavioral tests and direct verificati
 優先在穩定且有意義的行為介面觀察輸入、輸出、狀態、副作用與失敗結果；依真正的正式責任選測試層級，不為測試私有函式擴大公開介面。內部結構合理重構、正式行為不變時，測試不應因無關的名稱或呼叫順序失敗；若責任、順序、工作次數或不應發生的運算、讀寫、副作用本身是必要契約，則用可直接辨識違反的證據保護，例如測試內呼叫計數、既有可用追蹤或必要 Source 核對。結果未變或回報重用不等於未重新運算。依會實質改變預期結果、資格、狀態轉換、失敗機制或副作用的條件選取代表性情境；已證明適用的等價行為重用證據，有實質差異才補驗，按契約選足以暴露累積負擔的資料。涉及合法暫緩或恢復時，同時核對必要保護與正常完成能力，保留必要安全及失效處理。不為此建立永久監控、任意量化限制或固定 benchmark。
 
 預期值來自核准規格、獨立推導的算例、已核實參考資料或有效既有行為；不要重用受測公式產生自己的標準答案、以現有錯誤輸出當基準，或在失敗後為取得 PASS 放寬斷言、更新快照、跳過測試或改寫正式規格。核實測試確實執行且可辨識違反契約的情境。替身優先放在外部依賴及不可控邊界，使用既有隔離機制；不模擬掉本輪要證明的行為。合成、歷史或可控時間資料只證明實際覆蓋的條件，不冒充真實整合或正式運作資格。
+
+### 判定基準、不變條件與測試失真
+
+由正式契約、獨立可推導範例、領域不變條件或可核對參考結果取得預期；不能直接把待測程式的輸出當成正確答案。例：庫存異動後的總量應等於起始量加上有效異動，不以同一計算函式同時產生實際與預期。對關鍵檢查使用代表性的正反例，必要時證明已知缺陷會使檢查失敗。檢視是否跳過必要案例、弱化斷言、吞掉例外或以 mock 取代欲驗證的真正責任。合乎新核准行為的測試變更仍然有效；不要為保護舊測試而保留錯誤產品行為。
 
 ## 3. 按需採用 TDD 的短回饋循環
 
@@ -43,4 +47,4 @@ description: Select and design sufficient behavioral tests and direct verificati
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#effective-verification) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.7); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#effective-verification) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.9; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

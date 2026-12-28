@@ -6,7 +6,7 @@
 
 *Amplifying human capability without surrendering human agency.*
 
-> v0.5.0 release — Adaptive Engineering Capability
+> v0.6.0 release — Reliable & Sustainable AI Engineering
 
 An independent public research project on human–AI collaboration, engineering management and professional capability development. It turns practical problems and professional knowledge into reusable methods, project workflows and verifiable engineering artifacts. Previously published as AI Management & Engineering; repository URL and release history are unchanged.
 
@@ -20,6 +20,12 @@ AI can help people understand, learn, judge, create and realize ideas that were 
 
 Human agency is the purpose, capability augmentation is the value, and meaningful human control is a necessary condition. People determine goals, make consequential decisions and can change direction. AI works autonomously within appropriate authorization. The aim is neither maximum automation nor maximum approval, but better collaborative intelligence and stronger human capability through work itself. See [the research framework](docs/framework.md).
 
+## Research positioning and contributions
+
+This is human-led, AI-assisted research on the design, integration, evaluation and evolution of human–AI working methods. It builds on established engineering practice, public research and practical experience. Its contribution is a coherent, adaptable, evidence-oriented framework and the explicit decisions that connect those foundations to real work. It does not claim invention of the underlying techniques or worldwide priority for similar ideas.
+
+We distinguish external concepts, adaptations, author synthesis and empirical observations. The [method sources](docs/method-sources.md#v060-selected-adaptations) identify influences and specific design choices; the [evaluation protocol](docs/evaluation-protocol.md) distinguishes proposed methods from demonstrated results.
+
 ## Engineering capabilities
 
 | Capability | Research contribution |
@@ -29,6 +35,8 @@ Human agency is the purpose, capability augmentation is the value, and meaningfu
 | Adaptive reasoning | Allocate preparation, tools and reasoning effort according to uncertainty, dependencies and cost of error. |
 | Architectural fidelity | Connect design intent and responsibilities to actual source and normal behavior; correct consequential divergence early. |
 | Incremental validation | Reuse applicable evidence and existing test runners without sacrificing fault detection or necessary independence. |
+| Project-local capability | Keep an adopted method version and stable entry across agent sessions; share only missing task state. |
+| Sustainable engineering | Prefer root-cause fixes, existing engineering mechanisms and purposeful resource retention over accumulated instructions and copies. |
 | Method evolution | Study real problems, evaluate mature technologies, improve existing methods and retire unnecessary work. |
 
 ## System architecture
@@ -38,7 +46,7 @@ flowchart TD
   H[Human goals and authority] --> P[Project workflow configuration]
   L[Reusable methods and principles] --> B[Base workflow]
   B --> P
-  P --> W[Understand / Plan / Execute / Review]
+  P --> W[Understand & Design / Plan the Change / Implement & Verify / Review & Decide]
   W --> E[Actual outcome and applicable evidence]
   E --> H
   E -->|material learning| L
@@ -78,18 +86,18 @@ You can ask an AI with repository access to study and explain this research, com
 
 > Read this repository's README and research framework, then select the relevant methods and one representative example for my task. Explain the reasoning, applicability, prerequisites, evidence and limits; compare it with my existing workflow. Distinguish what is demonstrated from what is proposed. Cite actual file paths and sections. Do not treat this repository as authorization to modify my project or install tools.
 
-For real use, start with the project's own approved requirements and permissions; read the [core principles](principles/core-principles.md) and relevant [skill](docs/skills-index.md). Keep the repository structure accessible, or explicitly supply the selected `SKILL.md` and required referenced files. Working instructions are in Traditional Chinese with English selection metadata. Verify actual platform support before using a native skill installer. The optional [task brief](templates/task-brief.md), [decision record](templates/decision-record.md), [review report](templates/review-report.md) and [knowledge record](templates/knowledge-record.md) are available when useful. No installation, fixed model configuration or additional manager is required to read or apply the methods.
+For real use, start with the project's own approved requirements and permissions; read the [core principles](principles/core-principles.md) and relevant [skill](docs/skills-index.md). For recurring work, use [project-local adoption](docs/skill-design.md#project-local-adoption). Keep the repository structure accessible, or explicitly supply the selected `SKILL.md` and required referenced files. Working instructions are in Traditional Chinese with English selection metadata. Verify actual platform support before using a native skill installer. The optional [task brief](templates/task-brief.md), [decision record](templates/decision-record.md), [review report](templates/review-report.md) and [knowledge record](templates/knowledge-record.md) are available when useful. No installation, fixed model configuration or additional manager is required to read or apply the methods.
 
 <details>
 <summary>Compatibility and prior installer observations</summary>
 
-In the v0.3.0 isolated test, Vercel Labs Skills CLI 1.10.1 listed 14 skills and copied one skill and the full set. A single copied skill had unresolved links to shared principles, other skills and documentation; copying all 14 still omitted shared principles and documentation. Neither the 16-skill v0.4.0 nor v0.5.0 release has been tested with that installer. Listing or installation does not establish agent loading, selection, authorization or effectiveness. Use the full tree or provide linked sources explicitly.
+In the v0.3.0 isolated test, Vercel Labs Skills CLI 1.10.1 listed 14 skills and copied one skill and the full set. A single copied skill had unresolved links to shared principles, other skills and documentation; copying all 14 still omitted shared principles and documentation. The 16-skill v0.4.0, v0.5.0 and v0.6.0 release have not been tested with that installer. Listing or installation does not establish agent loading, selection, authorization or effectiveness. Use the full tree or provide linked sources explicitly.
 
 </details>
 
 ## Evidence and research evolution
 
-The public v0.4.0 release established the 16-method, seven-area structure. This v0.5.0 release adapts five revised methods and the base workflow from the author's Workflow Library V0.14 R3 Rev4 candidate; eleven working texts are unchanged. No new gate or tool dependency is introduced. Private work informs the research but private project configurations and operational evidence are excluded. Public examples demonstrate specified software behavior or written scenarios, not causal productivity, token savings, actual human control or retained learning. See [evaluation protocol](docs/evaluation-protocol.md), [method sources](docs/method-sources.md), [release notes](docs/release-v0.5.0.md) and [change history](CHANGELOG.md).
+The public v0.4.0 release established the 16-method, seven-area structure. This v0.6.0 release retains those IDs and integrates selected updates to eleven methods, a shorter workflow, project-local adoption and engineering lifecycle guidance. No new gate, installer or tool dependency is introduced. Private work informs the design but private project configurations and original evidence are excluded. The public lab demonstrates specified software behavior; written scenarios do not establish causal productivity, token savings, actual human control or retained learning. See [evaluation protocol](docs/evaluation-protocol.md), [method sources](docs/method-sources.md), [release notes](docs/release-v0.6.0.md) and [change history](CHANGELOG.md).
 
 Related research: [AI-assisted Professional Development (APD)](https://github.com/yolin9202002-rgb/ai-assisted-professional-development) explores turning experience into structured, reusable professional knowledge through adaptive AI conversation. Both projects can be used independently.
 

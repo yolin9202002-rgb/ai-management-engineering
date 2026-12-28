@@ -6,7 +6,7 @@ The research question is how to turn human purposes and shared judgments into re
 
 ```mermaid
 flowchart LR
-  U[Understand] --> P[Plan] --> E[Execute] --> R[Review]
+  U[Understand & Design] --> P[Plan the Change] --> E[Implement & Verify] --> R[Review & Decide]
   R -->|gap| U
   R -->|sufficient| C[Close]
 ```
@@ -24,3 +24,5 @@ Shared methods → base workflow → project-specific configuration. Retain the 
 ## Use
 
 Start with the current goal, requirements and authorization; select only needed activities. Apply [Design Discovery](../../skills/design-discovery/SKILL.md), [Task Planning](../../skills/task-planning/SKILL.md), [Implementation](../../skills/implementation/SKILL.md) or [Review](../../skills/review/SKILL.md) as appropriate. Use the optional [task brief](../../templates/task-brief.md), [decision record](../../templates/decision-record.md) and [review report](../../templates/review-report.md). The [Engineering Improvement Lab](../../examples/engineering-improvement-lab/README.md) supplies a synthetic contract and test example. Neither the workflow nor the example establishes general method effectiveness.
+
+The v0.6.0 release focuses on four responsibilities and a stable project-local method configuration, not a fixed dispatch sequence. See [project-local adoption](../../docs/skill-design.md#project-local-adoption).

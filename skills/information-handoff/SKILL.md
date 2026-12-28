@@ -5,7 +5,7 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 # 跨對話協作與資訊交付｜Information Handoff
 
-> V0.8｜v0.5.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.10｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案有效契約工作。目標是讓接收者取得足以正確接續的資訊，降低不必要的人工搬運、重複讀取及上下文遺失；不新增交接 Gate，不產生額外操作授權。
 
@@ -14,6 +14,8 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 先確認交付對象、目的及接收者實際可取得的上下文。已有且仍有效的資訊直接重用；不能假設其他對話、Agent 或專案能讀到本地檔案、歷史訊息、記憶或工作區。
 
 按用途提供原始目標與設計意圖、本輪差異、有效決策及規格定位、必要證據（實際檔案／符號／產物位置）、授權範圍、未決問題或下一步；日常成果回饋沿 Implementation §4 的實作方式及結構資訊，使接收者掌握實際狀態，而非只傳 PASS。沿用執行者現有成果回報，不要求接收者重新探索已有資訊；不機械式填滿欄位。可取得的權威來源以精確引用代替重抄；無法取得的必要內容直接補足，或明示缺口與影響。保持交付內容完整且可用，不因縮短文字而遺漏必要前提。
+
+固定專案指示、已採用的方法版本、正式設計入口及授權由專案提供；跨對話只傳接收者缺少的動態資訊：本輪目的、實際候選與未提交成果、重要裁決、在途責任、有效證據及未決事項。接收者能直接取得原件便不另製作完整交接包；不能取得時補必要內容。不可假定共享記憶、工具或權限，必要時核對實際版本與工作位置。
 
 ## 2. 選擇最低足夠的交付方式
 
@@ -45,4 +47,4 @@ description: Transfer necessary context, decisions, instructions, evidence, or w
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#information-handoff) and [v0.5.0 research references](../../docs/method-sources.md#v050-candidate-source-baseline) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev4 candidate (source revision V0.8); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#information-handoff) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.10; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

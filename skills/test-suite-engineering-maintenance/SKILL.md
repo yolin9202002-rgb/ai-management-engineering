@@ -5,7 +5,7 @@ description: Maintain and refactor durable software test suites by locating exis
 
 # 測試套件工程與維護｜Test Suite Engineering & Maintenance
 
-> V0.2｜v0.4.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.3｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 與專案正式契約。本文維護長期測試資產；[TDD & Effective Verification](../effective-verification/SKILL.md) 決定當前需要證明的行為與證據。可獨立改善既有套件，或與實作組合。不擴張授權，不新增驗收階段。
 
@@ -29,6 +29,10 @@ description: Maintain and refactor durable software test suites by locating exis
 
 保留原有效情境與必要獨立反例；確認修改後 runner 仍收集並執行相應案例、預期值仍有效。高影響或等價有疑慮時，重用歷史失敗、已知缺陷、合法隔離的受控反例或其他直接證據比較前後偵測能力；不強制 mutation testing，不以相同通過數作證。無法充分確認被取代的保護便不刪除。必要驗收、獨立審查、版本與安全契約照常適用。
 
+### 可重用的長期行為保護
+
+以穩定領域判準、共同契約及代表性失敗模式組織測試，而非依歷史任務無限累積。優先演進既有案例、共用可信 fixture 或獨立判定基準；不同風險即使輸出相似仍可能需要不同案例。合併前核對被保護行為、失敗辨識與適用條件，必要時用正反案例核對。一次性診斷用完可退役，不必一律進正式套件；正式迴歸測試的刪除須有行為保護仍充分或契約已變更的依據。
+
 ## 5. 分開改善長期維護成本與本輪執行成本
 
 分開結構重構、永久精簡與本輪回歸選擇。前兩者保留必要保護；本輪依 TDD §1 按實際變更及相依選擇測試，其他有效測試仍保留。跨共用責任、選擇可信度不足或正式要求時擴大，不以固定數量或任意覆蓋率裁決；不得省略重要正常使用與整合證據。
@@ -41,4 +45,4 @@ description: Maintain and refactor durable software test suites by locating exis
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#test-suite-engineering-maintenance) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.2); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#test-suite-engineering-maintenance) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.3; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

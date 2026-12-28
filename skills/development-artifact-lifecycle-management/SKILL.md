@@ -5,7 +5,7 @@ description: Organize development artifacts by purpose, ownership, isolation, re
 
 # 開發產物生命週期管理｜Development Artifact Lifecycle Management
 
-> V0.2｜v0.4.0 公開候選｜待實際試行
+> v0.6.0 Public Release｜selected source revision V0.4｜待實際試行
 
 依 [核心工作原則](../../principles/core-principles.md) 及專案有效契約。維持正式工程資產與運作環境完整，從產物建立之前降低副本、污染及維護成本；可獨立改善工程環境或隨任務使用，不新增常駐管理器、清冊、例行清理 Gate 或操作授權。
 
@@ -27,9 +27,11 @@ description: Organize development artifacts by purpose, ownership, isolation, re
 
 需保存的產物沿既有有效來源、版本或備份機制保留；交付副本可由新版本取代，但不能只憑檔名或日期判斷。保存期、歷史稽核及復原責任依專案契約，不預設固定天數或一律存檔；封存不是清理，沒有長期價值的可重建副本無須轉存。
 
+知識紀錄保存可重用判斷與證據定位，而非複製完整現場。若正式啟動或部署依賴歷史暫存配置，先將必要內容納入正式 owner，驗證新入口並取得必要切換授權，再退役舊資源。
+
 ## 4. 用途完成後安全退役
 
-在已授權工作範圍內，依實際用途完成、無待用 consumer、無活動寫入／工作及保存責任解除判斷退役；確認唯一成果、必要證據與回退資源已可靠保存，若以可重建為理由，核對必要版本、輸入與工具仍可取得。先取得精確候選範圍與唯讀狀態；有誤刪風險時用現成列舉或 dry-run 核對，不額外建立永久清理機制。保護正式資料、其他人的工作、未提交／未追蹤／被忽略的有價值內容、獨立版本庫、鎖定或暫不可達資源；不以名稱、年齡、Git clean 狀態、HEAD 有 ref 或重複 hash 單獨決定刪除。
+在已授權工作範圍內，依實際用途完成、無待用 consumer、無活動寫入／工作及保存責任解除判斷退役；先判斷保存價值與義務；確無保存價值及義務的產物不需再製備份。需保存的唯一成果、必要證據與回退資源須可靠保存，若以可重建為理由，核對必要版本、輸入與工具仍可取得。先取得精確候選範圍與唯讀狀態；有誤刪風險時用現成列舉或 dry-run 核對，不額外建立永久清理機制。保護正式資料、其他人的工作、未提交／未追蹤／被忽略的有價值內容、獨立版本庫、鎖定或暫不可達資源；不以名稱、年齡、Git clean 狀態、HEAD 有 ref 或重複 hash 單獨決定刪除。
 
 工作樹退役時以版本工具核對 repository 身分、分支／提交可達性、實際工作內容及相關資料保存，採適用原生移除方式；不使用強制刪除繞過未保存變更、鎖定、子模組或權限保護。prune 只處理相應失效管理資訊，不當作工作成果保存或一般檔案清理。受保護資源、授權不足、路徑不明或無法確認用途時保留並明示具體缺口，只停止受影響清理。必要的不可逆操作按權責取得確認，不能將清理權限擴展為 commit、push、部署或修改正式資料的權限。
 
@@ -39,4 +41,4 @@ description: Organize development artifacts by purpose, ownership, isolation, re
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#development-artifact-lifecycle-management) for public attribution and limitations. Adapted from the author’s Workflow Library V0.14 R3 Rev2 candidate (source revision V0.2); private evidence and project-specific history are excluded. This public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#development-artifact-lifecycle-management) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.4; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

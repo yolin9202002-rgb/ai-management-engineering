@@ -15,3 +15,5 @@ Use direct authorized access to the actual candidate when available, including r
 ## Use
 
 Prefer existing repositories, workspaces and output roots. Identify actual consumers and unique evidence before creating or retiring copies. Verify resolved paths, permission, isolation, provenance and reconstructibility; ignore rules are not isolation or retention. Do not remove uncommitted or untracked valuable work, independent repositories or protected data. Choose direct inspection over packaging when accessible; otherwise provide only the necessary delivery copy. Recheck affected evidence at final delivery, without assuming a changed SHA requires all tests to run. See [source boundaries](../../docs/method-sources.md#development-artifact-lifecycle-management). No public deployment, cleanup savings or method effectiveness is claimed.
+
+The v0.6.0 release determines retention from value and obligations, transfers formal dependencies to their durable owners and retires unused resources when authorized. See [Artifact Lifecycle](../../skills/development-artifact-lifecycle-management/SKILL.md).

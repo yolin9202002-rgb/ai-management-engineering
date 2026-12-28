@@ -15,6 +15,10 @@ The main coordinator retains the original goal, applicable authority, integratio
 
 A successful return is not the same as a usable artifact. Reuse native results, inspect the correct version, and stop only dependent work when a branch is blocked. Deterministic operations use deterministic tools where possible. Do not create a queue, graph executor or permanent service merely to represent a workflow. Combine roles only when independence is not required. Evaluate actual quality, adherence and total cost, not agent count. [Worked synthetic walkthrough](../examples/agent-collaboration-demo/README.md).
 
+## Continuity of engineering work
+
+Separate the agent or conversation identity from the repository, branch, working tree and runtime. Reuse the project’s adopted method version and effective work location. A handover identifies the actual candidate, relevant uncommitted work, existing writer, environment and remaining responsibility; concurrent writers require real isolation or coordination. Read-only independent review can often inspect the exact candidate without cloning another runtime. Use a separate environment only for a material isolation, concurrency, experimental or acceptance need; a new conversation is not such a need. See [project-local adoption](skill-design.md#project-local-adoption) and [artifact lifecycle](../skills/development-artifact-lifecycle-management/SKILL.md).
+
 ## Bidirectional design information
 
 The planner communicates why the task matters, its relationship to the overall goal, approved design, architectural responsibility, constraints and observable outcomes. Provide actually accessible drawings, source locations or contract excerpts; do not assume the executor remembers another session. The executor reports the actual approach, important structure and responsibility changes, deviations, evidence and unresolved gaps. Routine conversation can suffice. Use actual source, diffs or artifacts at consequential points, preferably through direct authorized access. Early evidence prevents an incorrect shared responsibility from propagating; it is not a new review gate.

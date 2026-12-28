@@ -5,7 +5,7 @@ description: Evaluate whether an AI skill, workflow, or model/tool configuration
 
 # 技能成效評估｜Skill Evaluation
 
-> Public candidate · Workflow Library V0.3 (V0.13 snapshot) · effectiveness of this revision not established.
+> v0.6.0 Public Release｜selected source revision V0.5｜待實際試行
 
 依 [圖書館管理原則](../../docs/skill-design.md) §2、4–5 與 [核心工作原則](../../principles/core-principles.md)。此 Skill 提供工作方法的成效判讀與比較技術；既有 Review 裁決單次工作成果，Effective Verification 建立功能證據，管理原則維護正式版本。本方法不增加例行評估、固定分數、強制雙跑或權責。
 
@@ -18,6 +18,8 @@ description: Evaluate whether an AI skill, workflow, or model/tool configuration
 - 先看實際產物、操作／工具紀錄、驗收結果及人工修正；能直接裁決就停止。使用者或 Agent 回報、靜態文件、模擬、實際執行分別標明，不將已讀取 Skill 等同有效，也不將成果 PASS 等同 Skill 的因果貢獻。
 - 若需識別方法本身的增益且沒有可比證據，選少量具代表性的既有情境或有價值的真實待辦；基準為有效舊方法或未載入候選方法（仍保留正式契約）。兩組使用相同輸入、目的、模型／強度、工具、權限、初始狀態與判準，除欲比較因素外盡量一致。隔離工作環境及對話，避免答案或寫入互相污染。不得為比較而重做受保護操作；無法隔離或控制時記錄混雜因素，僅作探索觀察。
 - 有原生執行紀錄便直接重用；可確定判定的行為採直接檢查，設計及品質採具體判準與產物核對，必要時由獨立評估者盲評並依人類要求校準。只有結果變異影響裁決時才追加有意義樣本。不要求固定次數、統計顯著性或完整框架；單次結果不宣稱普遍有效。
+
+診斷依實際證據區分：專案配置與版本是否正確、適用方法是否真的可取得及載入、是否正確選用、是否遵循、方法本身是否足夠、模型／工具能力與專案契約是否匹配。檔案存在、載入紀錄、遵循紀錄及產品驗收各自只支持其相應結論。靜態審查、合成推演、實際使用觀察與控制比較分開；總成本包括重讀、人工糾正、重工與維護。避免因一次失敗新增規則，或因單次 PASS 宣稱方法有因果增益。
 
 ## 3. 以實際價值判讀，而非綜合分數
 
@@ -33,4 +35,4 @@ description: Evaluate whether an AI skill, workflow, or model/tool configuration
 
 ## Sources and status
 
-See [method sources](../../docs/method-sources.md#skill-evaluation) for attribution and limitations. Adapted from the author’s Workflow Library V0.13 snapshot (V0.3); this public candidate is not an independent effectiveness trial.
+See [method sources](../../docs/method-sources.md#skill-evaluation) and [v0.6.0 selected adaptations](../../docs/method-sources.md#v060-selected-adaptations) for attribution and limitations. Selected public adaptation of the author’s method revision V0.5; not a full upstream copy or an independent effectiveness trial. Earlier public text and attribution are retained where applicable.

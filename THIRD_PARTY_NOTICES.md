@@ -33,3 +33,5 @@ These sources use the following MIT permission notice:
 ## Other references
 
 [Anthropic skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) is a conceptual reference for skill evaluation; its [Apache License 2.0](https://github.com/anthropics/skills/blob/main/skills/skill-creator/LICENSE.txt) applies to that source. This project does not bundle its code or source text. Research publications and other linked references remain the property of their respective rights holders; they are cited as references, not redistributed under this project's license. See [method sources](docs/method-sources.md) and [REFERENCES.md](REFERENCES.md) for use and limitations.
+
+For v0.6.0, the additional Tan talk, Osmani article, Agent Skills specification and Git documentation are linked conceptual references only. No new third-party text, skill implementation, code, hook or artwork is redistributed. Their respective rights are unchanged; this project’s MIT license covers its own material subject to the existing notices. See [v0.6.0 source attribution](docs/method-sources.md#v060-selected-adaptations).

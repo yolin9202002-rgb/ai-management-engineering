@@ -28,3 +28,5 @@ Complete knowledge is preserved, but only the information needed for a decision 
 ## Use
 
 Start with the goal and actual permissions; choose coordination only when useful. Use [Agent Delegation](../../skills/agent-delegation-model-routing/SKILL.md), [Task Planning](../../skills/task-planning/SKILL.md) and [Information Handoff](../../skills/information-handoff/SKILL.md) when relevant. The optional [task brief](../../templates/task-brief.md) and [review report](../../templates/review-report.md) help communicate scope and evidence. See [source references](../../docs/method-sources.md#agent-delegation-model-routing) for the method's influences and limits.
+
+The v0.6.0 release separates conversation identity, model configuration and engineering location. See [continuity of engineering work](../../docs/agent-collaboration.md#continuity-of-engineering-work).

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.6.0 — release | Reliable & Sustainable AI Engineering
+
+- Retain seven research areas and sixteen skill IDs; integrate selected changes to eleven methods.
+- Simplify workflow responsibilities and introduce project-local adoption and differential handoff guidance.
+- Strengthen engineering continuity, quality preservation and artifact lifecycle decisions without new tooling or gates.
+- Clarify external attribution, design synthesis and evidence boundaries; retain prior license notices and historical releases.
+- See [release notes](docs/release-v0.6.0.md). No agent trial or causal cost claim is implied.
+
 ## v0.5.0 — release | Adaptive Engineering Capability
 
 - Reframe bilingual entry points as research-first, with practical AI-assisted exploration and use.
